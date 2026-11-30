@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年11月29日 11:31",
-  "updated_at_iso": "2026-11-29T11:31:19.817083+09:00",
+  "updated_at": "2026年11月30日 11:53",
+  "updated_at_iso": "2026-11-30T11:53:19.624905+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,16 +10,16 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1795919480_1",
-          "title": "Windows 11 24H2のHome／Proはもう更新なし 「まだ動く」PCが危ない：月刊Microsoft通信 - TechTargetジャパン",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmdWlaenJzVk1hX3VGd0lyMUtWdnluLUwwcTJxbGpKZDRSVU9QQnY4d2k0QVJHM0ZUb0tDWTdKWWkxeUF2dXBPU1Q3QVZiUnlobjJHQlVaSWhMRzZ3ME9RLU1yVmxsdTdERVFoM2ZvMmg?oc=5",
+          "id": "azure_1796007200_1",
+          "title": "Microsoft Copilot を起点に、AI ネイティブ企業への進化を目指すアライドテレシス - Microsoft",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcXl6akE4QW05anVva2hrMzZuSmRwOUdxNlpMTU5iSThwcEx5M1VLeHJwYTJXaWhRM0hQcXVTdXZsejkwamd3aGEzQTZFRjZHT1E1d0txSEVCd0FXTWN4V1pzVmxfWWlzTjgxZGpTdm1OMDItcWZ0MmJ0RzE3S1hQbjBhR3NjM1ZISWc?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-11-27 12:00",
-          "headline": "Windows 11 24H2のHome／Proはもう更新なし 「まだ動く」PC...",
+          "published_at": "2026-11-30 11:01",
+          "headline": "Microsoft Copilot を起点に、AI ネイティブ企業への進化を目指...",
           "summary": [
-            "【概要】Windows 11 24H2のHome／Proはもう更新なし 「まだ動く」PCが危ない：月刊Microsoft通信 - TechTargetジャパン",
-            "Windows 11 24H2のHome／Proはもう更新なし 「まだ動く」PCが危ない：月刊Microsoft通信 T...",
+            "【概要】Microsoft Copilot を起点に、AI ネイティブ企業への進化を目指すアライドテレシス - Microsoft",
+            "Microsoft Copilot を起点に、AI ネイティブ企業への進化を目指すアライドテレシス Microsoft...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -30,12 +30,52 @@
           "importance": 3
         },
         {
-          "id": "azure_1795919480_2",
+          "id": "azure_1796007200_2",
+          "title": "Microsoft Ignite 2026：AzureエージェントがAzure Policyに基づいてリソースを変更可能に、11,000台のSREエージェントが稼働中... - StorageReview.com",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQUVCMF9ZVXMwVDFweENiQjV5SlZhbDZaTnUtbVhwaUNDWWViSTdFWmQxeWVIOUJKeU9XaTFjbFJMNXFVY1lHQXpURjJLVldzWDFfd0tWcUZ5SUlBY3NUNmhPVEZseENyY1FRZjMybDRtNl9BS2w0c1QyMWdrUUo0bkEzNnRCMW9WTHhaM1RaX2lGaGZac3pWb25JemZrd3FxeUFBTlBKNkdobHVFdmfSAbMBQVVfeXFMTXFJMTE5ZmJGcXlsOVp6SmVYVld5cUp4cWxSeG1HMHBWUE9Tek0ydDBVZVFiMUlCQ3QyYnVBeF83M1RHVzZxUWNicXVlSzhRVUZEZWhaZUR4SE00aG5sbU5xRlRzVnhsTGpQRTJoZXBLWUFVdDVyWC1mZmdQYWMwejFjRmpEbkhST1MtdUludUFSWVAzRDlLbGpWNlNsSE1MSk1RR2xwUDM1dXYxU0JwLVFFTWs?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-11-28 06:21",
+          "headline": "Microsoft Ignite 2026：AzureエージェントがAzure ...",
+          "summary": [
+            "【概要】Microsoft Ignite 2026：AzureエージェントがAzure Policyに基づいてリソースを変更可能に、11,000台のSREエージェントが稼働中... - StorageReview.com",
+            "Microsoft Ignite 2026：AzureエージェントがAzure Policyに基づいてリソースを変更可能...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1796007200_3",
+          "title": "円安で待ったなし！Azureコスト削減法 - 日経クロステック",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdENZeHAxOWNCT2N0WnREM3V2WjRiZjRBUC1qZTV0Qm15ZEVueFlkeGVfSnRJMXRfV2h1Z082UkdJVUNlRjZtelJhRVVFNWNoWVRPMWRING1lMzlPOE1KRm8tNXBnTU8xb1FpS0xHS3NNWDlPcDdtRUZDNS0zUG1sZXlMZzlRX2EyUmM2ZW9RM2RJRGFQS3hUaTVrVTZnS3BjT3BIbDlxYUI4MjNjV1FZWVByeHc0STNIdkQ0TzhrcFFDeFE?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-11-28 03:55",
+          "headline": "円安で待ったなし！Azureコスト削減法 - 日経クロステック",
+          "summary": [
+            "【概要】円安で待ったなし！Azureコスト削減法 - 日経クロステック",
+            "円安で待ったなし！Azureコスト削減法 日経クロステック...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1796007200_4",
           "title": "TED、正式な認定プロセスにおいてMicrosoft社の「Support Services ソリューション パートナー認定」を取得 - Infoseek",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNbGVwTTduZXdoU003Mkh1T3haUk8yQTlnYjJIcmFHc1c4b1F4TmJGaUtKOEc4a2J6ODc3alc0Vk9sS0tscVpISXNyYzJFa21WU0xGdk90bmxaWGtPVHRoMk03MzlDUTVWcTZ4cGlKTVRhUQ?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-11-27 11:00",
+          "published_at": "2026-11-27 23:10",
           "headline": "TED、正式な認定プロセスにおいてMicrosoft社の「Support Ser...",
           "summary": [
             "【概要】TED、正式な認定プロセスにおいてMicrosoft社の「Support Services ソリューション パートナー認定」を取得 - Infoseek",
@@ -50,56 +90,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1795919480_3",
-          "title": "さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表 - Publickey",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OQUFFUnFEOFNTYjdfNXJvc2tiSW5HVHUyZkk2eEpFWDVxM05TTTJySDZjNUNTcnhCVFdGeHlJUTJDSGVnR3pJRWUyWE5adEl5TEswOGdRMjJNZlJlUHR4RUlNS1QzTFVQdlU0MTZTRmloTml1NkVPbEt3?oc=5",
+          "id": "azure_1796007200_5",
+          "title": "AI のフロンティアを支える、セキュリティの基本 - Microsoft Source",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ2J2SjFVTnRUWS1rX3N6R2xIYm13MDRENXAtcTRGcmktbm8wOFYyR3VDY0hmbExWSXNGeXlxUElGUjhQdWp5VGp2eUV6WmxhOUdYb0RHcG1wYWloLUlpMHdsNmZBcmc3UWNIR1hCQVJMZlFBbjBtX0NNU01RRm11a1o4T0lDUW04OGFqOWxZLWFhZ1MzQWtBcE9hOFBlRHlpYnU4?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-11-26 22:49",
-          "headline": "さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新スト...",
+          "published_at": "2026-11-27 13:57",
+          "headline": "AI のフロンティアを支える、セキュリティの基本 - Microsoft Sou...",
           "summary": [
-            "【概要】さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表 - Publickey",
-            "さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage S...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1795919480_4",
-          "title": "ヘッドウォータース、セミナー「すきやねん Azure!! #44～AIとデータ、守りながらどう活かすん？～」に登壇します - ニコニコニュース",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iYlhfVU9LTVVoQlRoQUU2bkxhVGs4cThQNXVfcldvX0lQeS0xT2RlVm93ckQxZEh5Sl9rX041T3lNMmIyVW4wZUdfaEY5WWF1ZDZOaU04NXdCN2lHMlJCRlJSVi1FbVpE?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-11-26 19:30",
-          "headline": "ヘッドウォータース、セミナー「すきやねん Azure!! #44～AIとデータ、...",
-          "summary": [
-            "【概要】ヘッドウォータース、セミナー「すきやねん Azure!! #44～AIとデータ、守りながらどう活かすん？～」に登壇します - ニコニコニュース",
-            "ヘッドウォータース、セミナー「すきやねん Azure!! #44～AIとデータ、守りながらどう活かすん？～」に登壇します...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1795919480_5",
-          "title": "DIS、日本マイクロソフトのパートナー表彰で「Distributor Award」を受賞 - Infoseek",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51alg4ZTFYZjdvSWZ2SzRuWVdLYURNU1VnbXRGQjNOcXNEa3NtNW4tY2NKZUZRbjJDN1FLWHROQmJvdksyTmFvNDc5eERMbV8tcUUzYlUyQkkwamZHV1VHMWZNU1IwTV8t0gFoQVVfeXFMTnVqWDhlMVhmN29JZnZLNG5ZV0thRE1TVWdtdEZCM05xc0Rrc201bi1jY0plRlFuMkM3UUtYdE5CYm92SzJOYW80Nzl4RExtXy1xRTNiVTJCSTBqZkdXVUcxZk1TUjBNXy0?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-11-26 12:57",
-          "headline": "DIS、日本マイクロソフトのパートナー表彰で「Distributor Award...",
-          "summary": [
-            "【概要】DIS、日本マイクロソフトのパートナー表彰で「Distributor Award」を受賞 - Infoseek",
-            "DIS、日本マイクロソフトのパートナー表彰で「Distributor Award」を受賞 Infoseek...",
+            "【概要】AI のフロンティアを支える、セキュリティの基本 - Microsoft Source",
+            "AI のフロンティアを支える、セキュリティの基本 Microsoft Source...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -118,12 +118,12 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1795919481_1",
+          "id": "tesla_1796007200_1",
           "title": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-11-29 10:39",
+          "published_at": "2026-11-30 10:55",
           "headline": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "summary": [
             "【概要】テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
@@ -138,16 +138,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1795919481_2",
-          "title": "テスラがいざなう 注文住宅の未来風景 ～「レジデンスサイト横浜町田」とテスラオーナーが描く未来の暮らしとは～ 前編 - EVcafe",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5za05UNGtKTElDVjBZSXRtT2VYX0hrbWpVd1NfckZrQUc3RFk1SllBOW1obGhQdk5fcjdudUUwcl9DOFdteGk1WHNsZXdxaXppZXVn?oc=5",
+          "id": "tesla_1796007200_2",
+          "title": "テスラ「モデル3」を流用した電動ミニバン「Badger」の勝算と課題 - Business Insider Japan",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtUVVoLVJ2UmZaUTJXbENZQ1ZLVnUyZ1djbzBlZkVZNVRTZUhPb1R2cDd0MENfOHVxdmlVby1ESEFlcGJwRjF3d1ZJSU5HUTF2aERobi0wY2I5b0hna01WY1NmcVE3b0J0ZTc1RVFLckdXSW13Q1BwbjFuU2lSUQ?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-11-29 08:00",
-          "headline": "テスラがいざなう 注文住宅の未来風景 ～「レジデンスサイト横浜町田」とテスラオー...",
+          "published_at": "2026-11-30 10:30",
+          "headline": "テスラ「モデル3」を流用した電動ミニバン「Badger」の勝算と課題 - Bus...",
           "summary": [
-            "【概要】テスラがいざなう 注文住宅の未来風景 ～「レジデンスサイト横浜町田」とテスラオーナーが描く未来の暮らしとは～ 前編 - EVcafe",
-            "テスラがいざなう 注文住宅の未来風景 ～「レジデンスサイト横浜町田」とテスラオーナーが描く未来の暮らしとは～ 前編 EV...",
+            "【概要】テスラ「モデル3」を流用した電動ミニバン「Badger」の勝算と課題 - Business Insider Japan",
+            "テスラ「モデル3」を流用した電動ミニバン「Badger」の勝算と課題 Business Insider Japan...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -158,16 +158,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1795919481_3",
-          "title": "夏タイヤのテスラが雪道で滑る、話題の場面は時速10キロ未満 - Pasquale Pillitteri",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcjNxT05Fc0hYTlh4X0hZb1ZrQWV4a01LeVc3TjJ1WG4wWXpPMHZ4YUZUVnI4MWpuYVo1MnY5bUNKSnQ1UmwzcE4wdlZYRldkZWhaczNEQ2NuY21PNlJqQWx6Nl9CUVlxWkFBbkxkWFpDQ3F0a2hwdkVGU2wtVHU2V3FVeHM?oc=5",
+          "id": "tesla_1796007200_3",
+          "title": "スペースXとテスラ、合併合意に近づく 「マスク帝国」統合へ - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZmVaS2ZRLUs2R1BOVmpUME80aWhrV1owc3MwX1BDcTBUbmpTa08wSXZjM2x3LUtzYmNIc2tuTFl4X3NvcFk4cEtNNzE1cldJM3QyWTZSTnVxakdGZWZ1SXJlOXZJZC11eDVjcWJqNnN1VGxRM28xU0FMa2hMZ25RUVdxUDNPbXoyZzR6YzBvSjhtdXJHYWdOZ1JLMnpNa2Flb3c?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-11-29 00:31",
-          "headline": "夏タイヤのテスラが雪道で滑る、話題の場面は時速10キロ未満 - Pasquale...",
+          "published_at": "2026-11-30 07:40",
+          "headline": "スペースXとテスラ、合併合意に近づく 「マスク帝国」統合へ - WSJ",
           "summary": [
-            "【概要】夏タイヤのテスラが雪道で滑る、話題の場面は時速10キロ未満 - Pasquale Pillitteri",
-            "夏タイヤのテスラが雪道で滑る、話題の場面は時速10キロ未満 Pasquale Pillitteri...",
+            "【概要】スペースXとテスラ、合併合意に近づく 「マスク帝国」統合へ - WSJ",
+            "スペースXとテスラ、合併合意に近づく 「マスク帝国」統合へ WSJ...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -178,16 +178,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1795919481_4",
-          "title": "日本の特許庁、テスラの「サイバーキャブ」の商標認可 - 自動運転ラボ",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43UF9vX04yQ29sTnpzYllGbEhJT3ZlV2xHakxva2FBa3IxQlA4RHlFX3JMUFRVcXlMempxZlFENnJBWW5LeVppdA?oc=5",
+          "id": "tesla_1796007200_4",
+          "title": "テスラ ドイツでロボタクシー「Cybercab」を年間最大100万台量産へ 5200億円投資 - 自動運転ラボ",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sOG9Ldnl1cnBrQXRaTm1zTkpDTVQ1UnVDWlN3bUFIa01peklLeER0WGx0MkphMm94OUFRNGVPTW15SVA2RW1PWA?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-11-28 17:09",
-          "headline": "日本の特許庁、テスラの「サイバーキャブ」の商標認可 - 自動運転ラボ",
+          "published_at": "2026-11-30 07:06",
+          "headline": "テスラ ドイツでロボタクシー「Cybercab」を年間最大100万台量産へ 52...",
           "summary": [
-            "【概要】日本の特許庁、テスラの「サイバーキャブ」の商標認可 - 自動運転ラボ",
-            "日本の特許庁、テスラの「サイバーキャブ」の商標認可 自動運転ラボ...",
+            "【概要】テスラ ドイツでロボタクシー「Cybercab」を年間最大100万台量産へ 5200億円投資 - 自動運転ラボ",
+            "テスラ ドイツでロボタクシー「Cybercab」を年間最大100万台量産へ 5200億円投資 自動運転ラボ...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -198,24 +198,24 @@
           "importance": 3
         },
         {
-          "id": "tesla_1795919481_5",
-          "title": "Used Tesla Cybertruck prices jump after Musk kills it, one asks $150K",
-          "link": "https://electrek.co/2026/11/27/used-cybertruck-prices-jump-after-tesla-kills-it/",
-          "source": "Electrek (Tesla)",
-          "is_official": true,
-          "published_at": "2026-11-28 02:06",
-          "headline": "Used Tesla Cybertruck prices jump after ...",
+          "id": "tesla_1796007200_5",
+          "title": "テスラ、サイバーキャブを個人販売 月額課金型の事業へ転換 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5laklZdVZXU0w2by1pMlI4ZkE0aGR5NERfTjVoVWpSb25vX3dsWEJYN0lzbU5CSjRRaEI5OXlMQnJRNU5XbU9uNDdEX3VkNDZyRmdpN1ZOMWlQUElsTWJmNGhJT2F2OXpFZ0FWNQ?oc=5",
+          "source": "Google News (Tesla)",
+          "is_official": false,
+          "published_at": "2026-11-30 05:00",
+          "headline": "テスラ、サイバーキャブを個人販売 月額課金型の事業へ転換 - 日本経済新聞",
           "summary": [
-            "【概要】Used Tesla Cybertruck prices jump after Musk kills it, one asks $150K",
-            "Used Cybertruck prices are up 10 to 15% in the month since T...",
-            "情報提供元: Electrek (Tesla)"
+            "【概要】テスラ、サイバーキャブを個人販売 月額課金型の事業へ転換 - 日本経済新聞",
+            "テスラ、サイバーキャブを個人販売 月額課金型の事業へ転換 日本経済新聞...",
+            "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         }
       ]
     },
@@ -226,104 +226,104 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1795919482_1",
-          "title": "How Gemini is changing the game for Golden State's organization and fans.",
-          "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-          "source": "Google AI Blog",
-          "is_official": true,
-          "published_at": "2026-11-25 01:00",
-          "headline": "How Gemini is changing the game for Gold...",
+          "id": "ai_1796007201_1",
+          "title": "AIエージェントを利用するエンドポイント向けセキュリティサービスを提供開始 リスクの可視化・制御で、企業の安全なAI活用を支援 - ＪＢＣＣホールディングス株式会社",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WMVJLby14RXJUODhvU0J4Wl9NU2JGNlNVaThFd1JSVHZ1ZGhBa2FfT0NYTDRhZHN3NWhRLUJJYXlWOUVWLXRPNk1iSTNTMUppdWd2RU9pVWhiU1VwLUk3TnRn?oc=5",
+          "source": "Google News (AI)",
+          "is_official": false,
+          "published_at": "2026-11-30 11:33",
+          "headline": "AIエージェントを利用するエンドポイント向けセキュリティサービスを提供開始 リス...",
           "summary": [
-            "【概要】How Gemini is changing the game for Golden State's organization and fans.",
-            "Google Gemini partners with Golden State to power fan experi...",
-            "情報提供元: Google AI Blog"
+            "【概要】AIエージェントを利用するエンドポイント向けセキュリティサービスを提供開始 リスクの可視化・制御で、企業の安全なAI活用を支援 - ＪＢＣＣホールディングス株式会社",
+            "AIエージェントを利用するエンドポイント向けセキュリティサービスを提供開始 リスクの可視化・制御で、企業の安全なAI活用...",
+            "情報提供元: Google News (AI)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         },
         {
-          "id": "ai_1795919482_2",
-          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-          "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-          "source": "OpenAI Official Blog",
-          "is_official": true,
-          "published_at": "2026-11-24 22:00",
-          "headline": "GPT-6 models demonstrate intrinsic prote...",
+          "id": "ai_1796007201_2",
+          "title": "エージェント時代のAIガバナンス ～経営・プロセス・技術の3層ガードレールによる攻めと守りの両立～｜ウェビナー開催レポート - Nomura Research Institute (NRI)",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02TnI1bEplMHpJUVU2VTV4ZWtNVXhCSlU1T09iaGtKNDVCbVFqSWd6Y29xNVV3MXdiaFo0TFVnQ3lDck14bDNKMGRpYmJGbHJhMDFTNmgtWmlnMzRrSm56N0gwTnZxTkREUUE?oc=5",
+          "source": "Google News (AI)",
+          "is_official": false,
+          "published_at": "2026-11-30 11:00",
+          "headline": "エージェント時代のAIガバナンス ～経営・プロセス・技術の3層ガードレールによる...",
           "summary": [
-            "【概要】GPT-6 models demonstrate intrinsic protein-design capabilities",
-            "GPT-6 models design protein structures and sequences using r...",
-            "情報提供元: OpenAI Official Blog"
+            "【概要】エージェント時代のAIガバナンス ～経営・プロセス・技術の3層ガードレールによる攻めと守りの両立～｜ウェビナー開催レポート - Nomura Research Institute (NRI)",
+            "エージェント時代のAIガバナンス ～経営・プロセス・技術の3層ガードレールによる攻めと守りの両立～｜ウェビナー開催レポー...",
+            "情報提供元: Google News (AI)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         },
         {
-          "id": "ai_1795919482_3",
-          "title": "Searching for distant planets with Astra",
-          "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-          "source": "OpenAI Official Blog",
-          "is_official": true,
-          "published_at": "2026-11-24 20:00",
-          "headline": "Searching for distant planets with Astra",
+          "id": "ai_1796007201_3",
+          "title": "生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年12月号） | ナレッジ・コラム - MRI 三菱総合研究所",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEZDFycFU4MW44LUlQeC1zNlFRRnlucGdYQXZheW5Pdk1NSi01cV9hcEFRblp4cUJzTEJLNTFWdTNPUkdWM3NVbGZUR1I0aTR3STJBNVNHekk4X1ZLR3IyZGp2QVppSzRjTmc?oc=5",
+          "source": "Google News (AI)",
+          "is_official": false,
+          "published_at": "2026-11-30 10:07",
+          "headline": "生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年1...",
           "summary": [
-            "【概要】Searching for distant planets with Astra",
-            "See how two amateur astronomers used Codex and Astra to find...",
-            "情報提供元: OpenAI Official Blog"
+            "【概要】生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年12月号） | ナレッジ・コラム - MRI 三菱総合研究所",
+            "生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年12月号） | ナレッジ・コラム MRI ...",
+            "情報提供元: Google News (AI)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         },
         {
-          "id": "ai_1795919482_4",
-          "title": "How Intentful uses dots to make more time for growth",
-          "link": "https://openai.com/business/customer-stories/intentful-dots",
-          "source": "OpenAI Official Blog",
-          "is_official": true,
-          "published_at": "2026-11-24 09:00",
-          "headline": "How Intentful uses dots to make more tim...",
+          "id": "ai_1796007201_4",
+          "title": "Google復活の原動力は「AIがAIを作る力」だった 開発トップが明言 - 株式会社エクサウィザーズ",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VSTJKTWhneFJlMnRjbEZUWXl3cXc1cmhGbm0wNWItbVFBQ2wzNDBXMURnMGhYR3ZoSjVVSVJBTWx4VmtYQXhnZXp4cms5bUJENVVIeV94MkNwVExmTmxDS2h1TWcwUQ?oc=5",
+          "source": "Google News (AI)",
+          "is_official": false,
+          "published_at": "2026-11-30 09:36",
+          "headline": "Google復活の原動力は「AIがAIを作る力」だった 開発トップが明言 - 株...",
           "summary": [
-            "【概要】How Intentful uses dots to make more time for growth",
-            "Marina Petrova’s dot Aria helps research websites and build ...",
-            "情報提供元: OpenAI Official Blog"
+            "【概要】Google復活の原動力は「AIがAIを作る力」だった 開発トップが明言 - 株式会社エクサウィザーズ",
+            "Google復活の原動力は「AIがAIを作る力」だった 開発トップが明言 株式会社エクサウィザーズ...",
+            "情報提供元: Google News (AI)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         },
         {
-          "id": "ai_1795919482_5",
-          "title": "How iFood scales coding agents across 15,000 repositories",
-          "link": "https://openai.com/business/customer-stories/ifood",
-          "source": "OpenAI Official Blog",
-          "is_official": true,
-          "published_at": "2026-11-24 09:00",
-          "headline": "How iFood scales coding agents across 15...",
+          "id": "ai_1796007201_5",
+          "title": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す - NHKニュース",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4XzhsYmNsQkZrYWhzb2FoMUNqN1NzLXFLZnpReVBwcU9NUW5rRF81TFRMQzhjRGhSYWJ5NFlEWmxPWGNEUDNBYl9Cei1PZ0U2SmptMkxKenNUMFZJejI4?oc=5",
+          "source": "Google News (AI)",
+          "is_official": false,
+          "published_at": "2026-11-30 06:38",
+          "headline": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す - NHKニュ...",
           "summary": [
-            "【概要】How iFood scales coding agents across 15,000 repositories",
-            "本文の詳細は元記事をご確認ください。",
-            "情報提供元: OpenAI Official Blog"
+            "【概要】生成AI専門企業「Sakana AI」 早ければ来年の上場目指す - NHKニュース",
+            "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す NHKニュース...",
+            "情報提供元: Google News (AI)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         }
       ]
     }
