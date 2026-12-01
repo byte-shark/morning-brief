@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年11月30日 11:53",
-  "updated_at_iso": "2026-11-30T11:53:19.624905+09:00",
+  "updated_at": "2026年12月01日 19:07",
+  "updated_at_iso": "2026-12-01T19:07:31.241278+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,16 +10,16 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1796007200_1",
-          "title": "Microsoft Copilot を起点に、AI ネイティブ企業への進化を目指すアライドテレシス - Microsoft",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcXl6akE4QW05anVva2hrMzZuSmRwOUdxNlpMTU5iSThwcEx5M1VLeHJwYTJXaWhRM0hQcXVTdXZsejkwamd3aGEzQTZFRjZHT1E1d0txSEVCd0FXTWN4V1pzVmxfWWlzTjgxZGpTdm1OMDItcWZ0MmJ0RzE3S1hQbjBhR3NjM1ZISWc?oc=5",
+          "id": "azure_1796119651_1",
+          "title": "EUがAWSとAzureをターゲットに、クラウド事業の優位性が脅威に - IDNFinancials",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWFN6NklVZ21Ca05DWEY4Q0NZSzVpOVBDd3pNUnpYMWIzcm00RExLX1NmVXVnTjMwd3pFdF9Zd0ZOQ2tLR0szOXZNbDN3d0h2STJ0WnRRMEFCV3NxWHZScGNGNnVoMTBJTkRwY1NTQ3E5TWdIcUg4NW56OFBEY2ZwaHF6MWtnbkRXNW9OTW1QR1poa3d5MXRyVVJQY2UxcEVFa1MxQjA3MmRtSld1?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-11-30 11:01",
-          "headline": "Microsoft Copilot を起点に、AI ネイティブ企業への進化を目指...",
+          "published_at": "2026-12-01 17:20",
+          "headline": "EUがAWSとAzureをターゲットに、クラウド事業の優位性が脅威に - IDN...",
           "summary": [
-            "【概要】Microsoft Copilot を起点に、AI ネイティブ企業への進化を目指すアライドテレシス - Microsoft",
-            "Microsoft Copilot を起点に、AI ネイティブ企業への進化を目指すアライドテレシス Microsoft...",
+            "【概要】EUがAWSとAzureをターゲットに、クラウド事業の優位性が脅威に - IDNFinancials",
+            "EUがAWSとAzureをターゲットに、クラウド事業の優位性が脅威に IDNFinancials...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -30,16 +30,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1796007200_2",
-          "title": "Microsoft Ignite 2026：AzureエージェントがAzure Policyに基づいてリソースを変更可能に、11,000台のSREエージェントが稼働中... - StorageReview.com",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQUVCMF9ZVXMwVDFweENiQjV5SlZhbDZaTnUtbVhwaUNDWWViSTdFWmQxeWVIOUJKeU9XaTFjbFJMNXFVY1lHQXpURjJLVldzWDFfd0tWcUZ5SUlBY3NUNmhPVEZseENyY1FRZjMybDRtNl9BS2w0c1QyMWdrUUo0bkEzNnRCMW9WTHhaM1RaX2lGaGZac3pWb25JemZrd3FxeUFBTlBKNkdobHVFdmfSAbMBQVVfeXFMTXFJMTE5ZmJGcXlsOVp6SmVYVld5cUp4cWxSeG1HMHBWUE9Tek0ydDBVZVFiMUlCQ3QyYnVBeF83M1RHVzZxUWNicXVlSzhRVUZEZWhaZUR4SE00aG5sbU5xRlRzVnhsTGpQRTJoZXBLWUFVdDVyWC1mZmdQYWMwejFjRmpEbkhST1MtdUludUFSWVAzRDlLbGpWNlNsSE1MSk1RR2xwUDM1dXYxU0JwLVFFTWs?oc=5",
+          "id": "azure_1796119651_2",
+          "title": "EU、AWSとMicrosoft Azureをゲートキーパー指定へ DMAで新たな義務 - 디지털투데이",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVElCRFhyUVNESjhIWUFDWk83UnFicTUwcXNHNlRDMlJfOUdEdjJXRUVjY1RDX2hYZGdOV21YaG42TzRmU2J2djNhUWdJaDdPLVVDWDBDeU04a3NXZXhXcmNvNEt4UHFDWno0U0tPNmR1NkpIZDJfd0UtUkxGMWp1UHBIZFYtYUFvWFFYWlNnSjR5VnNkOTBhWDZ6MUpKM3AxNG51ZmxTZ0R1WlB1RDdJREREQUhuaEdjOWRHdkhSOF9XMUttMHRCLU1sT3ViamNjd2c?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-11-28 06:21",
-          "headline": "Microsoft Ignite 2026：AzureエージェントがAzure ...",
+          "published_at": "2026-12-01 13:45",
+          "headline": "EU、AWSとMicrosoft Azureをゲートキーパー指定へ DMAで新た...",
           "summary": [
-            "【概要】Microsoft Ignite 2026：AzureエージェントがAzure Policyに基づいてリソースを変更可能に、11,000台のSREエージェントが稼働中... - StorageReview.com",
-            "Microsoft Ignite 2026：AzureエージェントがAzure Policyに基づいてリソースを変更可能...",
+            "【概要】EU、AWSとMicrosoft Azureをゲートキーパー指定へ DMAで新たな義務 - 디지털투데이",
+            "EU、AWSとMicrosoft Azureをゲートキーパー指定へ DMAで新たな義務 디지털투데이...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -50,16 +50,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1796007200_3",
-          "title": "円安で待ったなし！Azureコスト削減法 - 日経クロステック",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdENZeHAxOWNCT2N0WnREM3V2WjRiZjRBUC1qZTV0Qm15ZEVueFlkeGVfSnRJMXRfV2h1Z082UkdJVUNlRjZtelJhRVVFNWNoWVRPMWRING1lMzlPOE1KRm8tNXBnTU8xb1FpS0xHS3NNWDlPcDdtRUZDNS0zUG1sZXlMZzlRX2EyUmM2ZW9RM2RJRGFQS3hUaTVrVTZnS3BjT3BIbDlxYUI4MjNjV1FZWVByeHc0STNIdkQ0TzhrcFFDeFE?oc=5",
+          "id": "azure_1796119651_3",
+          "title": "LinkX Japan、「2026 Microsoft Japan Partner of the Year Awards」の「Microsoft for Startups」カテゴリで受賞 - Infoseek",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Jd0x1Wi1XRDNRY2RBalJ3OXRUMFAxMGNBeWdWUkhubjJYV3YtZWY5TU9RSzBDbC1uTjJlV3lqVW94dHRWYUFYMTg3bkJUSHlWUEsyOXdsMjNVUzl2X1VUSk01eTQtT0h5X3hNc2F6Zmoydw?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-11-28 03:55",
-          "headline": "円安で待ったなし！Azureコスト削減法 - 日経クロステック",
+          "published_at": "2026-12-01 10:45",
+          "headline": "LinkX Japan、「2026 Microsoft Japan Partne...",
           "summary": [
-            "【概要】円安で待ったなし！Azureコスト削減法 - 日経クロステック",
-            "円安で待ったなし！Azureコスト削減法 日経クロステック...",
+            "【概要】LinkX Japan、「2026 Microsoft Japan Partner of the Year Awards」の「Microsoft for Startups」カテゴリで受賞 - Infoseek",
+            "LinkX Japan、「2026 Microsoft Japan Partner of the Year Awards...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -70,16 +70,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1796007200_4",
-          "title": "TED、正式な認定プロセスにおいてMicrosoft社の「Support Services ソリューション パートナー認定」を取得 - Infoseek",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNbGVwTTduZXdoU003Mkh1T3haUk8yQTlnYjJIcmFHc1c4b1F4TmJGaUtKOEc4a2J6ODc3alc0Vk9sS0tscVpISXNyYzJFa21WU0xGdk90bmxaWGtPVHRoMk03MzlDUTVWcTZ4cGlKTVRhUQ?oc=5",
+          "id": "azure_1796119651_4",
+          "title": "大手企業からAzureの記録360万件が盗まれたとの疑惑 - eSecurity Planet",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUXhSUUU5S25GSjdHN2lOTzF5NnRFbDlac3RxUzNnNUp0QVNkRVdlZjJmbUtQYVAzTmpGbGJrcllJNGp6Y2FweGNSQ0wwV0l5c3p5aWNZVmtZMm1lLW5ubVZSQ0JJNmdrX0FfbWJoR3k4aG85eFpKZ2JHdURCdGtnRTcxM0gyLUNtOV9pc0p4SWx1OVg1UUR2QzhINUx2enoxSHFuNllwYVdrdDd0WlIw?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-11-27 23:10",
-          "headline": "TED、正式な認定プロセスにおいてMicrosoft社の「Support Ser...",
+          "published_at": "2026-11-30 23:21",
+          "headline": "大手企業からAzureの記録360万件が盗まれたとの疑惑 - eSecurity...",
           "summary": [
-            "【概要】TED、正式な認定プロセスにおいてMicrosoft社の「Support Services ソリューション パートナー認定」を取得 - Infoseek",
-            "TED、正式な認定プロセスにおいてMicrosoft社の「Support Services ソリューション パートナー認...",
+            "【概要】大手企業からAzureの記録360万件が盗まれたとの疑惑 - eSecurity Planet",
+            "大手企業からAzureの記録360万件が盗まれたとの疑惑 eSecurity Planet...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -90,16 +90,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1796007200_5",
-          "title": "AI のフロンティアを支える、セキュリティの基本 - Microsoft Source",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ2J2SjFVTnRUWS1rX3N6R2xIYm13MDRENXAtcTRGcmktbm8wOFYyR3VDY0hmbExWSXNGeXlxUElGUjhQdWp5VGp2eUV6WmxhOUdYb0RHcG1wYWloLUlpMHdsNmZBcmc3UWNIR1hCQVJMZlFBbjBtX0NNU01RRm11a1o4T0lDUW04OGFqOWxZLWFhZ1MzQWtBcE9hOFBlRHlpYnU4?oc=5",
+          "id": "azure_1796119651_5",
+          "title": "AmazonとMicrosoftのクラウドサービス、EUのゲートキーパー規制の対象となる見通し - 関係者 - Mezha.net",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMGE5b0MwTVc1SmlZcVp2b2lEV0g5UlZLOWVMTWNVT0c3NjZLQjBrZmgxLW9FaG0tZEZYNEtYLUtLMXVUTk9Dcnl0TlJRb1BTTVYzX3NLdzI4UVEzYVNXQmtFTFNTYTdxVGlJeHMwLUtPYlhSUzltX1laZTJCb3NNeG9BZjBZbkVWOXZaVm43R0xRN0xGc2tlbkVKcF9CQ0RsdEk4VA?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-11-27 13:57",
-          "headline": "AI のフロンティアを支える、セキュリティの基本 - Microsoft Sou...",
+          "published_at": "2026-11-30 20:19",
+          "headline": "AmazonとMicrosoftのクラウドサービス、EUのゲートキーパー規制の対...",
           "summary": [
-            "【概要】AI のフロンティアを支える、セキュリティの基本 - Microsoft Source",
-            "AI のフロンティアを支える、セキュリティの基本 Microsoft Source...",
+            "【概要】AmazonとMicrosoftのクラウドサービス、EUのゲートキーパー規制の対象となる見通し - 関係者 - Mezha.net",
+            "AmazonとMicrosoftのクラウドサービス、EUのゲートキーパー規制の対象となる見通し - 関係者 Mezha....",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -118,12 +118,12 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1796007200_1",
+          "id": "tesla_1796119652_1",
           "title": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-11-30 10:55",
+          "published_at": "2026-12-01 17:14",
           "headline": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "summary": [
             "【概要】テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
@@ -138,16 +138,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1796007200_2",
-          "title": "テスラ「モデル3」を流用した電動ミニバン「Badger」の勝算と課題 - Business Insider Japan",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtUVVoLVJ2UmZaUTJXbENZQ1ZLVnUyZ1djbzBlZkVZNVRTZUhPb1R2cDd0MENfOHVxdmlVby1ESEFlcGJwRjF3d1ZJSU5HUTF2aERobi0wY2I5b0hna01WY1NmcVE3b0J0ZTc1RVFLckdXSW13Q1BwbjFuU2lSUQ?oc=5",
+          "id": "tesla_1796119652_2",
+          "title": "Tesla、Supercharger割り込み充電に警告 違反繰り返しで利用制限も - 디지털투데이",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcUdaX245cHVrek9PUi11MmNlQnU4d0NkZVdReEMtQWNwb1RZMWo0ZzlHNWw4djNsbXdDX0JRQkUtVjFzZ0NlWDVXaGJvUk1RUWJyLUREbzExekY5MFBIcVdFSEhycHA0ZktBSDlXQ211UTVqbFZZY3EySC1NaWQ5c3RmbjU1Tk1VSEpIeFZRMVFDcDhoYW1ra0prbVBkRGlxVW5CZkhpWU5ZVEdaRTVabEw5RjZRaUJ3R3RMY1NxUE4zYlJ1aTMteVY2LVVFUjQ?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-11-30 10:30",
-          "headline": "テスラ「モデル3」を流用した電動ミニバン「Badger」の勝算と課題 - Bus...",
+          "published_at": "2026-12-01 15:04",
+          "headline": "Tesla、Supercharger割り込み充電に警告 違反繰り返しで利用制限も...",
           "summary": [
-            "【概要】テスラ「モデル3」を流用した電動ミニバン「Badger」の勝算と課題 - Business Insider Japan",
-            "テスラ「モデル3」を流用した電動ミニバン「Badger」の勝算と課題 Business Insider Japan...",
+            "【概要】Tesla、Supercharger割り込み充電に警告 違反繰り返しで利用制限も - 디지털투데이",
+            "Tesla、Supercharger割り込み充電に警告 違反繰り返しで利用制限も 디지털투데이...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -158,16 +158,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1796007200_3",
-          "title": "スペースXとテスラ、合併合意に近づく 「マスク帝国」統合へ - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZmVaS2ZRLUs2R1BOVmpUME80aWhrV1owc3MwX1BDcTBUbmpTa08wSXZjM2x3LUtzYmNIc2tuTFl4X3NvcFk4cEtNNzE1cldJM3QyWTZSTnVxakdGZWZ1SXJlOXZJZC11eDVjcWJqNnN1VGxRM28xU0FMa2hMZ25RUVdxUDNPbXoyZzR6YzBvSjhtdXJHYWdOZ1JLMnpNa2Flb3c?oc=5",
+          "id": "tesla_1796119652_3",
+          "title": "テスラとスペースXの合併、ウォール街で評価分かれる CLSAは目標株価を520ドルに引き上げ、アイブス氏は「双方にプラス」 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85ZU5RMG5xWGdydW1hek1VOEJRQjhUeXRQMVBIOU45UXEtN0pCNHlyVHl4RElQUWhqVTFOUUhOZjQxNzJyUW8xMWVpVkc0SDczV01SQmFhZ3NaekprVGR5QndoZFcxN1p5UWRHSVFxWVlyQWxo?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-11-30 07:40",
-          "headline": "スペースXとテスラ、合併合意に近づく 「マスク帝国」統合へ - WSJ",
+          "published_at": "2026-12-01 09:05",
+          "headline": "テスラとスペースXの合併、ウォール街で評価分かれる CLSAは目標株価を520ド...",
           "summary": [
-            "【概要】スペースXとテスラ、合併合意に近づく 「マスク帝国」統合へ - WSJ",
-            "スペースXとテスラ、合併合意に近づく 「マスク帝国」統合へ WSJ...",
+            "【概要】テスラとスペースXの合併、ウォール街で評価分かれる CLSAは目標株価を520ドルに引き上げ、アイブス氏は「双方にプラス」 - BigGo ファイナンス",
+            "テスラとスペースXの合併、ウォール街で評価分かれる CLSAは目標株価を520ドルに引き上げ、アイブス氏は「双方にプラス...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -178,16 +178,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1796007200_4",
-          "title": "テスラ ドイツでロボタクシー「Cybercab」を年間最大100万台量産へ 5200億円投資 - 自動運転ラボ",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sOG9Ldnl1cnBrQXRaTm1zTkpDTVQ1UnVDWlN3bUFIa01peklLeER0WGx0MkphMm94OUFRNGVPTW15SVA2RW1PWA?oc=5",
+          "id": "tesla_1796119652_4",
+          "title": "【調査レポート】世界のロボタクシー商用化の動向～Waymo Tesla・中国勢、そして日本導入の現実解 - レスポンス（Response.jp）",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WTXUxdVBBY0FOOVR4YWdvZ3Rfb0hRbFB5YVlWTjV4SnBhU1RRdldlSGdLcG16ODB4SVlmQ2NabWIzY1pwdURTajUxOFBHN2hsMzNTc1cyMmlDWlNzeHZB?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-11-30 07:06",
-          "headline": "テスラ ドイツでロボタクシー「Cybercab」を年間最大100万台量産へ 52...",
+          "published_at": "2026-12-01 09:00",
+          "headline": "【調査レポート】世界のロボタクシー商用化の動向～Waymo Tesla・中国勢、...",
           "summary": [
-            "【概要】テスラ ドイツでロボタクシー「Cybercab」を年間最大100万台量産へ 5200億円投資 - 自動運転ラボ",
-            "テスラ ドイツでロボタクシー「Cybercab」を年間最大100万台量産へ 5200億円投資 自動運転ラボ...",
+            "【概要】【調査レポート】世界のロボタクシー商用化の動向～Waymo Tesla・中国勢、そして日本導入の現実解 - レスポンス（Response.jp）",
+            "【調査レポート】世界のロボタクシー商用化の動向～Waymo Tesla・中国勢、そして日本導入の現実解 レスポンス（Re...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -198,16 +198,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1796007200_5",
-          "title": "テスラ、サイバーキャブを個人販売 月額課金型の事業へ転換 - 日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5laklZdVZXU0w2by1pMlI4ZkE0aGR5NERfTjVoVWpSb25vX3dsWEJYN0lzbU5CSjRRaEI5OXlMQnJRNU5XbU9uNDdEX3VkNDZyRmdpN1ZOMWlQUElsTWJmNGhJT2F2OXpFZ0FWNQ?oc=5",
+          "id": "tesla_1796119652_5",
+          "title": "スペースX・テスラ迫る統合、株式交換へ詰めの協議 2社の株価上昇 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5M3g0Z1hUa09rV2xHT0VuRVlUZXJQMXhrYThLODJRczF5dm1YSGNNZXhld01FaExBQWxuY3J5N0Z5RGZScGRESE52WDBmZnFjckVNTEp0VVRudVY5RDJtWS1wNUZYTktvcjhkTA?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-11-30 05:00",
-          "headline": "テスラ、サイバーキャブを個人販売 月額課金型の事業へ転換 - 日本経済新聞",
+          "published_at": "2026-12-01 05:05",
+          "headline": "スペースX・テスラ迫る統合、株式交換へ詰めの協議 2社の株価上昇 - 日本経済新...",
           "summary": [
-            "【概要】テスラ、サイバーキャブを個人販売 月額課金型の事業へ転換 - 日本経済新聞",
-            "テスラ、サイバーキャブを個人販売 月額課金型の事業へ転換 日本経済新聞...",
+            "【概要】スペースX・テスラ迫る統合、株式交換へ詰めの協議 2社の株価上昇 - 日本経済新聞",
+            "スペースX・テスラ迫る統合、株式交換へ詰めの協議 2社の株価上昇 日本経済新聞...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -226,16 +226,16 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1796007201_1",
-          "title": "AIエージェントを利用するエンドポイント向けセキュリティサービスを提供開始 リスクの可視化・制御で、企業の安全なAI活用を支援 - ＪＢＣＣホールディングス株式会社",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WMVJLby14RXJUODhvU0J4Wl9NU2JGNlNVaThFd1JSVHZ1ZGhBa2FfT0NYTDRhZHN3NWhRLUJJYXlWOUVWLXRPNk1iSTNTMUppdWd2RU9pVWhiU1VwLUk3TnRn?oc=5",
+          "id": "ai_1796119653_1",
+          "title": "自治体DX事例｜生成AIの活用 - 自治体通信Online",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBma2VabVI3d1laQnRBNktERXI4NEhuR0QxaEpRQWxxRkNXNTgwZnJGWmVmang2eTltbTAwU0JmMjF6amh1SjB0Q2F1UFUySldOSGU2VUx4dGgwRkU2QXFrMnhMWkQ?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-11-30 11:33",
-          "headline": "AIエージェントを利用するエンドポイント向けセキュリティサービスを提供開始 リス...",
+          "published_at": "2026-12-01 18:23",
+          "headline": "自治体DX事例｜生成AIの活用 - 自治体通信Online",
           "summary": [
-            "【概要】AIエージェントを利用するエンドポイント向けセキュリティサービスを提供開始 リスクの可視化・制御で、企業の安全なAI活用を支援 - ＪＢＣＣホールディングス株式会社",
-            "AIエージェントを利用するエンドポイント向けセキュリティサービスを提供開始 リスクの可視化・制御で、企業の安全なAI活用...",
+            "【概要】自治体DX事例｜生成AIの活用 - 自治体通信Online",
+            "自治体DX事例｜生成AIの活用 自治体通信Online...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -246,16 +246,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1796007201_2",
-          "title": "エージェント時代のAIガバナンス ～経営・プロセス・技術の3層ガードレールによる攻めと守りの両立～｜ウェビナー開催レポート - Nomura Research Institute (NRI)",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02TnI1bEplMHpJUVU2VTV4ZWtNVXhCSlU1T09iaGtKNDVCbVFqSWd6Y29xNVV3MXdiaFo0TFVnQ3lDck14bDNKMGRpYmJGbHJhMDFTNmgtWmlnMzRrSm56N0gwTnZxTkREUUE?oc=5",
+          "id": "ai_1796119653_2",
+          "title": "資源・エネルギー戦略調査会 AIデータセンター等による電力需要の増加に対応した電力供給の確保に関する提言 - 自由民主党",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6cy0yc3paeFB5c3hPWDhSZkdxTy1VczdrOEcyc2p1cUNoaDhZeXI4VXZyc2M5bFA3ZTc2TVY3U0VfX2RJSkRad2lNdFVlc2ZGN0xWSUI4dw?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-11-30 11:00",
-          "headline": "エージェント時代のAIガバナンス ～経営・プロセス・技術の3層ガードレールによる...",
+          "published_at": "2026-12-01 17:11",
+          "headline": "資源・エネルギー戦略調査会 AIデータセンター等による電力需要の増加に対応した電...",
           "summary": [
-            "【概要】エージェント時代のAIガバナンス ～経営・プロセス・技術の3層ガードレールによる攻めと守りの両立～｜ウェビナー開催レポート - Nomura Research Institute (NRI)",
-            "エージェント時代のAIガバナンス ～経営・プロセス・技術の3層ガードレールによる攻めと守りの両立～｜ウェビナー開催レポー...",
+            "【概要】資源・エネルギー戦略調査会 AIデータセンター等による電力需要の増加に対応した電力供給の確保に関する提言 - 自由民主党",
+            "資源・エネルギー戦略調査会 AIデータセンター等による電力需要の増加に対応した電力供給の確保に関する提言 自由民主党...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -266,16 +266,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1796007201_3",
-          "title": "生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年12月号） | ナレッジ・コラム - MRI 三菱総合研究所",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEZDFycFU4MW44LUlQeC1zNlFRRnlucGdYQXZheW5Pdk1NSi01cV9hcEFRblp4cUJzTEJLNTFWdTNPUkdWM3NVbGZUR1I0aTR3STJBNVNHekk4X1ZLR3IyZGp2QVppSzRjTmc?oc=5",
+          "id": "ai_1796119653_3",
+          "title": "真庭市とNTT西日本、生成AIを活用した体験型の脱炭素市民会議を開催 - NTT西日本",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oSlR1bF93YUxydmF2aUM4VXpmT2drOXRhRGVVc0t0MXpad1ZrUms0Z0ZMQjZtUXE1eVlneGo2dGJXVXlrcHlFaEhWVHZCUmVwcFV3V0l6Q25NWnNtSUE?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-11-30 10:07",
-          "headline": "生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年1...",
+          "published_at": "2026-12-01 15:07",
+          "headline": "真庭市とNTT西日本、生成AIを活用した体験型の脱炭素市民会議を開催 - NTT...",
           "summary": [
-            "【概要】生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年12月号） | ナレッジ・コラム - MRI 三菱総合研究所",
-            "生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年12月号） | ナレッジ・コラム MRI ...",
+            "【概要】真庭市とNTT西日本、生成AIを活用した体験型の脱炭素市民会議を開催 - NTT西日本",
+            "真庭市とNTT西日本、生成AIを活用した体験型の脱炭素市民会議を開催 NTT西日本...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -286,16 +286,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1796007201_4",
-          "title": "Google復活の原動力は「AIがAIを作る力」だった 開発トップが明言 - 株式会社エクサウィザーズ",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VSTJKTWhneFJlMnRjbEZUWXl3cXc1cmhGbm0wNWItbVFBQ2wzNDBXMURnMGhYR3ZoSjVVSVJBTWx4VmtYQXhnZXp4cms5bUJENVVIeV94MkNwVExmTmxDS2h1TWcwUQ?oc=5",
+          "id": "ai_1796119653_4",
+          "title": "「AI暴走」流行語10選 受賞者が“不穏”な発言「来年の流行語までに人類が存続していることを願う」（スポニチアネックス） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XMlVsU09hU21faFJRTlVMTEd5MEFJYWpCdVdzU0xKTEM0c05ZSklKcHVzSk8zVGcyZnJ6VDZST2xJT2xTRzQ5ajJ0RGtFYlNfZU96cWdiN0RrdnBDN0EzYmdEclBqWFpsaWx4YW1oTTJXZjFKTkdqcDgwbnRLbnc?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-11-30 09:36",
-          "headline": "Google復活の原動力は「AIがAIを作る力」だった 開発トップが明言 - 株...",
+          "published_at": "2026-12-01 14:42",
+          "headline": "「AI暴走」流行語10選 受賞者が“不穏”な発言「来年の流行語までに人類が存続し...",
           "summary": [
-            "【概要】Google復活の原動力は「AIがAIを作る力」だった 開発トップが明言 - 株式会社エクサウィザーズ",
-            "Google復活の原動力は「AIがAIを作る力」だった 開発トップが明言 株式会社エクサウィザーズ...",
+            "【概要】「AI暴走」流行語10選 受賞者が“不穏”な発言「来年の流行語までに人類が存続していることを願う」（スポニチアネックス） - Yahoo!ニュース",
+            "「AI暴走」流行語10選 受賞者が“不穏”な発言「来年の流行語までに人類が存続していることを願う」（スポニチアネックス）...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -306,16 +306,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1796007201_5",
-          "title": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す - NHKニュース",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4XzhsYmNsQkZrYWhzb2FoMUNqN1NzLXFLZnpReVBwcU9NUW5rRF81TFRMQzhjRGhSYWJ5NFlEWmxPWGNEUDNBYl9Cei1PZ0U2SmptMkxKenNUMFZJejI4?oc=5",
+          "id": "ai_1796119653_5",
+          "title": "COMMENTARY: コラム：ＡＩバブル崩壊か、米株価は大底見えず 一段安に要警戒 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zREItTnh3emVnX2pTUHFGUVBmcDBTc1R2eWlXempsdExxZWZBS2dyT1JiejFKMF91ZjdXdnVUUXdKYVEwMl9KYUdfaFJPQnJvMzFvMGl4MkNXWXhWa0ZIUWtMTFpjVG9OdEFNaFgzTGVjaWFwT2g4OEZLRGl1UQ?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-11-30 06:38",
-          "headline": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す - NHKニュ...",
+          "published_at": "2026-12-01 12:46",
+          "headline": "COMMENTARY: コラム：ＡＩバブル崩壊か、米株価は大底見えず 一段安に要...",
           "summary": [
-            "【概要】生成AI専門企業「Sakana AI」 早ければ来年の上場目指す - NHKニュース",
-            "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す NHKニュース...",
+            "【概要】COMMENTARY: コラム：ＡＩバブル崩壊か、米株価は大底見えず 一段安に要警戒 - Reuters",
+            "COMMENTARY: コラム：ＡＩバブル崩壊か、米株価は大底見えず 一段安に要警戒 Reuters...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
