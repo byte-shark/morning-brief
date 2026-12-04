@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年12月04日 06:07",
-  "updated_at_iso": "2026-12-04T06:07:38.280339+09:00",
+  "updated_at": "2026年12月04日 19:46",
+  "updated_at_iso": "2026-12-04T19:46:23.385619+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,7 +10,47 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1796332058_1",
+          "id": "azure_1796381184_1",
+          "title": "AZPower、「2026 Microsoft Japan Partner of the Year Awards」の「Migrate & Modernize Your Estate」アワードを受賞 - Infoseek",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xOUl1Nmx5Zzd4RGZ2X0VXRktDNGFkTld6VGYyaEZoYktyNWpHNU9lemZXUDJVT3dQQm1pVlNicE5rWUhsTXhTNF9TTlJfUUp1ZDFCY0J1d2lpbTExX3V5SFg5Q3Q5U3h5VmdVY3d6VS1Qdw?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-04 16:30",
+          "headline": "AZPower、「2026 Microsoft Japan Partner of...",
+          "summary": [
+            "【概要】AZPower、「2026 Microsoft Japan Partner of the Year Awards」の「Migrate & Modernize Your Estate」アワードを受賞 - Infoseek",
+            "AZPower、「2026 Microsoft Japan Partner of the Year Awards」の「M...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1796381184_2",
+          "title": "ナレッジコミュニケーション、2026 Microsoft Japan Partner of the Year - ニコニコニュース",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zQlBTckRZMmxDcmZneUkwam1HbG5ESURSR1Q0ZDR0YXhpcDVfb2RndWZHY1lXbWJTZGlZN09tWl9OQjZoeGxOcEZGeE9KVHpYUzBoN3IxbzNVd0tVSGlYR0pwbkk4VzZ0?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-04 10:45",
+          "headline": "ナレッジコミュニケーション、2026 Microsoft Japan Partn...",
+          "summary": [
+            "【概要】ナレッジコミュニケーション、2026 Microsoft Japan Partner of the Year - ニコニコニュース",
+            "ナレッジコミュニケーション、2026 Microsoft Japan Partner of the Year ニコニコニ...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1796381184_3",
           "title": "Snowflake、好調な業績見通しと新CFO就任を発表 Microsoft Azureへのコミットメントを数十億ドル規模に増額 - BigGo ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWbEl4VWk5d0lUY0VJVF9hVXAxa3F0T2xybWltUFAyYkFfYm4wcnkwb3gzWHNWSkxYRHdPSHJ4TWRXdTMwT3ZBeWNOR19pSlBmRllzZGFPY200S0FJM185ZnQtcm00QkRXcFdGc1AyTGNSMDhl?oc=5",
           "source": "Google News (Azure)",
@@ -30,47 +70,7 @@
           "importance": 3
         },
         {
-          "id": "azure_1796332058_2",
-          "title": "S&J、「My SOC 365」の週次レポートを強化 SCS評価制度の対応状況やAzureのセキュリティ・費用を可視化 - クラウド Watch",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TRTRCOVB6akN6aHpTVDJpamI4N01oYndhcFFNdWNIcnRTNmhIaXhiUW1JOXhyYzVQVHNRNnVWS0VleGdSYVAwNHpXTEhYcFAwRkZJamtBS1RKOWpoaERFMnlGX2dXYW8?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-03 16:40",
-          "headline": "S&J、「My SOC 365」の週次レポートを強化 SCS評価制度の対応状況や...",
-          "summary": [
-            "【概要】S&J、「My SOC 365」の週次レポートを強化 SCS評価制度の対応状況やAzureのセキュリティ・費用を可視化 - クラウド Watch",
-            "S&J、「My SOC 365」の週次レポートを強化 SCS評価制度の対応状況やAzureのセキュリティ・費用を可視化 ...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1796332058_3",
-          "title": "Snowflake、Azureに今後5年で数十億ドル投資 MicrosoftとAI連携拡大 - 디지털투데이",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc1FCd1dndDVaNWFYalRTVDBuSTBWS2RmOXhIY21PMC1udTR5YzlQOGFLTWtIR3hUZ1d1RTV5SUlTWldPN3ZRUktlcWxUdC1zUi1hRlhtd2RyY1RrTWhsZU1ldU9sUDJla3RfNFk2WFhWVzdMVm5PazIwTThISjUyQl9LdjJzQXhfckJDOHZBMFdkODdnaHZ2cS1FXzBBSTZibnFWQVNGZUZKUi1mb29DcGN5UEYwdi1jQm9qSkhTRlZEQ1RSV2lZTjg1eHhoeEVXeWw5LWctX3VIZFkzS1E4Yg?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-03 13:33",
-          "headline": "Snowflake、Azureに今後5年で数十億ドル投資 MicrosoftとA...",
-          "summary": [
-            "【概要】Snowflake、Azureに今後5年で数十億ドル投資 MicrosoftとAI連携拡大 - 디지털투데이",
-            "Snowflake、Azureに今後5年で数十億ドル投資 MicrosoftとAI連携拡大 디지털투데이...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1796332058_4",
+          "id": "azure_1796381184_4",
           "title": "Azure Developer CLI、Microsoft Foundry拡張機能が一般提供に - CodeZine",
           "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94RElzZVdNek1wangyejZnM3ZLS0pCLUxnczJKRUc4NzBiRTZLTTlhaDNnVmNzTEQycjJ0LVJUTEJyaW1RRTR1Zjd4RW12Zw?oc=5",
           "source": "Google News (Azure)",
@@ -90,7 +90,7 @@
           "importance": 3
         },
         {
-          "id": "azure_1796332058_5",
+          "id": "azure_1796381184_5",
           "title": "北國銀行がシステム外販を視野に入れ「北國クラウドバンキング」を刷新、Azure Container Apps の活用で運用コストを約 20％ 削減、開発効率も大幅に向上 - Microsoft",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMGpUY2FrbGVteHR3U1FjMHBrQjdzNjdqS0l3aUt4dzAzaldnRWVFMkFYbGRLRjRPc2dFQlJXOUE3cnA1eFhKUG5sYVZaUC1fV2NGYmVyRVlod0JMdlY1RHVpQUtjUWlOelVoOS04YzZzQWN6SUVOVF9lUUNJVmJFbUxVWHd1LVJsQmNQU0NBdUtsM1lnTFE?oc=5",
           "source": "Google News (Azure)",
@@ -118,52 +118,12 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1796332059_1",
-          "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
-          "link": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
-          "source": "Electrek (Tesla)",
-          "is_official": true,
-          "published_at": "2026-12-04 05:38",
-          "headline": "Tesla is losing its Fremont racism trial...",
-          "summary": [
-            "【概要】Tesla is losing its Fremont racism trial, and damages are uncapped",
-            "A California judge has sided with the state in its race disc...",
-            "情報提供元: Electrek (Tesla)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 4
-        },
-        {
-          "id": "tesla_1796332059_2",
-          "title": "Market Chatter: Tesla Shareholders Likely to Press Musk for Update on SpaceX Merger Talks - Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTUyalJCTjVldmhxSlhvM05XOHJmTnVfYlUzTEVrdFJORzI3cGN0eDUxb2pDMFlvSkNKcGh6R3ZUR01zcjVxR3p3bURVQWYta19PWVFPY202X1NrTlByVXBhV2I1WXUwT1FBc0ZUQWtxemlnUW41cXM5LVVfS0h4dGR2QkVlWVlqbjBzQmVIdlowN092Q1hib1FtVjJEbnY0bHgxWUdlQWh5WUZRSHc?oc=5",
-          "source": "Google News (Tesla)",
-          "is_official": false,
-          "published_at": "2026-12-04 05:21",
-          "headline": "Market Chatter: Tesla Shareholders Likel...",
-          "summary": [
-            "【概要】Market Chatter: Tesla Shareholders Likely to Press Musk for Update on SpaceX Merger Talks - Moomoo",
-            "Market Chatter: Tesla Shareholders Likely to Press Musk for ...",
-            "情報提供元: Google News (Tesla)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "tesla_1796332059_3",
+          "id": "tesla_1796381184_1",
           "title": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-04 04:06",
+          "published_at": "2026-12-04 19:07",
           "headline": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "summary": [
             "【概要】テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
@@ -178,16 +138,36 @@
           "importance": 3
         },
         {
-          "id": "tesla_1796332059_4",
-          "title": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
-          "link": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/",
+          "id": "tesla_1796381184_2",
+          "title": "Teslaの第3四半期決算をどう見るか 利益減少の中で進むヒューマノイド「Optimus」製品化と課題（2026年10月28日）【編集長のロボトピ！】 - ロボスタ",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WTE43c21wR1dBcE9JdERXSkNZaEYzanV2eE9KMWJRcmZfTG41eVNidW13MndGWDhYMkZMdGM3eWVzUFhCTWlXRG5DSUhfdXNUaUFkV0EwSlRRZEU3Q29QQlhBSE8?oc=5",
+          "source": "Google News (Tesla)",
+          "is_official": false,
+          "published_at": "2026-12-04 13:00",
+          "headline": "Teslaの第3四半期決算をどう見るか 利益減少の中で進むヒューマノイド「Opt...",
+          "summary": [
+            "【概要】Teslaの第3四半期決算をどう見るか 利益減少の中で進むヒューマノイド「Optimus」製品化と課題（2026年10月28日）【編集長のロボトピ！】 - ロボスタ",
+            "Teslaの第3四半期決算をどう見るか 利益減少の中で進むヒューマノイド「Optimus」製品化と課題（2026年10月...",
+            "情報提供元: Google News (Tesla)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "tesla_1796381184_3",
+          "title": "Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet",
+          "link": "https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/",
           "source": "Electrek (Tesla)",
           "is_official": true,
-          "published_at": "2026-12-04 01:10",
-          "headline": "Tesla reportedly kills AI4.5 chip, leavi...",
+          "published_at": "2026-12-04 09:41",
+          "headline": "Musk admits Tesla’s first Cybercab sales...",
           "summary": [
-            "【概要】Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
-            "AI4.5, the chip Tesla planned as the successor to AI4 in its...",
+            "【概要】Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet",
+            "Elon Musk told shareholders at Tesla’s 2026 annual meeting t...",
             "情報提供元: Electrek (Tesla)"
           ],
           "key_points": [
@@ -198,24 +178,44 @@
           "importance": 4
         },
         {
-          "id": "tesla_1796332059_5",
-          "title": "Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
-          "link": "https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/",
-          "source": "Electrek (Tesla)",
-          "is_official": true,
-          "published_at": "2026-12-03 23:25",
-          "headline": "Musk’s bitcoin bet at Tesla and SpaceX i...",
+          "id": "tesla_1796381184_4",
+          "title": "マスク氏、Tesla株主総会でBitcoin擁護「希少性の設計は卓越、長期見通しは明るい」 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPSEZUTC1PVk00VThidFhDMTFSR3FZRGdsT09fQjJuRE1KNHRocWQtM1Vjd1FzNkJIN1Z5SWF6VlJjaXB3Z1RiUnlSU19JU21HZ3d1b0tsUWg2U2UzcndJcEk5aTVhWl9odzRab3haR2lmMHhQ?oc=5",
+          "source": "Google News (Tesla)",
+          "is_official": false,
+          "published_at": "2026-12-04 08:55",
+          "headline": "マスク氏、Tesla株主総会でBitcoin擁護「希少性の設計は卓越、長期見通し...",
           "summary": [
-            "【概要】Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
-            "Bitcoin crashed to about $51,000 on Thursday, and the two El...",
-            "情報提供元: Electrek (Tesla)"
+            "【概要】マスク氏、Tesla株主総会でBitcoin擁護「希少性の設計は卓越、長期見通しは明るい」 - BigGo ファイナンス",
+            "マスク氏、Tesla株主総会でBitcoin擁護「希少性の設計は卓越、長期見通しは明るい」 BigGo ファイナンス...",
+            "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
+        },
+        {
+          "id": "tesla_1796381184_5",
+          "title": "テスラ、スペースX統合計画「進展中」と総会で説明 年内発表の報道 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjWkw5bmNueE8xSnpXUlFsNENmMUFmekxGR3ZKTDh1S0NNYi1lSWJpc0ItS3E1eGJEX2xTV1dFTXRXZHBQMmEzdzRYUmZISXREbnBoN3hNaFV0ckVfanRXcVB6Q0VVS3E0MFhnaw?oc=5",
+          "source": "Google News (Tesla)",
+          "is_official": false,
+          "published_at": "2026-12-04 08:30",
+          "headline": "テスラ、スペースX統合計画「進展中」と総会で説明 年内発表の報道 - 日本経済新...",
+          "summary": [
+            "【概要】テスラ、スペースX統合計画「進展中」と総会で説明 年内発表の報道 - 日本経済新聞",
+            "テスラ、スペースX統合計画「進展中」と総会で説明 年内発表の報道 日本経済新聞...",
+            "情報提供元: Google News (Tesla)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
         }
       ]
     },
@@ -226,96 +226,96 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1796332060_1",
-          "title": "AI CoEが機能するには土台となるDX戦略が不可欠【第3回】 - デジタルクロス",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rRFZ0MDlVVWJNR3NmR2RreDJLSElPaUhBaFh6dm5xTEJkb1JNRExGQ01ZcExScHVFQ19tOXhVVWRKckVSTGdidTBlcmhJOGpOZllsQ1pZMDFxNnFBWThrU3RmdlE1MHBuaDJSMmhDUUVUN3ZJbEE?oc=5",
-          "source": "Google News (AI)",
-          "is_official": false,
-          "published_at": "2026-12-04 06:00",
-          "headline": "AI CoEが機能するには土台となるDX戦略が不可欠【第3回】 - デジタルクロ...",
-          "summary": [
-            "【概要】AI CoEが機能するには土台となるDX戦略が不可欠【第3回】 - デジタルクロス",
-            "AI CoEが機能するには土台となるDX戦略が不可欠【第3回】 デジタルクロス...",
-            "情報提供元: Google News (AI)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "ai_1796332060_2",
-          "title": "はじめに：『データ分析の未来 生成AIが実現する「データで成果を出す組織」』 - 日経BOOKプラス",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhaVJFV2VKMHRxUC1MNGYzaEJBWXhvd3hnSG5hSHl1aGpDQlZEZmtfXzNEdlRjWjM5MWpOTzNpWERwRGRRcjlDTVMyc2dhT3dibEJpUWtxMHYzTF9uMWV0azUtT2pjMFhHdTlXUg?oc=5",
-          "source": "Google News (AI)",
-          "is_official": false,
-          "published_at": "2026-12-04 05:02",
-          "headline": "はじめに：『データ分析の未来 生成AIが実現する「データで成果を出す組織」』 -...",
-          "summary": [
-            "【概要】はじめに：『データ分析の未来 生成AIが実現する「データで成果を出す組織」』 - 日経BOOKプラス",
-            "はじめに：『データ分析の未来 生成AIが実現する「データで成果を出す組織」』 日経BOOKプラス...",
-            "情報提供元: Google News (AI)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "ai_1796332060_3",
-          "title": "(株)ユビキタスＡＩ【3858】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LNUpnN0duS1V0QldLYnBYLUU0VjBNclVfUjBYeFc0VjhQalpBb3RHdnR1WkZmUE9DTkJUMS1jV2sxQldQeVJQanRFRXFkMlE5WWc?oc=5",
-          "source": "Google News (AI)",
-          "is_official": false,
-          "published_at": "2026-12-04 03:31",
-          "headline": "(株)ユビキタスＡＩ【3858】：株価・株式情報（夜間PTS含む） - Yaho...",
-          "summary": [
-            "【概要】(株)ユビキタスＡＩ【3858】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-            "(株)ユビキタスＡＩ【3858】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス...",
-            "情報提供元: Google News (AI)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "ai_1796332060_4",
-          "title": "Introducing mid-conversation instructions in the Gemini API",
-          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-          "source": "Google AI Blog",
-          "is_official": true,
-          "published_at": "2026-12-04 03:00",
-          "headline": "Introducing mid-conversation instruction...",
-          "summary": [
-            "【概要】Introducing mid-conversation instructions in the Gemini API",
-            "Mid-conversation instruction and tool changes preview...",
-            "情報提供元: Google AI Blog"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 4
-        },
-        {
-          "id": "ai_1796332060_5",
+          "id": "ai_1796381186_1",
           "title": "有罪、とAIは告げたの最新情報 - NHK",
           "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YY05NVHhiUU1nX2ZvaUNPbU1ZUF9PamR6S0txQmNudllFVXhpWktNWHExamVnY3J6ejFxTmVFZ3RvU2s1dnBJTTBrNA?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-04 02:48",
+          "published_at": "2026-12-04 18:47",
           "headline": "有罪、とAIは告げたの最新情報 - NHK",
           "summary": [
             "【概要】有罪、とAIは告げたの最新情報 - NHK",
             "有罪、とAIは告げたの最新情報 NHK...",
+            "情報提供元: Google News (AI)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "ai_1796381186_2",
+          "title": "JR馬喰町駅突き落とし事件 AIで作成された事件直前の画像がSNSで拡散（テレビ朝日系（ANN）） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Pd0x0VnBUM0V3ekxjcE5XUGVHb2RqYU5qV214U254aG5oa2FPbVFULUxvVnJEUGp0OFlmR1BLVkJyNWZOOTU4RTVQM05lZmlobVg5Mi1HZVZRaFlZVFlQdXgydEpHQ2JrOXJUaWZpUmdjS1EzRjVTOGJCdDktdnc?oc=5",
+          "source": "Google News (AI)",
+          "is_official": false,
+          "published_at": "2026-12-04 18:32",
+          "headline": "JR馬喰町駅突き落とし事件 AIで作成された事件直前の画像がSNSで拡散（テレビ...",
+          "summary": [
+            "【概要】JR馬喰町駅突き落とし事件 AIで作成された事件直前の画像がSNSで拡散（テレビ朝日系（ANN）） - Yahoo!ニュース",
+            "JR馬喰町駅突き落とし事件 AIで作成された事件直前の画像がSNSで拡散（テレビ朝日系（ANN）） Yahoo!ニュース...",
+            "情報提供元: Google News (AI)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "ai_1796381186_3",
+          "title": "オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQczY2WV9uRUtGeDJ1Zl90NUdTWWE5b3o5NHdnMmJvYzdPTlhLdnhUYTVBRGhjaWtJdmE1RzBELU9oTS12WWljckFtbXpSS3ZyenJpaXZnc2ZlekZUbEtrXzdBUlVSOFpMUlBONWQySFl6cFhfWWt3MHV0WDdrdTBnbmw5OWZLVFZtRF9SY2dmMWk?oc=5",
+          "source": "Google News (AI)",
+          "is_official": false,
+          "published_at": "2026-12-04 16:25",
+          "headline": "オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ - Reuters",
+          "summary": [
+            "【概要】オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ - Reuters",
+            "オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ Reuters...",
+            "情報提供元: Google News (AI)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "ai_1796381186_4",
+          "title": "ソフトバンクＧ---大幅反落、オープンAIの報道が重しに - 株探",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wSGQwWDdZNHgtUXlOZkRCc2FUeXhwdnRwS25CUm9pRUNIeS1FNFhvaG1ZWC1YM2JqYnF6VmhyUmNOdEVyaVduRlpSZUQ2UG50YS04RmJzZGcxY0N6cUx0Zg?oc=5",
+          "source": "Google News (AI)",
+          "is_official": false,
+          "published_at": "2026-12-04 14:42",
+          "headline": "ソフトバンクＧ---大幅反落、オープンAIの報道が重しに - 株探",
+          "summary": [
+            "【概要】ソフトバンクＧ---大幅反落、オープンAIの報道が重しに - 株探",
+            "ソフトバンクＧ---大幅反落、オープンAIの報道が重しに 株探...",
+            "情報提供元: Google News (AI)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "ai_1796381186_5",
+          "title": "計算資源制約を打破するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術でTransformerのLLMを10倍高速化 - Fujitsu Global",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6cGNWRUZwOE8xeHl4NnFKX0dKSFpaWEFTcVRwOEJ2ejU4MWNCejRqakc2RnBvSngxOWNmLXZaYXA4MldLUHoxeDhwRl9NdTl6dWNad3ZwWXN2YlZfR2E0?oc=5",
+          "source": "Google News (AI)",
+          "is_official": false,
+          "published_at": "2026-12-04 10:56",
+          "headline": "計算資源制約を打破するAIアーキテクチャ「Fujitsu Kozuchi PHO...",
+          "summary": [
+            "【概要】計算資源制約を打破するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術でTransformerのLLMを10倍高速化 - Fujitsu Global",
+            "計算資源制約を打破するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術でTransfo...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
