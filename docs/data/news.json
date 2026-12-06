@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年12月05日 12:00",
-  "updated_at_iso": "2026-12-05T12:00:03.723105+09:00",
+  "updated_at": "2026年12月06日 11:38",
+  "updated_at_iso": "2026-12-06T11:38:15.120238+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,16 +10,16 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1796439604_1",
-          "title": "AZPower、「2026 Microsoft Japan Partner of the Year Awards」の「Migrate & Modernize Your Estate」アワードを受賞 - PR TIMES",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82aEpCcUJFMk4wdnVvb19NR0JJVDMyV0ViRjNNQkVxR0tidEJwMmpldk5xcXd2cGEwclh2alNOTzFYeFpva2hkZHlkd2Y0aG9yTFV4bGhSWTBpcm9MV3NaMUlYUkFEMF9kYXc?oc=5",
+          "id": "azure_1796524695_1",
+          "title": "2026 Microsoft Japan Partner of the Year Awardsにおいて「Financial Servicesアワード」を受賞 - Infoseek",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhNEVIYTh3dVlKYm1QVEd0VjdSWkpLcE5YeGo2WFNXVW9VcHpIdnBDU3NGUWlGUTJudTZtQUlxcU1rRVVGMmFxUXpERXF5bjA2MVZUSmtRRFNmdWFVdTRVeEZocXY3X0J5TVI3TVkxck41dw?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-04 16:30",
-          "headline": "AZPower、「2026 Microsoft Japan Partner of...",
+          "published_at": "2026-12-04 23:40",
+          "headline": "2026 Microsoft Japan Partner of the Year...",
           "summary": [
-            "【概要】AZPower、「2026 Microsoft Japan Partner of the Year Awards」の「Migrate & Modernize Your Estate」アワードを受賞 - PR TIMES",
-            "AZPower、「2026 Microsoft Japan Partner of the Year Awards」の「M...",
+            "【概要】2026 Microsoft Japan Partner of the Year Awardsにおいて「Financial Servicesアワード」を受賞 - Infoseek",
+            "2026 Microsoft Japan Partner of the Year Awardsにおいて「Financia...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -30,7 +30,7 @@
           "importance": 3
         },
         {
-          "id": "azure_1796439604_2",
+          "id": "azure_1796524695_2",
           "title": "Snowflake、好調な業績見通しと新CFO就任を発表 Microsoft Azureへのコミットメントを数十億ドル規模に増額 - BigGo ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWbEl4VWk5d0lUY0VJVF9hVXAxa3F0T2xybWltUFAyYkFfYm4wcnkwb3gzWHNWSkxYRHdPSHJ4TWRXdTMwT3ZBeWNOR19pSlBmRllzZGFPY200S0FJM185ZnQtcm00QkRXcFdGc1AyTGNSMDhl?oc=5",
           "source": "Google News (Azure)",
@@ -50,7 +50,27 @@
           "importance": 3
         },
         {
-          "id": "azure_1796439604_3",
+          "id": "azure_1796524695_3",
+          "title": "Azure OpenAI Serviceの料金は？課金方式・モデル別単価・月額の見積もり方【2026年版】 - 株式会社エクサウィザーズ",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeHBrUnFWbHZJTjkxYnVtcXFmeHQ5bjhMSDAyU3BfZzRVRy1fTW9rNkd0Mi1jaFBNNy1Uay1zWXp3VUNnY2JZSmNOVklERTNtMzYwSnZrM2FIMW1fSWtlSUhBdEpfWDJvT2h6VGpjQkNySnVVTF96RnNrdVJvaWI4dktB?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-03 17:00",
+          "headline": "Azure OpenAI Serviceの料金は？課金方式・モデル別単価・月額の...",
+          "summary": [
+            "【概要】Azure OpenAI Serviceの料金は？課金方式・モデル別単価・月額の見積もり方【2026年版】 - 株式会社エクサウィザーズ",
+            "Azure OpenAI Serviceの料金は？課金方式・モデル別単価・月額の見積もり方【2026年版】 株式会社エク...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1796524695_4",
           "title": "S&J、「My SOC 365」の週次レポートを強化 SCS評価制度の対応状況やAzureのセキュリティ・費用を可視化 - クラウド Watch",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TRTRCOVB6akN6aHpTVDJpamI4N01oYndhcFFNdWNIcnRTNmhIaXhiUW1JOXhyYzVQVHNRNnVWS0VleGdSYVAwNHpXTEhYcFAwRkZJamtBS1RKOWpoaERFMnlGX2dXYW8?oc=5",
           "source": "Google News (Azure)",
@@ -70,36 +90,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1796439604_4",
-          "title": "Azure Developer CLI、Microsoft Foundry拡張機能が一般提供に - CodeZine",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94RElzZVdNek1wangyejZnM3ZLS0pCLUxnczJKRUc4NzBiRTZLTTlhaDNnVmNzTEQycjJ0LVJUTEJyaW1RRTR1Zjd4RW12Zw?oc=5",
+          "id": "azure_1796524695_5",
+          "title": "Snowflake、Azureに今後5年で数十億ドル投資 MicrosoftとAI連携拡大 - 디지털투데이",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc1FCd1dndDVaNWFYalRTVDBuSTBWS2RmOXhIY21PMC1udTR5YzlQOGFLTWtIR3hUZ1d1RTV5SUlTWldPN3ZRUktlcWxUdC1zUi1hRlhtd2RyY1RrTWhsZU1ldU9sUDJla3RfNFk2WFhWVzdMVm5PazIwTThISjUyQl9LdjJzQXhfckJDOHZBMFdkODdnaHZ2cS1FXzBBSTZibnFWQVNGZUZKUi1mb29DcGN5UEYwdi1jQm9qSkhTRlZEQ1RSV2lZTjg1eHhoeEVXeWw5LWctX3VIZFkzS1E4Yg?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-02 16:00",
-          "headline": "Azure Developer CLI、Microsoft Foundry拡張機...",
+          "published_at": "2026-12-03 13:33",
+          "headline": "Snowflake、Azureに今後5年で数十億ドル投資 MicrosoftとA...",
           "summary": [
-            "【概要】Azure Developer CLI、Microsoft Foundry拡張機能が一般提供に - CodeZine",
-            "Azure Developer CLI、Microsoft Foundry拡張機能が一般提供に CodeZine...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1796439604_5",
-          "title": "北國銀行がシステム外販を視野に入れ「北國クラウドバンキング」を刷新、Azure Container Apps の活用で運用コストを約 20％ 削減、開発効率も大幅に向上 - Microsoft",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMGpUY2FrbGVteHR3U1FjMHBrQjdzNjdqS0l3aUt4dzAzaldnRWVFMkFYbGRLRjRPc2dFQlJXOUE3cnA1eFhKUG5sYVZaUC1fV2NGYmVyRVlod0JMdlY1RHVpQUtjUWlOelVoOS04YzZzQWN6SUVOVF9lUUNJVmJFbUxVWHd1LVJsQmNQU0NBdUtsM1lnTFE?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-02 14:00",
-          "headline": "北國銀行がシステム外販を視野に入れ「北國クラウドバンキング」を刷新、Azure ...",
-          "summary": [
-            "【概要】北國銀行がシステム外販を視野に入れ「北國クラウドバンキング」を刷新、Azure Container Apps の活用で運用コストを約 20％ 削減、開発効率も大幅に向上 - Microsoft",
-            "北國銀行がシステム外販を視野に入れ「北國クラウドバンキング」を刷新、Azure Container Apps の活用で運...",
+            "【概要】Snowflake、Azureに今後5年で数十億ドル投資 MicrosoftとAI連携拡大 - 디지털투데이",
+            "Snowflake、Azureに今後5年で数十億ドル投資 MicrosoftとAI連携拡大 디지털투데이...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -118,16 +118,16 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1796439604_1",
-          "title": "マスク、テスラとスペースXの株安で資産が「約5.9兆円減少」──合併発表はクリスマス前か - Forbes JAPAN",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vaFBIZUdHdm1uYUdaalpVQXBSbng1TUN0LXN1X0xaTk9WcXVSczc2Z20xSHpRTWJiQVp0TTJWWXdpT0tzMDI4V2NUWTdMMXQ3clVOUThaT1JYdw?oc=5",
+          "id": "tesla_1796524696_1",
+          "title": "テスラが9年越しに公開した新型ロードスター､｢空飛ぶスーパーカー｣は本当に市販できるのか（東洋経済オンライン） - ｄメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMFFVcWltTzNwbFVCZEVORWVSR3VQVUczc3lkd2VVa0tTeFVScmo1S2Vjc3RZM19QTWhaME8xU09KVGhCcVhBdEhLejVOaWVaMXhxdnJwM2VHWV9wSjZNaXNHeFBUMTZyQlA2OWI4aTd4OXdyck1BMzJNNm9OaVBvOXBwQ1oyR2tmOXZ2Rg?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-05 08:30",
-          "headline": "マスク、テスラとスペースXの株安で資産が「約5.9兆円減少」──合併発表はクリス...",
+          "published_at": "2026-12-06 09:17",
+          "headline": "テスラが9年越しに公開した新型ロードスター､｢空飛ぶスーパーカー｣は本当に市販で...",
           "summary": [
-            "【概要】マスク、テスラとスペースXの株安で資産が「約5.9兆円減少」──合併発表はクリスマス前か - Forbes JAPAN",
-            "マスク、テスラとスペースXの株安で資産が「約5.9兆円減少」──合併発表はクリスマス前か Forbes JAPAN...",
+            "【概要】テスラが9年越しに公開した新型ロードスター､｢空飛ぶスーパーカー｣は本当に市販できるのか（東洋経済オンライン） - ｄメニューニュース",
+            "テスラが9年越しに公開した新型ロードスター､｢空飛ぶスーパーカー｣は本当に市販できるのか（東洋経済オンライン） ｄメニュ...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -138,16 +138,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1796439604_2",
-          "title": "高市政権の自動運転委員、「テスラ」は選ばれず - 自動運転ラボ",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yVFdpY2x0eXpvNmpyOHpyekluX1pBRlpJblFwWFJRMzQ2ajhmemRudmE2T2FXUy0zckoxLVdLSFpuRFo0R2xYRA?oc=5",
+          "id": "tesla_1796524696_2",
+          "title": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-05 07:44",
-          "headline": "高市政権の自動運転委員、「テスラ」は選ばれず - 自動運転ラボ",
+          "published_at": "2026-12-06 07:35",
+          "headline": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "summary": [
-            "【概要】高市政権の自動運転委員、「テスラ」は選ばれず - 自動運転ラボ",
-            "高市政権の自動運転委員、「テスラ」は選ばれず 自動運転ラボ...",
+            "【概要】テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
+            "テスラ【TSLA】：株価・株式情報 Yahoo!ファイナンス...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -158,16 +158,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1796439604_3",
-          "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
-          "link": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/",
+          "id": "tesla_1796524696_3",
+          "title": "Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
+          "link": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
           "source": "Electrek (Tesla)",
           "is_official": true,
-          "published_at": "2026-12-05 02:01",
-          "headline": "Elon Musk admits millions of Tesla HW3 c...",
+          "published_at": "2026-12-05 23:31",
+          "headline": "Port of Oakland gets a new charging depo...",
           "summary": [
-            "【概要】Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
-            "Elon Musk admitted at Tesla’s annual shareholder meeting tha...",
+            "【概要】Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
+            "WattEV celebrated the grand opening of its eighth heavy-duty...",
             "情報提供元: Electrek (Tesla)"
           ],
           "key_points": [
@@ -178,16 +178,16 @@
           "importance": 4
         },
         {
-          "id": "tesla_1796439604_4",
-          "title": "【自動運転】中国で「Tesla Assisted Driving(旧FSD)」の配信が始まる〜対象はHW4の10モデル - Touch Lab",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SX2ZfLXhlNlBhQnNWdDBaejc3RldoQnhpcEM1dlBqWWM4N095bzdhbS1uQkhaejVnWmlObnRpbzFzbTJZb3dXUjVac2JBUXRhTjNZRUMtbHVhbXlPMjhBeU0xcGhZUEtoT3NlQklmTEFjUU0?oc=5",
+          "id": "tesla_1796524696_4",
+          "title": "米道路交通安全局、突然の加速主張を巡るテスラ220万台のリコール申請を却下 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMQkhUZDNyR0R1WGNUcnFYRVM5RFpqM1FpZ1RuWWh2d3N6LWFFNXN3YVNGS1pab0JFSGRYYUJvSFpkSjZubklLazBiLTBLWkU4X09CSGdaQ3I1YlI1T1NPR3hJUFkwcHlUaXlnbnJreVd6NGJl?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-05 00:10",
-          "headline": "【自動運転】中国で「Tesla Assisted Driving(旧FSD)」の...",
+          "published_at": "2026-12-05 22:55",
+          "headline": "米道路交通安全局、突然の加速主張を巡るテスラ220万台のリコール申請を却下 - ...",
           "summary": [
-            "【概要】【自動運転】中国で「Tesla Assisted Driving(旧FSD)」の配信が始まる〜対象はHW4の10モデル - Touch Lab",
-            "【自動運転】中国で「Tesla Assisted Driving(旧FSD)」の配信が始まる〜対象はHW4の10モデル ...",
+            "【概要】米道路交通安全局、突然の加速主張を巡るテスラ220万台のリコール申請を却下 - BigGo ファイナンス",
+            "米道路交通安全局、突然の加速主張を巡るテスラ220万台のリコール申請を却下 BigGo ファイナンス...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -198,16 +198,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1796439604_5",
-          "title": "Tesla’s ‘partial’ China approval: $9,600 for hands-on, older FSD v14",
-          "link": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/",
+          "id": "tesla_1796524696_5",
+          "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
+          "link": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/",
           "source": "Electrek (Tesla)",
           "is_official": true,
-          "published_at": "2026-12-05 00:04",
-          "headline": "Tesla’s ‘partial’ China approval: $9,600...",
+          "published_at": "2026-12-05 02:01",
+          "headline": "Elon Musk admits millions of Tesla HW3 c...",
           "summary": [
-            "【概要】Tesla’s ‘partial’ China approval: $9,600 for hands-on, older FSD v14",
-            "Tesla started pushing its “Full Self-Driving” software to ow...",
+            "【概要】Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
+            "Elon Musk admitted at Tesla’s annual shareholder meeting tha...",
             "情報提供元: Electrek (Tesla)"
           ],
           "key_points": [
@@ -226,16 +226,16 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1796439606_1",
-          "title": "AIが変える広告の価値 商品を売るより、やりたいことを生み出せ - 株式会社エクサウィザーズ",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWV1UyRHVtT2ZpalhBUHI4OGY2ZWltejB3aDNpWHFzVHdLaG9YZjFuQWdiYTB1YmlvZWFiYjNYZU8zcVR2dFo0NU1QSG5IaUhfZlREaXlXRHZ5bkd1dW13eUVXT1Q3MHZT?oc=5",
+          "id": "ai_1796524697_1",
+          "title": "藤原ヒロシがAIを語る「分身？ 要らないですね。一番面白いところを取られたくない」 - WWDJAPAN",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3SVdXTVZGRDMwTVBJVVZqeWxrMHdSc1UtUklxbXpjel9zbEladXFPVm95eUp2dzNaZkxZSkM1emNUaVhMQWFiSkNPSVdzbUVXVE9Z?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-05 10:36",
-          "headline": "AIが変える広告の価値 商品を売るより、やりたいことを生み出せ - 株式会社エク...",
+          "published_at": "2026-12-06 10:29",
+          "headline": "藤原ヒロシがAIを語る「分身？ 要らないですね。一番面白いところを取られたくない...",
           "summary": [
-            "【概要】AIが変える広告の価値 商品を売るより、やりたいことを生み出せ - 株式会社エクサウィザーズ",
-            "AIが変える広告の価値 商品を売るより、やりたいことを生み出せ 株式会社エクサウィザーズ...",
+            "【概要】藤原ヒロシがAIを語る「分身？ 要らないですね。一番面白いところを取られたくない」 - WWDJAPAN",
+            "藤原ヒロシがAIを語る「分身？ 要らないですね。一番面白いところを取られたくない」 WWDJAPAN...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -246,16 +246,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1796439606_2",
-          "title": "「今はAIが24時間働いてくれる」生成AIに仕事を丸投げ→実働2.5時間で年収2000万円…タイで“ホテル暮らし”の25歳経営者が語る、“AI時代に必要な能力”（文春オンライン） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PYXp6LUdHOFRFRUp1N3hENWRMcUZoQnB2c2ZDZ2dVMzJfQTFVVjBXVU14X2c2cFRqNWt3aTFsb0psN2VnZEFqRGwxb0JGUnM4VmVRS3lDX2JMLWNxR0FLaFhJeE13TkM4c1FsTzVWSDVkcXFXSkJJWkdBYllYMW8?oc=5",
+          "id": "ai_1796524697_2",
+          "title": "生成AIパイロットの枠を超えて規模を拡大するためのステップ - IBM",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZXhFLXo2cUcxXzZ5ak41cGlzYml2VXlCYUVlcFRPR2U0dDNiQ3hMempXOVJ4My1xdkplX1BoWkxmTTR0UGtTMmNvLVd1bEVudmJKWDVRU3VPZDcwRTFQNGFHRXdHb1VsU3h2M2MxR003NkE0LWI1VVN1RmpMVllTbkk3SDhIYXE0ZFg1RGoxSUFMaEtGRm5WZ3hxenk?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-05 10:30",
-          "headline": "「今はAIが24時間働いてくれる」生成AIに仕事を丸投げ→実働2.5時間で年収2...",
+          "published_at": "2026-12-06 10:13",
+          "headline": "生成AIパイロットの枠を超えて規模を拡大するためのステップ - IBM",
           "summary": [
-            "【概要】「今はAIが24時間働いてくれる」生成AIに仕事を丸投げ→実働2.5時間で年収2000万円…タイで“ホテル暮らし”の25歳経営者が語る、“AI時代に必要な能力”（文春オンライン） - Yahoo!ニュース",
-            "「今はAIが24時間働いてくれる」生成AIに仕事を丸投げ→実働2.5時間で年収2000万円…タイで“ホテル暮らし”の25...",
+            "【概要】生成AIパイロットの枠を超えて規模を拡大するためのステップ - IBM",
+            "生成AIパイロットの枠を超えて規模を拡大するためのステップ IBM...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -266,16 +266,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1796439606_3",
-          "title": "有罪、とAIは告げたの最新情報 - NHK",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YY05NVHhiUU1nX2ZvaUNPbU1ZUF9PamR6S0txQmNudllFVXhpWktNWHExamVnY3J6ejFxTmVFZ3RvU2s1dnBJTTBrNA?oc=5",
+          "id": "ai_1796524697_3",
+          "title": "建設や医療にAI重点導入 政府案 - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92Q01IbGdyS3l6MTFtSW10YXliX0s3amxhblFDY3R0akpoQnJlaXdGT3VlblFqV0Q2TTdQOVQ3UTY3ZGFlSmJYa0NiXzcyRWpQ?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-05 09:48",
-          "headline": "有罪、とAIは告げたの最新情報 - NHK",
+          "published_at": "2026-12-06 09:17",
+          "headline": "建設や医療にAI重点導入 政府案 - Yahoo!ニュース",
           "summary": [
-            "【概要】有罪、とAIは告げたの最新情報 - NHK",
-            "有罪、とAIは告げたの最新情報 NHK...",
+            "【概要】建設や医療にAI重点導入 政府案 - Yahoo!ニュース",
+            "建設や医療にAI重点導入 政府案 Yahoo!ニュース...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -286,16 +286,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1796439606_4",
-          "title": "欧州委、研究における生成AI利用指針を更新 エージェントAIに関する指針を追加 - 科学技術振興機構（JST）",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EeHFZV1pUdWRJODVDcG5zUFJGSGZ0eUNQQXE4cVpoLXc4WVFxM3hCWWNhRlZLVDBIcC1BeFFkWjhtOV9jQlUzdVZLb1I3eHJBbHhzQ0MzR1I5ek9LLWZIX1pJaDY?oc=5",
+          "id": "ai_1796524697_4",
+          "title": "AIを大企業の支配から私たちの手に ニューヨーク・タイムズコラム [AIの時代] - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hR1FQeWpzcENpWDVEbEZDckJmdnNRa19KQjIwLVV6ZWdGNXNDZVRqdzVLV2RkcmlrSUZzWkJESWpCME9fNnVjVWdjLWNVSTZuX3NTTGs0SUwwX0l0RkNQMmZINGV4Ymc?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-05 07:58",
-          "headline": "欧州委、研究における生成AI利用指針を更新 エージェントAIに関する指針を追加 ...",
+          "published_at": "2026-12-06 09:00",
+          "headline": "AIを大企業の支配から私たちの手に ニューヨーク・タイムズコラム [AIの時代]...",
           "summary": [
-            "【概要】欧州委、研究における生成AI利用指針を更新 エージェントAIに関する指針を追加 - 科学技術振興機構（JST）",
-            "欧州委、研究における生成AI利用指針を更新 エージェントAIに関する指針を追加 科学技術振興機構（JST）...",
+            "【概要】AIを大企業の支配から私たちの手に ニューヨーク・タイムズコラム [AIの時代] - 朝日新聞",
+            "AIを大企業の支配から私たちの手に ニューヨーク・タイムズコラム [AIの時代] 朝日新聞...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -306,16 +306,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1796439606_5",
-          "title": "ＥＵ、アンソロピックとオープンＡＩを正式調査へ エージェント暴走巡り＝報道 - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82RzVOYXFOZGE5RkhaaXFxSngwQ3dBd3NFbzIwaHVaLXg1YXRYNGpmNElaUDFCQTZ4YjZ3U3FfSzIydEhFNHUxWVlGaXpqcDhBb3NPdDZibjJLczdiU1U1WnVqbkIycHF2ejd0LVUwVl90VWpyejlhYU56SEVhM2M?oc=5",
+          "id": "ai_1796524697_5",
+          "title": "“光”で計算する新世代チップ、AIのエネルギー問題に挑む - WIRED.jp",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSUpLdk5xRGdIRFlqcEhrS1BOX3NOQ3N6dDRmM2xxbVBDeGVNakpobUhlbFdTNEtSSVZPeGNONWI2ckNCY1ZEbVA4bVlZSV93eTVtVDJwRjlZcHFCbFYyQ2pYSHA4S0ZKM0R6ZGZyeEk5dE8xWFI4aUJPb0tMWHlXMFlUWG00UGx6?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-05 07:01",
-          "headline": "ＥＵ、アンソロピックとオープンＡＩを正式調査へ エージェント暴走巡り＝報道 - ...",
+          "published_at": "2026-12-06 08:00",
+          "headline": "“光”で計算する新世代チップ、AIのエネルギー問題に挑む - WIRED.jp",
           "summary": [
-            "【概要】ＥＵ、アンソロピックとオープンＡＩを正式調査へ エージェント暴走巡り＝報道 - Reuters",
-            "ＥＵ、アンソロピックとオープンＡＩを正式調査へ エージェント暴走巡り＝報道 Reuters...",
+            "【概要】“光”で計算する新世代チップ、AIのエネルギー問題に挑む - WIRED.jp",
+            "“光”で計算する新世代チップ、AIのエネルギー問題に挑む WIRED.jp...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
