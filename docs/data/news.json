@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年12月07日 11:47",
-  "updated_at_iso": "2026-12-07T11:47:50.182199+09:00",
+  "updated_at": "2026年12月08日 16:14",
+  "updated_at_iso": "2026-12-08T16:14:34.425130+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,16 +10,16 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1796611670_1",
-          "title": "Microsoft、Ignite 2026でAzure Local上のFoundry LocalとGitHub Enterprise Localを一般提供開始 - news.lavx.hu",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSkhNakMwUHBGUV9OY2VaU3h4bDRNdFVWMENVM25tNTQzME1NSjdRN2RLQ0wyR1BZS2FwMkFESER1ZXBULUswMWpwZ1REczd0Tng5b1A3VzcxMFNXT0tSR29EdGF2Uks2Q3U3VmU4Ui1VNy1KYlh5NEtjUnZqcjRPVnYtMVVMamRfRUk4aFBzWFl4VnlpNEdpNWJvbHdNMkw3ZmQ0Sndsb19tdTQtZnlONzlLMjBBRkJBaDFkNzlSTkplekpCSm9tS2FQNUluQmFxVlhz?oc=5",
+          "id": "azure_1796714074_1",
+          "title": "AWS Security Hub による Azure と AWS をまたぐラテラルムーブメントの検出 - Amazon Web Services (AWS)",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOS13S3RSczlNeDJub0JDYzJsZV9NTVRjYnVzXzNEWG5EZjJpcG9wQ2J1bm02blVwZnBmUEZIbDlnb1hJT2ZQZnp2TkhWVHBHd2VZTGFabmQ2blllTmRPRkJ0SlNGNHFaN0xrU3NmQWVYbndpd05lRF9IOWlraEt3T2d4cFdYZW1POWFZdTdDc2ZUV0ZXb3d2NlYwMVY2Vlk?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-06 15:17",
-          "headline": "Microsoft、Ignite 2026でAzure Local上のFound...",
+          "published_at": "2026-12-08 14:28",
+          "headline": "AWS Security Hub による Azure と AWS をまたぐラテラ...",
           "summary": [
-            "【概要】Microsoft、Ignite 2026でAzure Local上のFoundry LocalとGitHub Enterprise Localを一般提供開始 - news.lavx.hu",
-            "Microsoft、Ignite 2026でAzure Local上のFoundry LocalとGitHub Ente...",
+            "【概要】AWS Security Hub による Azure と AWS をまたぐラテラルムーブメントの検出 - Amazon Web Services (AWS)",
+            "AWS Security Hub による Azure と AWS をまたぐラテラルムーブメントの検出 Amazon We...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -30,16 +30,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1796611670_2",
-          "title": "Azure API Management Classicで脆弱性悪用 秘密情報の再発行を - サイバーセキュリティ.com",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zLXhYVmxoZWlOZmZjalMyek9GSXI4SFFTSXhOVVRzQVJDdjVqaVdLbi1PTDBqN1ZnWDdGRi1tbnJUWTZxdm9rS1g3OTd4WHBTbnc?oc=5",
+          "id": "azure_1796714074_2",
+          "title": "米CISA、攻撃に悪用されたMicrosoft Azureの脆弱性について警告（CVE-2026-139934） - 株式会社マキナレコード",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLW43OHg0VnN6YTBFd3Zka0RsaWExM2s5YVBaeW9vZUVxYzZsUS01U0hsS2xfbEtnNG1DM3pwVTgwaF9ncm51bXhvanFBbUdXbDloNVBTenFtM29UZzF1dFFYY0FDbklRS21ZbVpTN196eFRLMThXWXFlOHppMVNRSkI2Ymw?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-06 13:56",
-          "headline": "Azure API Management Classicで脆弱性悪用 秘密情報の...",
+          "published_at": "2026-12-08 12:56",
+          "headline": "米CISA、攻撃に悪用されたMicrosoft Azureの脆弱性について警告（...",
           "summary": [
-            "【概要】Azure API Management Classicで脆弱性悪用 秘密情報の再発行を - サイバーセキュリティ.com",
-            "Azure API Management Classicで脆弱性悪用 秘密情報の再発行を サイバーセキュリティ.com...",
+            "【概要】米CISA、攻撃に悪用されたMicrosoft Azureの脆弱性について警告（CVE-2026-139934） - 株式会社マキナレコード",
+            "米CISA、攻撃に悪用されたMicrosoft Azureの脆弱性について警告（CVE-2026-139934） 株式会...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -50,16 +50,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1796611670_3",
-          "title": "Microsoft Azure API Managementで CVE-2026-139934 の悪用を確認、CVSS 9.8 - Meteora Web",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa1ZnQmRMQ1hCUGRaUmRnbjhhNjRGM3NhbDhfMHVYZ0IwSEFhRWM2bDNwWnJqZVI3Z2R6X0tacHlyS0ZLRnhkNVk0aGRndnR0MDdmaTZxeF9tSFprMDVBS3RsSWhSYm9KRENwNzE4Rkl5d2dNNlZTVTJxMHJiMm9zb25KMW1taTd1RkZNSFk2MWVWa2tlSDVN?oc=5",
+          "id": "azure_1796714074_3",
+          "title": "Docusign、電子署名基盤の300TB核心データをAzureへ移行―サーバー納期は1年に長期化 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qNWtJNkNUYVhqa1JJaENmTlJCT01rbjVCRGJSVjBRYzdwWGdSMWQtanBnQkZrSGJKVlpzRXQ2a05TUDFLZThIS2xjX2tsNWtpQW5QbTI1R2F0cWV3YzlXaGRIbVJ0Z0sxX3RRNXNSSDdjOHMw?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-05 00:47",
-          "headline": "Microsoft Azure API Managementで CVE-2026...",
+          "published_at": "2026-12-08 06:25",
+          "headline": "Docusign、電子署名基盤の300TB核心データをAzureへ移行―サーバー...",
           "summary": [
-            "【概要】Microsoft Azure API Managementで CVE-2026-139934 の悪用を確認、CVSS 9.8 - Meteora Web",
-            "Microsoft Azure API Managementで CVE-2026-139934 の悪用を確認、CVSS ...",
+            "【概要】Docusign、電子署名基盤の300TB核心データをAzureへ移行―サーバー納期は1年に長期化 - BigGo ファイナンス",
+            "Docusign、電子署名基盤の300TB核心データをAzureへ移行―サーバー納期は1年に長期化 BigGo ファイナ...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -70,16 +70,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1796611670_4",
-          "title": "2026 Microsoft Japan Partner of the Year Awardsにおいて「Financial Servicesアワード」を受賞 - Infoseek",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhNEVIYTh3dVlKYm1QVEd0VjdSWkpLcE5YeGo2WFNXVW9VcHpIdnBDU3NGUWlGUTJudTZtQUlxcU1rRVVGMmFxUXpERXF5bjA2MVZUSmtRRFNmdWFVdTRVeEZocXY3X0J5TVI3TVkxck41dw?oc=5",
+          "id": "azure_1796714074_4",
+          "title": "Microsoft、未修正のExchangeゼロデイ脆弱性CVE-2026-145693が現在攻撃に利用されていると警告 - news.lavx.hu",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdHZVT1NNNFZhWnFUVUdYSWx6a0N0ZmhXLTNPRkZaVk45eHV0eGVrU1l2SUpScVpXNHBuc3pCdDRRSDk5Q2NJS2Q0Q1NlMDVmdHJGSnQ2SW1yakNfeEQtNWNzZktUSzZ3Uk9BTUZzQU84dVBKSEV0Wkc0c0llN05YcWY0a1VSdEc3T2tHNE9jakZ4b2N4ZEJwZGZpd1NvYVoySnlpbXVCYXJmdzl0Q3FmTlZwUXh2UlVzblp3b2o5TjhOTnd2eTRYZWlCOHlZLWlScHJfRXJRbXRPdVdDTGJBOWVOWQ?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-04 23:40",
-          "headline": "2026 Microsoft Japan Partner of the Year...",
+          "published_at": "2026-12-08 03:08",
+          "headline": "Microsoft、未修正のExchangeゼロデイ脆弱性CVE-2026-14...",
           "summary": [
-            "【概要】2026 Microsoft Japan Partner of the Year Awardsにおいて「Financial Servicesアワード」を受賞 - Infoseek",
-            "2026 Microsoft Japan Partner of the Year Awardsにおいて「Financia...",
+            "【概要】Microsoft、未修正のExchangeゼロデイ脆弱性CVE-2026-145693が現在攻撃に利用されていると警告 - news.lavx.hu",
+            "Microsoft、未修正のExchangeゼロデイ脆弱性CVE-2026-145693が現在攻撃に利用されていると警告...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -90,16 +90,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1796611670_5",
-          "title": "パートナーが Azure Databricks で Lakebase Postgres のブランチ機能を使用する方法 - Databricks",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcEo3WjRoRTBuenFpcll5WTVhRjUxWFpoVkk0ZFlLelA5SU9jWmhRWWNpcGVZdDJxWF9RNXc1NGcxbnJ2WHZaLWI2SU5FSmF0S1F2bUM1UklzY3pUSHRMNDZ3VzBoOTNxYzdyQ3FuNk82QzJoMjNiUXRNeWxnUDBnUVhyZmd2UWlsZV9vOVlIMHVnS28yNG9fQVlhUHE?oc=5",
+          "id": "azure_1796714074_5",
+          "title": "クラウドの深刻な脆弱性が「9カ月で4倍」に AWSやAzureを襲う3つのリスク：Datadogが数千の組織のクラウド環境を分析 - ITmedia",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyWlFMSDRMMThORlQydG00aFItcGh4cXFQWVJJeVAyYUJ4Rmk0Ukw4Wkxzb3BsS3J0UFZTeEFHaWtET1VCSGVGWVBJNW1jSjhNa05kSFE2NGh4ZVRHYVEyaVlUdVAwLWJid2xRZVVTN2hzUQ?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-04 17:00",
-          "headline": "パートナーが Azure Databricks で Lakebase Postg...",
+          "published_at": "2026-12-07 11:00",
+          "headline": "クラウドの深刻な脆弱性が「9カ月で4倍」に AWSやAzureを襲う3つのリスク...",
           "summary": [
-            "【概要】パートナーが Azure Databricks で Lakebase Postgres のブランチ機能を使用する方法 - Databricks",
-            "パートナーが Azure Databricks で Lakebase Postgres のブランチ機能を使用する方法 D...",
+            "【概要】クラウドの深刻な脆弱性が「9カ月で4倍」に AWSやAzureを襲う3つのリスク：Datadogが数千の組織のクラウド環境を分析 - ITmedia",
+            "クラウドの深刻な脆弱性が「9カ月で4倍」に AWSやAzureを襲う3つのリスク：Datadogが数千の組織のクラウド環...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -118,16 +118,16 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1796611671_1",
-          "title": "オクトパス、テスラパワーウォール3の補助金から設置まで - 新建ハウジング",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMbGRzb3BFa2hBN3I5YzN4NXNxRzF1Tmp3eG1ZUUw4RnU2T0VCNTF4NkpWVkNjYWZZYW1rSHpfSnpVN3haUTJHN2J6ZGZGVXk0UGc?oc=5",
+          "id": "tesla_1796714075_1",
+          "title": "Tesla（テスラ）とSpaceXが合併協議を打ち切り Tesla株10%安、3万ビットコインは別々に - Iolite（アイオライト）",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KUmJMbmFGVnNidXU0WTZ6MGFnTnpGa1NNalVETkRONDU2RG8tNVh0ZkpMc1NxemFhYmRiQ2ZyU3B0M0VGck5XaXlNZEpxYm5OcUpRSVh4enNZTFZVNHE3cTR2NmpoQ1pWMnE4T0Z3?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-07 10:15",
-          "headline": "オクトパス、テスラパワーウォール3の補助金から設置まで - 新建ハウジング",
+          "published_at": "2026-12-08 13:30",
+          "headline": "Tesla（テスラ）とSpaceXが合併協議を打ち切り Tesla株10%安、3...",
           "summary": [
-            "【概要】オクトパス、テスラパワーウォール3の補助金から設置まで - 新建ハウジング",
-            "オクトパス、テスラパワーウォール3の補助金から設置まで 新建ハウジング...",
+            "【概要】Tesla（テスラ）とSpaceXが合併協議を打ち切り Tesla株10%安、3万ビットコインは別々に - Iolite（アイオライト）",
+            "Tesla（テスラ）とSpaceXが合併協議を打ち切り Tesla株10%安、3万ビットコインは別々に Iolite（ア...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -138,16 +138,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1796611671_2",
-          "title": "マスク氏「Optimus」2027年量産宣言…ロボット業界「人間に似る必要ない」 - BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IVndVSS1SeTIxU2dJMW4xam9vbkZ5cXdxcVFzN05JXzUzTGRFbzYwYWpsYmZHdDU2NFdXUnhjRTRXaDlrRzZhUUpBVXVQbVJnMDBRVURtTEtPczg1OGVZS0d0TnpPMjBCU3pRZHFBNVVBNldv?oc=5",
+          "id": "tesla_1796714075_2",
+          "title": "テスラとSpaceX、合併協議を打ち切り 条件折り合わず - CNET Japan",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DanpYNFpVc21CQUY4OXBYZmw2bkFSaTVJOFhOTzVVeU8zN0ttcjYyU1M2Ym9LMllMMXFaSmE5Rk9WdTZmOUZYaDdoSkxtdmpOUEE?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-07 09:35",
-          "headline": "マスク氏「Optimus」2027年量産宣言…ロボット業界「人間に似る必要ない」...",
+          "published_at": "2026-12-08 11:40",
+          "headline": "テスラとSpaceX、合併協議を打ち切り 条件折り合わず - CNET Japa...",
           "summary": [
-            "【概要】マスク氏「Optimus」2027年量産宣言…ロボット業界「人間に似る必要ない」 - BigGo ファイナンス",
-            "マスク氏「Optimus」2027年量産宣言…ロボット業界「人間に似る必要ない」 BigGo ファイナンス...",
+            "【概要】テスラとSpaceX、合併協議を打ち切り 条件折り合わず - CNET Japan",
+            "テスラとSpaceX、合併協議を打ち切り 条件折り合わず CNET Japan...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -158,16 +158,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1796611671_3",
-          "title": "テスラの人型ロボ「オプティマス」が手に入るのは「1年後くらい」、マスクが株主総会で示唆 - Forbes JAPAN",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LME45MllGY2VoZG9rMGxFdF80SXU0djN5aXpSaXBuaUdlOWFVOHg2UzhMTERQeE9wRFJsSExIb1NJeVFGZFBQWUFDU2V6RzdjTmlWbG1GRjI2dw?oc=5",
+          "id": "tesla_1796714075_3",
+          "title": "SpaceXとTesla、合併協議を打ち切り 評価額などで合意できず - ITmedia",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RSURDaEhoWGl5MW5CRFFwX2w4WldoOEkwNi1kYlN2LWd5SlFiWGxWTTI3UUNhTzhZMXF6TDgxOUJtdkQ4VW5NbTBSWnNTOEhVa2JQNmpvQjhzMWpQbk90TU0zcTFPSGJFTVE?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-07 09:30",
-          "headline": "テスラの人型ロボ「オプティマス」が手に入るのは「1年後くらい」、マスクが株主総会...",
+          "published_at": "2026-12-08 07:46",
+          "headline": "SpaceXとTesla、合併協議を打ち切り 評価額などで合意できず - ITm...",
           "summary": [
-            "【概要】テスラの人型ロボ「オプティマス」が手に入るのは「1年後くらい」、マスクが株主総会で示唆 - Forbes JAPAN",
-            "テスラの人型ロボ「オプティマス」が手に入るのは「1年後くらい」、マスクが株主総会で示唆 Forbes JAPAN...",
+            "【概要】SpaceXとTesla、合併協議を打ち切り 評価額などで合意できず - ITmedia",
+            "SpaceXとTesla、合併協議を打ち切り 評価額などで合意できず ITmedia...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -178,16 +178,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1796611671_4",
-          "title": "テスラ株主がサイバートラックの存続を求める中、イーロン・マスクは今後について「様子を見よう」と発言 - Business Insider Japan",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTUZfWmNQYzhMYk9PWXJqOC1VSnVKOW1FTjhpNm1hYVROSnVfRHBZTGFHSzlhQWtEVzNJeXJ3Y3U1VmVzYktyRnFoNmZLSWowckpKTlo5V1J4UlYtSkxiWnFzVkV6bjNUWWVCZGZHYzllZnhrZnVtVlVBODZuYXdFUzFkNVVYbmF0RzlHSmZOMWs3NjR0VmloSk1tZWVFUG02MW5YeTdZcw?oc=5",
+          "id": "tesla_1796714075_4",
+          "title": "テスラとスペースＸ、合併協議打ち切り 企業価値評価で折り合わず - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN0JTbUh6c09KX0FiX1RyWFJUbWltVXQxUHhwbHA3X3FINnQ2dlJsUEhsRElSd0Z3LWFWYVo5T0pJRE1hU1Etd0lvQTRzZDVxQVV2Y0F3akRmbmQ0NDZWYldnZVlPM28ya0x2WnVWekFsM3huemEtWW53UHpiQnBUUlJSS0lqQQ?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-07 07:30",
-          "headline": "テスラ株主がサイバートラックの存続を求める中、イーロン・マスクは今後について「様...",
+          "published_at": "2026-12-08 07:44",
+          "headline": "テスラとスペースＸ、合併協議打ち切り 企業価値評価で折り合わず - Reuter...",
           "summary": [
-            "【概要】テスラ株主がサイバートラックの存続を求める中、イーロン・マスクは今後について「様子を見よう」と発言 - Business Insider Japan",
-            "テスラ株主がサイバートラックの存続を求める中、イーロン・マスクは今後について「様子を見よう」と発言 Business I...",
+            "【概要】テスラとスペースＸ、合併協議打ち切り 企業価値評価で折り合わず - Reuters",
+            "テスラとスペースＸ、合併協議打ち切り 企業価値評価で折り合わず Reuters...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -198,16 +198,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1796611671_5",
-          "title": "11月輸入車販売、テスラが実質初の2位 EV比率は25%に - 日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LWXpkaXVzSUZVNlJmZHYwWHU4RDBMUTRnQkYzWF9vS29seFJCNHhHeHl2cVdDRlFPZ29JdjYxM2V3MUhYQjFqV01GRGdxM1dTUEVfRHJWazNCRU5odUNxOEVBMm9Lb3R2X29FR1YyT3lIYVVndzZrNVFlanduVzg?oc=5",
+          "id": "tesla_1796714075_5",
+          "title": "NVIDIA・Teslaの「二重の悪材料」でニューヨーク株式市場が一斉安…半導体指数は4%急落 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WZ1I0OEhuWmthTlkzU0RDb0JibHFldDBNcWh3YzRVaVh0X2RnaUhJNWxuYzRCMTNvQUw2c29ZOEJsa0Jsbi1RRGotbFQ2Z0NnVXM1c0Q0aFpieFFST0hiN1lJeWZDM2pqRjItbkl0WWhJTXdH?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-07 05:00",
-          "headline": "11月輸入車販売、テスラが実質初の2位 EV比率は25%に - 日本経済新聞",
+          "published_at": "2026-12-08 06:55",
+          "headline": "NVIDIA・Teslaの「二重の悪材料」でニューヨーク株式市場が一斉安…半導体...",
           "summary": [
-            "【概要】11月輸入車販売、テスラが実質初の2位 EV比率は25%に - 日本経済新聞",
-            "11月輸入車販売、テスラが実質初の2位 EV比率は25%に 日本経済新聞...",
+            "【概要】NVIDIA・Teslaの「二重の悪材料」でニューヨーク株式市場が一斉安…半導体指数は4%急落 - BigGo ファイナンス",
+            "NVIDIA・Teslaの「二重の悪材料」でニューヨーク株式市場が一斉安…半導体指数は4%急落 BigGo ファイナンス...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -226,16 +226,16 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1796611672_1",
-          "title": "strands × Streamlitで作る対話型AIアプリ｜Ｓｋｙ Tech Blog（スカイ テック ブログ） - Ｓｋｙ株式会社",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHdEpCYUQ4SGtqZXZQMjFickNleklwNEhpVkR1SFF1NUFNR2hKSGd2X2xqLXRUR3ZpR1I3bVVvRDFoX1hsTjdlaGtPSmZNNl9faW9hUkk0ZW1oVnc?oc=5",
+          "id": "ai_1796714076_1",
+          "title": "【AIを日常的に活用する企業で働く1,006人に調査】コストの事前予測は8割弱が「難しい」と回答負担1位は「AIツールの導入・初期設定にかかる費用」 - Digital PR Platform",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1FY0RvWm5tbXRoYU54c3lIZ0JjVFhoVDlmQjc2NGR6d2V6MzlYSExMQm5tblc1dzhfaDI1a3dlVzNlb00?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-07 11:42",
-          "headline": "strands × Streamlitで作る対話型AIアプリ｜Ｓｋｙ Tech ...",
+          "published_at": "2026-12-08 15:04",
+          "headline": "【AIを日常的に活用する企業で働く1,006人に調査】コストの事前予測は8割弱が...",
           "summary": [
-            "【概要】strands × Streamlitで作る対話型AIアプリ｜Ｓｋｙ Tech Blog（スカイ テック ブログ） - Ｓｋｙ株式会社",
-            "strands × Streamlitで作る対話型AIアプリ｜Ｓｋｙ Tech Blog（スカイ テック ブログ） Ｓｋ...",
+            "【概要】【AIを日常的に活用する企業で働く1,006人に調査】コストの事前予測は8割弱が「難しい」と回答負担1位は「AIツールの導入・初期設定にかかる費用」 - Digital PR Platform",
+            "【AIを日常的に活用する企業で働く1,006人に調査】コストの事前予測は8割弱が「難しい」と回答負担1位は「AIツールの...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -246,16 +246,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1796611672_2",
-          "title": "日立パワーソリューションズ: Gemini で現場主導の AI エージェント開発を自走化し、業務の安全と品質向上、効率化を追求 - Google Cloud",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWldoak0wZkhNUko0blpEamNtRkNOOEZLV25EV3NNTmJ6TEhzcy1vWjJkbWhFU0syWldWdk1idzJ4T1dUbGx0T215Y0tFME5mUXBxVkpJQm82QWsxNnhBRTBpdlBac0ZGZ24tTGdBMkRCcUtsQllXeTN0NmVURDZmQ0ttRlRCcWR0aXJZbGx2OW91WnVXejRzX19jUVJXV3JpZlpjZlhGMUQ3S2J3SzA3cHVoN0lwMUE?oc=5",
+          "id": "ai_1796714076_2",
+          "title": "AIが攻撃を完遂する時代に、 企業はどう向き合うか - Fujitsu Global",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWk5aU1ZPVlFGRHoyZDJCX1lnVUM5TWVtMi1fUVlrUEc3eDdpSUd2Q0VfMExoa2t1S01OX0E2UER2TG44OUk3U2p4eUVGYWpvbW1CWUliRjVOeDhrR3JIS1dNdHdjekd2U0djODV5RWhla2wya2ZmdmMtWVF2V1Ewb3ZYXzQxTkdaNzVUU0lQVzVnQXc?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-07 10:38",
-          "headline": "日立パワーソリューションズ: Gemini で現場主導の AI エージェント開発...",
+          "published_at": "2026-12-08 13:56",
+          "headline": "AIが攻撃を完遂する時代に、 企業はどう向き合うか - Fujitsu Glob...",
           "summary": [
-            "【概要】日立パワーソリューションズ: Gemini で現場主導の AI エージェント開発を自走化し、業務の安全と品質向上、効率化を追求 - Google Cloud",
-            "日立パワーソリューションズ: Gemini で現場主導の AI エージェント開発を自走化し、業務の安全と品質向上、効率化...",
+            "【概要】AIが攻撃を完遂する時代に、 企業はどう向き合うか - Fujitsu Global",
+            "AIが攻撃を完遂する時代に、 企業はどう向き合うか Fujitsu Global...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -266,16 +266,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1796611672_3",
-          "title": "2026年度 【デジタルラボイノベーション】防災備蓄マネジメントにＡＩ・ロボットを導入！ 実証実験を実施します - 福山市ホームページ",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtdGJza1JhUWpCZU80OEt4eU9ieHhCLTdiaF9IN09PMFNVd1JISU5XQ2t4OWxtVlNaQ1hRM3V5R1RwTlk1QVp1aEhkeXhsVWRKNll3emdGLUhrU1NjTWxnbGFoNkNzWnVFOHdXWjU0Q0hMaE5H?oc=5",
+          "id": "ai_1796714076_3",
+          "title": "2026年 AIと暮らしの大総決算！ AIで生まれた時間、何に使う？1位は「趣味・娯楽」／「AIにだけ相談」経験者は74.5％に！〜「ゴミの分別」から「恋人とのケンカ相談」まで...！?暮らしの身近なAI活用から、2027年の期待までを発表 - Ｌｏｏｏｐ",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wNFF2X0RzamYxckpSMHVGRG5ER0YxcVRYWUdwVzZ4ODNtOFV1RldmeWZnRG5VR0tmQzVwbGF0RVl0SFRHaTcxSGNGRGpBbDg?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-07 10:11",
-          "headline": "2026年度 【デジタルラボイノベーション】防災備蓄マネジメントにＡＩ・ロボット...",
+          "published_at": "2026-12-08 13:10",
+          "headline": "2026年 AIと暮らしの大総決算！ AIで生まれた時間、何に使う？1位は「趣味...",
           "summary": [
-            "【概要】2026年度 【デジタルラボイノベーション】防災備蓄マネジメントにＡＩ・ロボットを導入！ 実証実験を実施します - 福山市ホームページ",
-            "2026年度 【デジタルラボイノベーション】防災備蓄マネジメントにＡＩ・ロボットを導入！ 実証実験を実施します 福山市ホ...",
+            "【概要】2026年 AIと暮らしの大総決算！ AIで生まれた時間、何に使う？1位は「趣味・娯楽」／「AIにだけ相談」経験者は74.5％に！〜「ゴミの分別」から「恋人とのケンカ相談」まで...！?暮らしの身近なAI活用から、2027年の期待までを発表 - Ｌｏｏｏｐ",
+            "2026年 AIと暮らしの大総決算！ AIで生まれた時間、何に使う？1位は「趣味・娯楽」／「AIにだけ相談」経験者は74...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -286,16 +286,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1796611672_4",
-          "title": "2026年商品・サービス選びにおけるAI利用実態調査 - MMD研究所",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50YXh1X1ByaWROdi1pREJDRnZlSHZkM2dzMkxqSFFjQ0lhcGRWRW9zbFM0QmxCNkxReVhveXplZXdYMDVLbklTTTBGZzBSdlBZbmJBclNlR3RyVlZkN3c?oc=5",
+          "id": "ai_1796714076_4",
+          "title": "藤原ヒロシがAIを語る「分身？ 要らないですね。一番面白いところを取られたくない」 - WWDJAPAN",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3SVdXTVZGRDMwTVBJVVZqeWxrMHdSc1UtUklxbXpjel9zbEladXFPVm95eUp2dzNaZkxZSkM1emNUaVhMQWFiSkNPSVdzbUVXVE9Z?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-07 10:01",
-          "headline": "2026年商品・サービス選びにおけるAI利用実態調査 - MMD研究所",
+          "published_at": "2026-12-08 12:51",
+          "headline": "藤原ヒロシがAIを語る「分身？ 要らないですね。一番面白いところを取られたくない...",
           "summary": [
-            "【概要】2026年商品・サービス選びにおけるAI利用実態調査 - MMD研究所",
-            "2026年商品・サービス選びにおけるAI利用実態調査 MMD研究所...",
+            "【概要】藤原ヒロシがAIを語る「分身？ 要らないですね。一番面白いところを取られたくない」 - WWDJAPAN",
+            "藤原ヒロシがAIを語る「分身？ 要らないですね。一番面白いところを取られたくない」 WWDJAPAN...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -306,16 +306,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1796611672_5",
-          "title": "「JAPAN SCIENTIST AI JAM SESSION 2026」を開催しました - 理化学研究所",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfeTdfSi03ME94anNWSERGc21mYUw1MUlrRmNrQXVZSkpTZlB0ZGM2ZnhHZHpteXduRGREcEhleHZ2bTZCQzRDZWJEZUhhUnppVTFQd19Gd0Y5UFh0TF9fM0lyd29WUQ?oc=5",
+          "id": "ai_1796714076_5",
+          "title": "ABC予想もAIで証明か リーマン予想を解いた米数学者がXに投稿 [AIの時代] - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iTnhaWVNBM1VKdWNiZ1BPcUlsTzAtWTdsb0NGZTJ5c09QWEQtaGItVlg1blVxeTg4Z3ZkN3h0bTZacDM1emVETWptakE0b2p1ZmFWSVh2TEVuelhFbEFudVNPdFRaVXM?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-07 09:38",
-          "headline": "「JAPAN SCIENTIST AI JAM SESSION 2026」を開催...",
+          "published_at": "2026-12-08 11:37",
+          "headline": "ABC予想もAIで証明か リーマン予想を解いた米数学者がXに投稿 [AIの時代]...",
           "summary": [
-            "【概要】「JAPAN SCIENTIST AI JAM SESSION 2026」を開催しました - 理化学研究所",
-            "「JAPAN SCIENTIST AI JAM SESSION 2026」を開催しました 理化学研究所...",
+            "【概要】ABC予想もAIで証明か リーマン予想を解いた米数学者がXに投稿 [AIの時代] - 朝日新聞",
+            "ABC予想もAIで証明か リーマン予想を解いた米数学者がXに投稿 [AIの時代] 朝日新聞...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
