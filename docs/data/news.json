@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年12月10日 18:54",
-  "updated_at_iso": "2026-12-10T18:54:11.540755+09:00",
+  "updated_at": "2026年12月11日 20:04",
+  "updated_at_iso": "2026-12-11T20:04:13.761020+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,16 +10,16 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1796896452_1",
-          "title": "システムエグゼ、OCIとMicrosoft Azureの一元管理機能を「EXE-Cloud」に追加 - ニコニコニュース",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NZmQzTC1wRlhSUnlNcVNYenBBWnJPMmZENGdwXzlfcHpzUDRrVHZmaTVJd2JzZDdMcUtDYVJybmM3a2FiWlowOFZvbXN2MWlTenlGTHJycVhaS3RHSF9mRzNWblJWTjdPWjdxLTVieUFINU5tdzlJOHZrQQ?oc=5",
+          "id": "azure_1796987054_1",
+          "title": "日立ソリューションズが「Microsoft Japan Partner of the Year Awards」の「Industry - Healthcare and Life Sciences」を受賞 - ニコニコニュース",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCYmQyVzBlMlV5b2hSalFtQ3dEak9MbEhVWmRhOVBSN0dVejM0R2FxTC1ySjJBS0toZnV1UjY1UllKQ1R3NmV5bEYwVC03Q1ZZcFo5djE2WW1TS1ZmVnVzT1hLcHNIS0hjUzVuaUlnSUxycWF4NTdsQnl5OA?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-10 18:00",
-          "headline": "システムエグゼ、OCIとMicrosoft Azureの一元管理機能を「EXE-...",
+          "published_at": "2026-12-11 17:30",
+          "headline": "日立ソリューションズが「Microsoft Japan Partner of t...",
           "summary": [
-            "【概要】システムエグゼ、OCIとMicrosoft Azureの一元管理機能を「EXE-Cloud」に追加 - ニコニコニュース",
-            "システムエグゼ、OCIとMicrosoft Azureの一元管理機能を「EXE-Cloud」に追加 ニコニコニュース...",
+            "【概要】日立ソリューションズが「Microsoft Japan Partner of the Year Awards」の「Industry - Healthcare and Life Sciences」を受賞 - ニコニコニュース",
+            "日立ソリューションズが「Microsoft Japan Partner of the Year Awards」の「Ind...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -30,16 +30,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1796896452_2",
-          "title": "電話で相談できるセキュリティ対策相談窓口を開設、無償のセキュリティ アセスメントも提供 - Microsoft Source",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWU5rY2dvUzVvVm5sRi1GazBMMDF4VFhKSS1Hb0dVM0xPUW5JT1JCS0dVdWRzemt4ZGJLeHY2WkV0VUppLWV2SVZiY0lGR0pUSERHZ2lEbWs0WXd1RnQxam1iWlpBTkh4NHUtLWtXc19YTTRyRmRSNkVSMHo5S1ZXY1N5MzZQcXFJTXJscDUxZEtWNURr?oc=5",
+          "id": "azure_1796987054_2",
+          "title": "米マイクロソフト現役エンジニア・ベストセラー著者 牛尾 剛 来日特別セミナー 最新AIのクラウドソリューション化とモダナイゼーション ～ AIが見つけ、直す。新しいモダナイズをライブデモで体感 ～ - Howl.Link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE00MDZQbzFrN2pDRk1qUlVLcExjbnAxd1M0bW9RTW8zZThNcEhvN2VkZzZmSUFoRGZBQkVJ?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-10 10:57",
-          "headline": "電話で相談できるセキュリティ対策相談窓口を開設、無償のセキュリティ アセスメント...",
+          "published_at": "2026-12-11 11:22",
+          "headline": "米マイクロソフト現役エンジニア・ベストセラー著者 牛尾 剛 来日特別セミナー 最...",
           "summary": [
-            "【概要】電話で相談できるセキュリティ対策相談窓口を開設、無償のセキュリティ アセスメントも提供 - Microsoft Source",
-            "電話で相談できるセキュリティ対策相談窓口を開設、無償のセキュリティ アセスメントも提供 Microsoft Source...",
+            "【概要】米マイクロソフト現役エンジニア・ベストセラー著者 牛尾 剛 来日特別セミナー 最新AIのクラウドソリューション化とモダナイゼーション ～ AIが見つけ、直す。新しいモダナイズをライブデモで体感 ～ - Howl.Link",
+            "米マイクロソフト現役エンジニア・ベストセラー著者 牛尾 剛 来日特別セミナー 最新AIのクラウドソリューション化とモダナ...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -50,7 +50,27 @@
           "importance": 3
         },
         {
-          "id": "azure_1796896452_3",
+          "id": "azure_1796987054_3",
+          "title": "Microsoft Fabric、Foundry、Power Platform を横断活用。AIを“伴走者”に、花王が進める企業変革 - Microsoft",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWFF1LVM4WGdLN1IwdzBLRFNFbFpYVk9YbjRMc1pmV2hMc1doa2NJUml3UW1zeXN4QTJPdUVUVEtTaW1rUXE2eUZ1bE5Wdi1HcTR5ZkNzcmh6bGlJQmJoaXlxYy1hOFBjYU85NjQ0by1jbHNZTTNiRzlhN2NkTUpOSTZ4cUR1X3Rmb3NNZw?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-11 00:42",
+          "headline": "Microsoft Fabric、Foundry、Power Platform ...",
+          "summary": [
+            "【概要】Microsoft Fabric、Foundry、Power Platform を横断活用。AIを“伴走者”に、花王が進める企業変革 - Microsoft",
+            "Microsoft Fabric、Foundry、Power Platform を横断活用。AIを“伴走者”に、花王が進...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1796987054_4",
           "title": "マイクロソフト月例更新、過去最多級の1,329件 ExchangeとAzureで悪用確認 - BigGo ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50ci1HMlhsRGtYUkJoRjF0WGdDS19DQlJKSlczZTNRT2FyZUpCeWFVTnRfenRyZVhXNVRkSWw0aGUtVTlEYUZqZkRERnJjbGZsRUoyMXM4SjMzcmtqRHdRQWZkNHppVkFpYUNjcTJwUWRzOERu?oc=5",
           "source": "Google News (Azure)",
@@ -70,7 +90,7 @@
           "importance": 3
         },
         {
-          "id": "azure_1796896452_4",
+          "id": "azure_1796987054_5",
           "title": "Microsoft Azureの脆弱性がサイバー攻撃に悪用、認証情報流出の恐れ - マイナビニュース",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90bkRzYVN1R3dZaGN5cWVDbFJVbmNqdzFTSm8tWlA2UGIxaXFkMndGcWtqQ0dXZ0FOU1ZlMGhCUjZyekQ1Z3NmZWlRamwwLUJkUjVrSXlWbG5SQlBySldWNDVnemlwQ1pT?oc=5",
           "source": "Google News (Azure)",
@@ -88,26 +108,6 @@
           ],
           "badge": "注目",
           "importance": 3
-        },
-        {
-          "id": "azure_1796896452_5",
-          "title": "AI safety can’t wait—We need bold action now to protect the public",
-          "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-          "source": "Microsoft Official Blog",
-          "is_official": true,
-          "published_at": "2026-12-08 21:00",
-          "headline": "AI safety can’t wait—We need bold action...",
-          "summary": [
-            "【概要】AI safety can’t wait—We need bold action now to protect the public",
-            "AI must remain under human control. Yet in 2026, AI systems ...",
-            "情報提供元: Microsoft Official Blog"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 4
         }
       ]
     },
@@ -118,16 +118,16 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1796896452_1",
-          "title": "Tesla・TSMC、SamsungのTaylor工場から人材引き抜き…2nm量産に支障懸念 - BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tWVdkVEJqYWtBVmxMVk1TczE0ekIyRVFFWUc3aUFzRURJNXRUQ0ozWTVnNzNuNHdCbVZZSENGT3VMZ1pvNmV4VnM0Zjd4dTdtRWc1Rm9FcXE5OWxidmNpRlZUQmFXa2J3dUotR2g4ZlUyQkdV?oc=5",
+          "id": "tesla_1796987054_1",
+          "title": "テスラ運転支援ソフト、欧州で賛否割れる ＥＵ採決控え＝調査 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQckpQQ0xjSEVpVG9OZC1VdnZ2VlRfeWQtWWVmRUJkcGlEUkhTOTdIRGQ4emlRMW1adGxBX0owMWRoOFZzX0hnZnNOOU0wcVZlbi1fSVNwM09jZ0RRbktjMVU2YVk1d0ZuLXlqOUlUTWxVRC1SSmNYck9TRS1YUjZPUEd4VndzWXc?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-10 18:26",
-          "headline": "Tesla・TSMC、SamsungのTaylor工場から人材引き抜き…2nm量...",
+          "published_at": "2026-12-11 17:26",
+          "headline": "テスラ運転支援ソフト、欧州で賛否割れる ＥＵ採決控え＝調査 - Reuters",
           "summary": [
-            "【概要】Tesla・TSMC、SamsungのTaylor工場から人材引き抜き…2nm量産に支障懸念 - BigGo ファイナンス",
-            "Tesla・TSMC、SamsungのTaylor工場から人材引き抜き…2nm量産に支障懸念 BigGo ファイナンス...",
+            "【概要】テスラ運転支援ソフト、欧州で賛否割れる ＥＵ採決控え＝調査 - Reuters",
+            "テスラ運転支援ソフト、欧州で賛否割れる ＥＵ採決控え＝調査 Reuters...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -138,16 +138,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1796896452_2",
-          "title": "$テスラ (TSLA.US)$ ゆっくり様子を見る.. - Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMG5ILW9OM3d1UHkzYWhXU0NvdDJjX09teVFZV0V0SVk3X0ZEMlhoYXU4azVLd1hub1hGTlJ1QWdwZVNyanZ1Wm1hNkNRNFRuVEMxbTAxcWdDVTYtUWNXbTB6Z2ZjSGpvNkl2eHN5Q0huenBfOThBNmJOYm53QXd4R01TVVYtSC1vWlBlR3FVUQ?oc=5",
+          "id": "tesla_1796987054_2",
+          "title": "テスラ、マイアミで運転席なし「サイバーキャブ」配車開始 米国3都市目 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRdHhaUUg2U2xtLVM3ZXhCQ0JHMjdkeXpUaXg0OE92VnVabUszcWFOUTZMZjRjWnQ0YkllT0dETVFRUmRZVEhiclBSQW5TazgwcEdTWVg4QVFkUmRCVGxURjFLNFlIZmxDQXZ0S0dYYVNfOWh0?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-10 18:16",
-          "headline": "$テスラ (TSLA.US)$ ゆっくり様子を見る.. - Moomoo",
+          "published_at": "2026-12-11 14:05",
+          "headline": "テスラ、マイアミで運転席なし「サイバーキャブ」配車開始 米国3都市目 - Big...",
           "summary": [
-            "【概要】$テスラ (TSLA.US)$ ゆっくり様子を見る.. - Moomoo",
-            "$テスラ (TSLA.US)$ ゆっくり様子を見る.. Moomoo...",
+            "【概要】テスラ、マイアミで運転席なし「サイバーキャブ」配車開始 米国3都市目 - BigGo ファイナンス",
+            "テスラ、マイアミで運転席なし「サイバーキャブ」配車開始 米国3都市目 BigGo ファイナンス...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -158,16 +158,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1796896452_3",
-          "title": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
+          "id": "tesla_1796987054_3",
+          "title": "テスラ、マイアミで「サイバーキャブ」の一般向け配車開始。米都市で3例目（あたらしい経済） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmJOQ3FpUWhGU2VYUzhzY3JDTGJyc3F1OW1XclV1Yzh0bU5WRTdnNEFkZFB4UllLeU5vN3JJcldDWEtTMFBLeGVTT0tGWUQtUC12ZkNJWGxHOXJQSHFsOFhjYl83cHZDbXlrSTF3ZWpFbFpNbTJhX0dwUnVrZTdrdkFManJQcy1feE5Ba0JB?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-10 17:58",
-          "headline": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
+          "published_at": "2026-12-11 13:41",
+          "headline": "テスラ、マイアミで「サイバーキャブ」の一般向け配車開始。米都市で3例目（あたらし...",
           "summary": [
-            "【概要】テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
-            "テスラ【TSLA】：株価・株式情報 Yahoo!ファイナンス...",
+            "【概要】テスラ、マイアミで「サイバーキャブ」の一般向け配車開始。米都市で3例目（あたらしい経済） - Yahoo!ニュース",
+            "テスラ、マイアミで「サイバーキャブ」の一般向け配車開始。米都市で3例目（あたらしい経済） Yahoo!ニュース...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -178,16 +178,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1796896452_4",
-          "title": "テスラ、北九州に初の店舗 山口・下関は閉店、営業拠点を集約 - 毎日新聞",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54MTBwcjNMUmRkX0czaU1HUGp5WjlrMjF1cTNMcmZ5eXIyLXU1QktPRzVxeVM0WFBCaFJsUGIwanhzTUtOM3EtZ1lzN2tQYi03UXk4ZG4wNlJXQnFtNHJtTGs4N1RNdVhk?oc=5",
+          "id": "tesla_1796987054_4",
+          "title": "【iOS版】Teslaアプリ「v4.63.5」が配信〜「2026年パスポート」でSC無料コンペにエントリー、スマホがゲームパッドに - Touch Lab",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zSnY5dVhqTzVuYk0yakxJVll1cTNJakNvbWZLWlRybS14dzRFR0pZRHJQOVJ4NmVBZVdsTnlCb1V3ZjlZaHJOaGFpQ0ZTWW5YZUpqX0JYVGcxZUNOMUtwT21KVklMSVE?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-10 07:45",
-          "headline": "テスラ、北九州に初の店舗 山口・下関は閉店、営業拠点を集約 - 毎日新聞",
+          "published_at": "2026-12-11 08:23",
+          "headline": "【iOS版】Teslaアプリ「v4.63.5」が配信〜「2026年パスポート」で...",
           "summary": [
-            "【概要】テスラ、北九州に初の店舗 山口・下関は閉店、営業拠点を集約 - 毎日新聞",
-            "テスラ、北九州に初の店舗 山口・下関は閉店、営業拠点を集約 毎日新聞...",
+            "【概要】【iOS版】Teslaアプリ「v4.63.5」が配信〜「2026年パスポート」でSC無料コンペにエントリー、スマホがゲームパッドに - Touch Lab",
+            "【iOS版】Teslaアプリ「v4.63.5」が配信〜「2026年パスポート」でSC無料コンペにエントリー、スマホがゲー...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -198,16 +198,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1796896452_5",
-          "title": "テスラの空飛ぶロードスター、ダウンフォース生む特許読解 - 日経クロステック",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TeXhSQjZ5M2lmbDRWY29SaTlLem9jN2VEc3V5LWE2STZrQWN1UVp2SHhxbV9tOUk1cGdzQ1lqLUVUSjhHS2J4V2xXRUtta09KNGZaTncyWExXSmJSZFNqN1FtWkNhU1k?oc=5",
+          "id": "tesla_1796987054_5",
+          "title": "テスラのロボタクシー 米オースティンで区域を56%拡大 東京23区の約2.8倍に - 自動運転ラボ",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBODRveUFxTGFmX3pkNnNMOXlPTW9PX21QS2ZhVTNUV1NfT2FmRGxhaXhMdUJ1T2xjekZ0bWthdXd0YzRUOWNSaQ?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-10 05:00",
-          "headline": "テスラの空飛ぶロードスター、ダウンフォース生む特許読解 - 日経クロステック",
+          "published_at": "2026-12-11 07:00",
+          "headline": "テスラのロボタクシー 米オースティンで区域を56%拡大 東京23区の約2.8倍に...",
           "summary": [
-            "【概要】テスラの空飛ぶロードスター、ダウンフォース生む特許読解 - 日経クロステック",
-            "テスラの空飛ぶロードスター、ダウンフォース生む特許読解 日経クロステック...",
+            "【概要】テスラのロボタクシー 米オースティンで区域を56%拡大 東京23区の約2.8倍に - 自動運転ラボ",
+            "テスラのロボタクシー 米オースティンで区域を56%拡大 東京23区の約2.8倍に 自動運転ラボ...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -226,16 +226,16 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1796896454_1",
-          "title": "【開催報告】AWS FSI GenAI Builders Guild － 金融の未来を、生成AIで共に創る － - Amazon Web Services (AWS)",
-          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPVWVvUjFnZnZITWZZc3VTekM4aEFqZjRROW1aWklGTzE4VzJrRXhhSEJYSXl6Sk9ZQzVwTTVkREtFdFZqVW55aUNHNGh6N3h5UmJ0Zl9wbFVJQUVWMjVJRmpINUhOSWlFS2paWXZwYzJhUUlUQXNlTGN5eDQybU9TNmRGWUNjOWpQOFgxVktmRjBmWXRyb29yaUZsRTRsTE5RRGdELTdPNzA2cE9XMXZ0eFNmSldVTXM5Rk5RWndiRWtRV0ZVRnViSm1USlRtRlc1b3BaYVRfYmNPeVZMbFE5RHZ2UlJQaFBRYVZ5cFFDUkRPRmpFTTI3cEJhYWpiOVd0T0EyLVl2VzVFblFRVHF4aDdEejRnU0lmMGVMN0cxc1pEWlRRUXpSQ0RmdXVLNTR1TWZkUXNIM21Ebl9VTGNMeDIwRlZsd3c0ZzRNb1hnOXIwQQ?oc=5",
+          "id": "ai_1796987055_1",
+          "title": "ダッソー・システムズ、「Almost Right Is Wrong」キャンペーンで産業AIにおける科学的根拠の重要性を訴求 - Dassault Systèmes",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS3NiLXdiYndLSnNoaXo4T0VJWWRoZTRNWjh1cnJ0N09nQlAyaTd2M0RfdHdHcTZucXFFX2gyZVptNTdJb3ZqcTVoR1dSUVptdVJLcFFCVmJnRlRaenhTZEZvX05ZODA4RFh4djNFUXltbnhBRmowQVpBdHd4SXRlM2Z6aXV4VHBmc1ZPNTkxaWxYOHJiWFN5akQ5MktlZGVjMU9BX1hOelZKRVZVWmVSNGhGa2JBMW1qUnhSbHVpWFFVOGlSQ1hCWk41R2lSTWI0VXc?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-10 17:03",
-          "headline": "【開催報告】AWS FSI GenAI Builders Guild － 金融の...",
+          "published_at": "2026-12-11 18:44",
+          "headline": "ダッソー・システムズ、「Almost Right Is Wrong」キャンペーン...",
           "summary": [
-            "【概要】【開催報告】AWS FSI GenAI Builders Guild － 金融の未来を、生成AIで共に創る － - Amazon Web Services (AWS)",
-            "【開催報告】AWS FSI GenAI Builders Guild － 金融の未来を、生成AIで共に創る － Amaz...",
+            "【概要】ダッソー・システムズ、「Almost Right Is Wrong」キャンペーンで産業AIにおける科学的根拠の重要性を訴求 - Dassault Systèmes",
+            "ダッソー・システムズ、「Almost Right Is Wrong」キャンペーンで産業AIにおける科学的根拠の重要性を訴...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -246,16 +246,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1796896454_2",
-          "title": "Breakingviews - COMMENTARY: コラム：ＡＩの安全確保、原子力並みの政府介入必要か - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNalVYdExnZ1BDUkdFYWN5TTJnS1JsOXVqbVZSeFpGVldMSkpFQ3lhQ2k2SlVnMVpSMjZod1kyM0JDa1Mya0l1azQtRTQ3WEtzYkRKbXR2dGVMOGpKVWxkWDJZcU9mQ2IwbWtXMzBrX2tEYmJuYnplNmhjY1JHOVBBMXNZc09RRllyMDZ5OUdDRXQ?oc=5",
+          "id": "ai_1796987055_2",
+          "title": "「AIエージェント実践セミナー」を開催～自社の「AI新入社員」を育て、企業の業務効率化・課題解決へ - 国立大学法人 岡山大学",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwUzBJc2NYYnBFcmtGOXo0Z3hHVE8zXzJOelhXV3Z5Q0tkSk1IRVJxWEdDbmt6M1JmbndBeEwyYzhNMmx0QkFBc2FIMEVIYXQ4X0lHS1RDX2dSVGpHWGFSVlQ4NA?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-10 16:35",
-          "headline": "Breakingviews - COMMENTARY: コラム：ＡＩの安全確保、...",
+          "published_at": "2026-12-11 17:59",
+          "headline": "「AIエージェント実践セミナー」を開催～自社の「AI新入社員」を育て、企業の業務...",
           "summary": [
-            "【概要】Breakingviews - COMMENTARY: コラム：ＡＩの安全確保、原子力並みの政府介入必要か - Reuters",
-            "Breakingviews - COMMENTARY: コラム：ＡＩの安全確保、原子力並みの政府介入必要か Reuter...",
+            "【概要】「AIエージェント実践セミナー」を開催～自社の「AI新入社員」を育て、企業の業務効率化・課題解決へ - 国立大学法人 岡山大学",
+            "「AIエージェント実践セミナー」を開催～自社の「AI新入社員」を育て、企業の業務効率化・課題解決へ 国立大学法人 岡山大...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -266,16 +266,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1796896454_3",
-          "title": "AI時代に求められる力＞経営層・学生調査AIに代替されにくい力が身につく職種1位はBtoBセールス。経営層の約8割が幹部候補に経験させたい〜若手に求める水準、経営層の過半数は「変わらない」と回答する一方、学生の約6割は「高くなった」と回答。うち約9割がキャリアに不 - Sansan株式会社",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsQVQ5X3JIUTgwWTd3RVNicjhwOGZNVVJtYVNCVEhzNWJRUGdLSDljUzE4WVBxUjU4aUNzS1gxYmVMOFhNTC1HTmExVzlmUFJzbWJxV1RtNWFVdw?oc=5",
+          "id": "ai_1796987055_3",
+          "title": "KDDI松田社長「AIはいずれ同質化する」 勝負は壊されにくい価値に - 日経ビジネス電子版",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FNGhXWWxoLVAzZFotbks1ZFU2ZzV2S090MmY2ZHc0UnNkdDd3WVVLOXJ0MWQ5aUxIOEtzVDdRZ2JfTG5JcjJLRjlNdVZ0U19kRzI0VHVBX2FVQWlqQVo1RnNxNGlhM2s?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-10 16:09",
-          "headline": "AI時代に求められる力＞経営層・学生調査AIに代替されにくい力が身につく職種1位...",
+          "published_at": "2026-12-11 17:00",
+          "headline": "KDDI松田社長「AIはいずれ同質化する」 勝負は壊されにくい価値に - 日経ビ...",
           "summary": [
-            "【概要】AI時代に求められる力＞経営層・学生調査AIに代替されにくい力が身につく職種1位はBtoBセールス。経営層の約8割が幹部候補に経験させたい〜若手に求める水準、経営層の過半数は「変わらない」と回答する一方、学生の約6割は「高くなった」と回答。うち約9割がキャリアに不 - Sansan株式会社",
-            "AI時代に求められる力＞経営層・学生調査AIに代替されにくい力が身につく職種1位はBtoBセールス。経営層の約8割が幹部...",
+            "【概要】KDDI松田社長「AIはいずれ同質化する」 勝負は壊されにくい価値に - 日経ビジネス電子版",
+            "KDDI松田社長「AIはいずれ同質化する」 勝負は壊されにくい価値に 日経ビジネス電子版...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -286,16 +286,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1796896454_4",
-          "title": "SPARK第3弾「Agentic AI Adoption Practice」 を提供開始 - 株式会社NTTデータ経営研究所",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85eFdicGJTMkNBZzFUdzVEdkZxSDNUbXlOWVhJcGl1WENOcDgzMkI1YmFmcjJGMG11NW9IaGlLRGxKRGZVYkh3R3ZyZDh0UjhmLTc1SWE4VUNXLUxUaHRndExn?oc=5",
+          "id": "ai_1796987055_4",
+          "title": "競馬AIが中日新聞杯を大予想 厳選ワイド3点＆3連複10点で勝負！ - スポーツナビ",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jU042a01yNnpvUHYwYk0yUzdmcmc1cEVjWHJWVHloZlJmUWpmVi1zQ2xSaU5HR2RsVXA5cDVpUjFqRWJVNHNCM1NoME5UOTFVZm9qUWZZMVZZbkN0VzR2Q3BFT1JjMDJrZzJYQnpn?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-10 14:59",
-          "headline": "SPARK第3弾「Agentic AI Adoption Practice」 を...",
+          "published_at": "2026-12-11 16:20",
+          "headline": "競馬AIが中日新聞杯を大予想 厳選ワイド3点＆3連複10点で勝負！ - スポーツ...",
           "summary": [
-            "【概要】SPARK第3弾「Agentic AI Adoption Practice」 を提供開始 - 株式会社NTTデータ経営研究所",
-            "SPARK第3弾「Agentic AI Adoption Practice」 を提供開始 株式会社NTTデータ経営研究所...",
+            "【概要】競馬AIが中日新聞杯を大予想 厳選ワイド3点＆3連複10点で勝負！ - スポーツナビ",
+            "競馬AIが中日新聞杯を大予想 厳選ワイド3点＆3連複10点で勝負！ スポーツナビ...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -306,16 +306,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1796896454_5",
-          "title": "Synology、AI学習などに向けてペタバイト規模の新ストレージ「GS3400」を発売へ - EnterpriseZine",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rVXp0eU9GQ3N3eEZMZ2FFajhlUkNaclFjMF9naElDZUUzcG5QNU5wQmNCOEQzU0RfZDRjQ0NCQ2J5YnBMMjJ0N0ZxQmF6dmtJVG9KS2diNEpKdw?oc=5",
+          "id": "ai_1796987055_5",
+          "title": "AIを仕事で使うための基礎知識とは？プロと卒業生が語るリアルトーク／特別講義を開催 - 北海商科大学",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14VWNvcDRsWnBVeUpyZ0hseGJpZ0REOHJxRWRNdkhkcDhESlRmcU9KZlpfOHY0SXgyb2ZmM3A0ZnpUYVp1UlhyQVdVRXJpcWVaQ1ZOZGxCcDNOSVds?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-10 12:50",
-          "headline": "Synology、AI学習などに向けてペタバイト規模の新ストレージ「GS3400...",
+          "published_at": "2026-12-11 16:06",
+          "headline": "AIを仕事で使うための基礎知識とは？プロと卒業生が語るリアルトーク／特別講義を開...",
           "summary": [
-            "【概要】Synology、AI学習などに向けてペタバイト規模の新ストレージ「GS3400」を発売へ - EnterpriseZine",
-            "Synology、AI学習などに向けてペタバイト規模の新ストレージ「GS3400」を発売へ EnterpriseZine...",
+            "【概要】AIを仕事で使うための基礎知識とは？プロと卒業生が語るリアルトーク／特別講義を開催 - 北海商科大学",
+            "AIを仕事で使うための基礎知識とは？プロと卒業生が語るリアルトーク／特別講義を開催 北海商科大学...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
