@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年12月12日 20:24",
-  "updated_at_iso": "2026-12-12T20:24:06.061249+09:00",
+  "updated_at": "2026年12月13日 18:15",
+  "updated_at_iso": "2026-12-13T18:15:07.458769+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,9 +10,9 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1797074646_1",
+          "id": "azure_1797153307_1",
           "title": "日立ソリューションズが「Microsoft Japan Partner of the Year Awards」の「Industry - Healthcare and Life Sciences」を受賞 - ニコニコニュース",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5USTUwRi1DNktTN0FyWXFIeHExRHVGNVBUNE1MczgtNlB6NEdsR0RFX2tENFlRUzJhRFB1OHZsTXFQei0tZXFFQTdLX1pub0JndWF2aFhFenZfak56ZFktQ3hVZFNGRzJDdllnd3FiamNzdHlzNlE?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8taEhzTWVMQ2Q0SlBUQ0U5UVFJQnZiQzVfLTdrQ2V2SlNnUkl0ZHlvOFRfVVB4NnozMEhmUW5IUVdLS01rS3FxNm41ZVNTXzNTQUFlYw?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
           "published_at": "2026-12-11 17:30",
@@ -30,7 +30,7 @@
           "importance": 3
         },
         {
-          "id": "azure_1797074646_2",
+          "id": "azure_1797153307_2",
           "title": "Microsoft、12月の月例セキュリティ更新プログラムを公開 IPAが早期適用を呼びかけ - マイナビニュース",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14TlJTNDRSZlJ6cHNydE1WaVZfV2xjbHhPUklOeFd3aGdRNDVkc2Y1N1pnLTl6YmR3dHVvYnZfcVo5aGxlUFhHTWdwUFptZGdSRkNJdmZvMlVGSmtTOTUyOGc0aHFpT2pK?oc=5",
           "source": "Google News (Azure)",
@@ -50,7 +50,47 @@
           "importance": 3
         },
         {
-          "id": "azure_1797074646_3",
+          "id": "azure_1797153307_3",
+          "title": "Microsoft Fabric、Foundry、Power Platform を横断活用。AIを“伴走者”に、花王が進める企業変革 - Microsoft",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWFF1LVM4WGdLN1IwdzBLRFNFbFpYVk9YbjRMc1pmV2hMc1doa2NJUml3UW1zeXN4QTJPdUVUVEtTaW1rUXE2eUZ1bE5Wdi1HcTR5ZkNzcmh6bGlJQmJoaXlxYy1hOFBjYU85NjQ0by1jbHNZTTNiRzlhN2NkTUpOSTZ4cUR1X3Rmb3NNZw?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-11 00:42",
+          "headline": "Microsoft Fabric、Foundry、Power Platform ...",
+          "summary": [
+            "【概要】Microsoft Fabric、Foundry、Power Platform を横断活用。AIを“伴走者”に、花王が進める企業変革 - Microsoft",
+            "Microsoft Fabric、Foundry、Power Platform を横断活用。AIを“伴走者”に、花王が進...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1797153307_4",
+          "title": "システムエグゼ、OCIとMicrosoft Azureの一元管理機能を「EXE-Cloud」に追加｜Infoseekニュース - Infoseek",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WOFRUNGtwVGFfOXBkRkVvVEs1ZEFpMk4zTEJ2OFNOMEMtRnp5MlVQcnRuSmV6SmxSSFN6empCVHhWMG9pU1gxTGh5ZTJsc0RZZTdIdzJCaXg4dXhxb0NLN0xqSmQ3WFlzOG1KTF9TZ1dVUQ?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-11 00:10",
+          "headline": "システムエグゼ、OCIとMicrosoft Azureの一元管理機能を「EXE-...",
+          "summary": [
+            "【概要】システムエグゼ、OCIとMicrosoft Azureの一元管理機能を「EXE-Cloud」に追加｜Infoseekニュース - Infoseek",
+            "システムエグゼ、OCIとMicrosoft Azureの一元管理機能を「EXE-Cloud」に追加｜Infoseekニュ...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1797153307_5",
           "title": "EU、AWSとAzureを初のクラウド・ゲートキーパーに指定―移行時のデータ転送料は1月から禁止 - 財経新聞",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5scE1uNWI0Q1REYkQwdmtUZndXNjMyM2tqdnhKR2hSclgwWWF0bUFUVEVtUDJVNkJBdW42b1RiRGk5ZGtxdVJYNF9fbGJRaTRISngyRnltUUk5VTU4WG1xMlNrMEMyVENF0gFoQVVfeXFMTmxwTW41YjRDVERiRDB2a1Rmd1c2MzIza2p2eEpHaFJyWDBZYXRtQVRURW1QMlU2QkF1bjZvVGJEaTlka3F1Ulg0X19sYlFpNEhKeDJGeW1RSTlVNThYbXEyU2swQzJUQ0U?oc=5",
           "source": "Google News (Azure)",
@@ -60,46 +100,6 @@
           "summary": [
             "【概要】EU、AWSとAzureを初のクラウド・ゲートキーパーに指定―移行時のデータ転送料は1月から禁止 - 財経新聞",
             "EU、AWSとAzureを初のクラウド・ゲートキーパーに指定―移行時のデータ転送料は1月から禁止 財経新聞...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1797074646_4",
-          "title": "システムエグゼ、OCIとMicrosoft Azureの一元管理機能を「EXE-Cloud」に追加 - PR TIMES",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WX1Z0YktUVm40QWs3TVAtUzBiMkVTenYzMlBKTm9PZ18zb3NnQ0ZETU9FQkZ0cXoxU1lJN0t2QmtEbzBLNU5TTWUxYTEzaGdxR19qWWNuVHl0bk1LTThzVm5CLUstZGc5V2c?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-10 11:00",
-          "headline": "システムエグゼ、OCIとMicrosoft Azureの一元管理機能を「EXE-...",
-          "summary": [
-            "【概要】システムエグゼ、OCIとMicrosoft Azureの一元管理機能を「EXE-Cloud」に追加 - PR TIMES",
-            "システムエグゼ、OCIとMicrosoft Azureの一元管理機能を「EXE-Cloud」に追加 PR TIMES...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1797074646_5",
-          "title": "電話で相談できるセキュリティ対策相談窓口を開設、無償のセキュリティ アセスメントも提供 - Microsoft Source",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWU5rY2dvUzVvVm5sRi1GazBMMDF4VFhKSS1Hb0dVM0xPUW5JT1JCS0dVdWRzemt4ZGJLeHY2WkV0VUppLWV2SVZiY0lGR0pUSERHZ2lEbWs0WXd1RnQxam1iWlpBTkh4NHUtLWtXc19YTTRyRmRSNkVSMHo5S1ZXY1N5MzZQcXFJTXJscDUxZEtWNURr?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-10 10:57",
-          "headline": "電話で相談できるセキュリティ対策相談窓口を開設、無償のセキュリティ アセスメント...",
-          "summary": [
-            "【概要】電話で相談できるセキュリティ対策相談窓口を開設、無償のセキュリティ アセスメントも提供 - Microsoft Source",
-            "電話で相談できるセキュリティ対策相談窓口を開設、無償のセキュリティ アセスメントも提供 Microsoft Source...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -118,32 +118,12 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1797074647_1",
-          "title": "Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That - TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY3paUGcwd24tbnJ3LVNoREdRRkZGTFMta1ZLM1hMYzYwbVp2Y01tc2RlZ3MwRnQtYnkzZ2VrZGJoQ1RYQ3ZrOVFVZ1QxNDFWSzVuaEJDdktZc0UwTUthMUEyanBoT29lRS1hbzdxay1VTkdhMVZ4dWRJWFl3UENzOW1VeWZnNjJGb2gxTUNpMnFVejhTMmFybG9JSU9qaVBsaFhqS1NRUDZVR29PYmVYRHNYR2dPRXgtQl9FWk1TLTM4R3E1MHlCU19uWkNwTGJCd2JWaTBR?oc=5",
-          "source": "Google News (Tesla)",
-          "is_official": false,
-          "published_at": "2026-12-12 20:11",
-          "headline": "Tesla Has “Relatively Flat Revenues, Dec...",
-          "summary": [
-            "【概要】Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That - TIKR.com",
-            "Tesla Has “Relatively Flat Revenues, Declining Free Cash Flo...",
-            "情報提供元: Google News (Tesla)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "tesla_1797074647_2",
+          "id": "tesla_1797153308_1",
           "title": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-12 19:51",
+          "published_at": "2026-12-13 17:11",
           "headline": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "summary": [
             "【概要】テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
@@ -158,16 +138,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1797074647_3",
-          "title": "米テスラ統合協議打ち切り スペースＸ、条件合わず - 山陽新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uM0tFZHlEaF9sQTJSQmd3YzFoNzRGM0Z3QVVoSVdwTU5qaG1hUmtsSHk5elE2UGtaUWR2SmNKcHplVUlIdktLbENhc0NacGdOSHc?oc=5",
+          "id": "tesla_1797153308_2",
+          "title": "Tesla Was “Going to Make $8” in 2025, per George Noble, and Made $1.66. Why Trust Today’s Estimates? - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTlJuekVHWTBuRTh3WjZPNGFWVF9admJnWE44X24ySmtLNVdndXpxUlZZTWNzNjdJS3B0YzNodjFaTi05UmpkSUhudTZBU1lEUENXSnRiX0FQVDB1X2Y2UmhvdllDRkFyQ1FUejUtc0xIVmU5UlVId3hjazFycXY2ajlvRTRuVnFjNkRKRFBVUzVPME03cURKV2QyU1lnQUdPVXFFbmV4aWt2ako1NGd4RmRmUU4tQWlOMmwzeQ?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-12 11:03",
-          "headline": "米テスラ統合協議打ち切り スペースＸ、条件合わず - 山陽新聞",
+          "published_at": "2026-12-13 06:06",
+          "headline": "Tesla Was “Going to Make $8” in 2025, pe...",
           "summary": [
-            "【概要】米テスラ統合協議打ち切り スペースＸ、条件合わず - 山陽新聞",
-            "米テスラ統合協議打ち切り スペースＸ、条件合わず 山陽新聞...",
+            "【概要】Tesla Was “Going to Make $8” in 2025, per George Noble, and Made $1.66. Why Trust Today’s Estimates? - TIKR.com",
+            "Tesla Was “Going to Make $8” in 2025, per George Noble, and ...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -178,7 +158,27 @@
           "importance": 3
         },
         {
-          "id": "tesla_1797074647_4",
+          "id": "tesla_1797153308_3",
+          "title": "テスラ【TSLA】株価掲示板｜投資家のコメント - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53TURDTXhGdWFLUkRXTUJ6OGZPRkZKYUJxN3NueG56NmlIZG1zc1I0SDNOWkFuUjFEOUV6YWpNLTVuNEduRFBRT1d6RW15NmtLc0NzaVIyVF8zUWdkZmc?oc=5",
+          "source": "Google News (Tesla)",
+          "is_official": false,
+          "published_at": "2026-12-13 03:22",
+          "headline": "テスラ【TSLA】株価掲示板｜投資家のコメント - Moomoo",
+          "summary": [
+            "【概要】テスラ【TSLA】株価掲示板｜投資家のコメント - Moomoo",
+            "テスラ【TSLA】株価掲示板｜投資家のコメント Moomoo...",
+            "情報提供元: Google News (Tesla)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "tesla_1797153308_4",
           "title": "Tesla、SpaceX合併破談直後にAutopilot死亡訴訟…株価10.4%急落 - BigGo ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3aDZHd21yMTBfdWhlT2tFQ2lxUnZKUXNzX0c5MkFtaUF1N2tqSUNnSDExMV9mWVozTFM2M3VKTkNsOS1BMlkxSjhFaVpaYWtBYkM4VWljMEVGNlVGeUNtNnowWU96MHkzb2pFRXN4YkpHaVFi?oc=5",
           "source": "Google News (Tesla)",
@@ -198,24 +198,24 @@
           "importance": 3
         },
         {
-          "id": "tesla_1797074647_5",
-          "title": "テスラとスペースXの合併協議打ち切り、株価に明暗：巨大企業のジレンマ（茂木春輝） - トウシル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TSWw2YUpTODFLTzRPSi1pUmkwSkZ6azhsMnhkRmh3OG9FZHdaYTIyeFpDM3VxcHNHdEJBOUlHNVFnaVJIWGlwSHNWVTVjbHpVWU5IUVlKZ1RGdw?oc=5",
-          "source": "Google News (Tesla)",
-          "is_official": false,
-          "published_at": "2026-12-12 08:00",
-          "headline": "テスラとスペースXの合併協議打ち切り、株価に明暗：巨大企業のジレンマ（茂木春輝）...",
+          "id": "tesla_1797153308_5",
+          "title": "Tesla caught running janky Cybercab test with dolls on milk crates",
+          "link": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
+          "source": "Electrek (Tesla)",
+          "is_official": true,
+          "published_at": "2026-12-12 03:49",
+          "headline": "Tesla caught running janky Cybercab test...",
           "summary": [
-            "【概要】テスラとスペースXの合併協議打ち切り、株価に明暗：巨大企業のジレンマ（茂木春輝） - トウシル",
-            "テスラとスペースXの合併協議打ち切り、株価に明暗：巨大企業のジレンマ（茂木春輝） トウシル...",
-            "情報提供元: Google News (Tesla)"
+            "【概要】Tesla caught running janky Cybercab test with dolls on milk crates",
+            "A video shot in Arizona shows a man getting out of a Tesla C...",
+            "情報提供元: Electrek (Tesla)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 3
+          "importance": 4
         }
       ]
     },
@@ -226,16 +226,16 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1797074648_1",
-          "title": "人の数から、人の力へ。2030年 AI駆動社会ビジョンに込めた思い｜衆議院議員 塩崎彰久（あきひさ） - note",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qWEZGUm5HQWx5cHBPNTh2R2t5M1dNc3dYa3RaQVNDdzlibGwtVXVoaWIxS09IZ2dPRjdfYXdWTkt6VkhnYVVSX3NNajZNRFVuem4zZHBqek5Jc09LUmc?oc=5",
+          "id": "ai_1797153309_1",
+          "title": "ＡＩの映画製作への活用に米映画祭が〝宣戦布告〟 「創作物の盗用」と上映を拒否へ（東スポWEB） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NTUR2MmhLZWwzYjdCRDhNTm1weDN1YVN6Nnl6M3cxUzNUNnBzb1VlR01vZDRtZFVYd1EtbkMxSjJFRU5rS0NMU3BfNERyaE5IVEM2ckhRX19jVWR0UnY0c004OFVTd21VSUxMRzc2UWVmNWRJX0RRUlNpaEdrblE?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-12 19:44",
-          "headline": "人の数から、人の力へ。2030年 AI駆動社会ビジョンに込めた思い｜衆議院議員 ...",
+          "published_at": "2026-12-13 16:40",
+          "headline": "ＡＩの映画製作への活用に米映画祭が〝宣戦布告〟 「創作物の盗用」と上映を拒否へ（...",
           "summary": [
-            "【概要】人の数から、人の力へ。2030年 AI駆動社会ビジョンに込めた思い｜衆議院議員 塩崎彰久（あきひさ） - note",
-            "人の数から、人の力へ。2030年 AI駆動社会ビジョンに込めた思い｜衆議院議員 塩崎彰久（あきひさ） note...",
+            "【概要】ＡＩの映画製作への活用に米映画祭が〝宣戦布告〟 「創作物の盗用」と上映を拒否へ（東スポWEB） - Yahoo!ニュース",
+            "ＡＩの映画製作への活用に米映画祭が〝宣戦布告〟 「創作物の盗用」と上映を拒否へ（東スポWEB） Yahoo!ニュース...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -246,16 +246,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797074648_2",
-          "title": "「チャッピーは日常の一部」若者の生成ＡＩ利用率は８割、２０２４年の３割から上昇…仙台大調査 - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50XzJTQTVSRWFfRkxkcVVTXzFJMWpsLU1MX2ptY3gya2JHY1g4X19DOGpwMU1vZ0hwa0xkMk1WWVNVX3MyYzIwWkhuUklqYnd0?oc=5",
+          "id": "ai_1797153309_2",
+          "title": "AIが賢くなるほど売上が伸びない？ OpenAIの業績不振が示す2027年の難題 - 株式会社エクサウィザーズ",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Wc1VnZXJmVTFvdmM3X2tuakVaNm1oaVRpU2RTcExYN0treFBnUzZhUFRrLXhjSDlnd0RWSDBmazU4M2NiS1QyT2VzWkViaERXdFNpQmZJOG44YUdScnVMX01nU1huUQ?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-12 19:41",
-          "headline": "「チャッピーは日常の一部」若者の生成ＡＩ利用率は８割、２０２４年の３割から上昇…...",
+          "published_at": "2026-12-13 15:49",
+          "headline": "AIが賢くなるほど売上が伸びない？ OpenAIの業績不振が示す2027年の難題...",
           "summary": [
-            "【概要】「チャッピーは日常の一部」若者の生成ＡＩ利用率は８割、２０２４年の３割から上昇…仙台大調査 - Yahoo!ニュース",
-            "「チャッピーは日常の一部」若者の生成ＡＩ利用率は８割、２０２４年の３割から上昇…仙台大調査 Yahoo!ニュース...",
+            "【概要】AIが賢くなるほど売上が伸びない？ OpenAIの業績不振が示す2027年の難題 - 株式会社エクサウィザーズ",
+            "AIが賢くなるほど売上が伸びない？ OpenAIの業績不振が示す2027年の難題 株式会社エクサウィザーズ...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -266,16 +266,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797074648_3",
-          "title": "AIが推論を読まれまいと、“独自の言語”を使おうとした：Anthropicの報告から読みとれること - WIRED.jp",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OMmtvTXg5VWFlTHdFelRLcXlBVG5tNWhCa3VhaC1TbkI3Wl9OeURqZ1B4M3RfMG8tQ3FKT3BGdWJBcGtyc3RJdTdCRm9hc2hFdzV6dEdURUxuTGY4X0huSFYtUmdPM0VseUk3WW8zdGQxMG5ULTJj?oc=5",
+          "id": "ai_1797153309_3",
+          "title": "東京大学駒場博物館で「AI for All アジアから問い直す社会と芸術」展が開催。アジア・米国のアーティスト12組が人間とAIの関係を探る - 美術手帖",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZZERaeU81bWpjYkFYMk5PTFNhendubFJBOExEZzVCUDNUNXh5WnBZZWJPWGNSYmF3dE14aHVwR1VmYzZ0VWVoZmNGYTZ6b2VQZXBtMXY4UlVfZ0Ruai0wcVpUbTlxUQ?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-12 18:00",
-          "headline": "AIが推論を読まれまいと、“独自の言語”を使おうとした：Anthropicの報告...",
+          "published_at": "2026-12-13 14:55",
+          "headline": "東京大学駒場博物館で「AI for All アジアから問い直す社会と芸術」展が開...",
           "summary": [
-            "【概要】AIが推論を読まれまいと、“独自の言語”を使おうとした：Anthropicの報告から読みとれること - WIRED.jp",
-            "AIが推論を読まれまいと、“独自の言語”を使おうとした：Anthropicの報告から読みとれること WIRED.jp...",
+            "【概要】東京大学駒場博物館で「AI for All アジアから問い直す社会と芸術」展が開催。アジア・米国のアーティスト12組が人間とAIの関係を探る - 美術手帖",
+            "東京大学駒場博物館で「AI for All アジアから問い直す社会と芸術」展が開催。アジア・米国のアーティスト12組が人...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -286,16 +286,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797074648_4",
-          "title": "テラ・クライシス：AIが作り出す未知のウイルス 恩恵とリスクにどう向き合うか - 毎日新聞",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8ySlU5Q1M4VHZlWkxPUlZzMEpndmx4SE9fNThudUMta0pLcldmdWw4enN6cHROdFN6cnhxT2hYX056d0J4V3VIcWowd000cHg3dVdBYzhwOFpYRnVIVzRKRFVfRHFzWWl3?oc=5",
+          "id": "ai_1797153309_4",
+          "title": "AIが賢くなる速さに、人間のチェックが追いつかなくなり始めた。Claudeの開発会社が、次のAIづくりを遅らせた — Data is CITY - テレポート株式会社",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NMXFVS1A2cnFGWXBLZzVoejBfNDNJUldjOGdHcGkxcXNHWnduNThFM0JRemc2RElvRUFtWi1vV2FxR2ktVHRpa0ZBVUEtZFpTOWprQmFYdUJwR212?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-12 17:00",
-          "headline": "テラ・クライシス：AIが作り出す未知のウイルス 恩恵とリスクにどう向き合うか -...",
+          "published_at": "2026-12-13 12:34",
+          "headline": "AIが賢くなる速さに、人間のチェックが追いつかなくなり始めた。Claudeの開発...",
           "summary": [
-            "【概要】テラ・クライシス：AIが作り出す未知のウイルス 恩恵とリスクにどう向き合うか - 毎日新聞",
-            "テラ・クライシス：AIが作り出す未知のウイルス 恩恵とリスクにどう向き合うか 毎日新聞...",
+            "【概要】AIが賢くなる速さに、人間のチェックが追いつかなくなり始めた。Claudeの開発会社が、次のAIづくりを遅らせた — Data is CITY - テレポート株式会社",
+            "AIが賢くなる速さに、人間のチェックが追いつかなくなり始めた。Claudeの開発会社が、次のAIづくりを遅らせた — D...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -306,16 +306,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797074648_5",
-          "title": "生成AI学習に本使うなら「定価の30倍」 韓国出版界が権利保護へ [AIの時代] - 朝日新聞",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvN0lYRjFWM25BdHc1c01aS1gtdEdUamZVNFJjS2ltQWhMWG1HVWZuTHY2Ylg0Q3RWb0ZyaUVIUlRXMm5ZdHpxQ2FWNXVlc0Z3WGxsRW1TTjhhdGJtdTVwdVVDb3R1UGM?oc=5",
+          "id": "ai_1797153309_5",
+          "title": "AI使った「サイバー防御」をトランプ氏が指示 弱点の洗い出しなど [AIの時代][トランプ再来] - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhQ2VOaGNUMlJoYlZuNGluUzhvdFZxZEI5bm5iQ3d4c0ZlS3JsZXcta1FvWWxaNVdBQThOejBQenRKRjJaVE9NalRJTFdwcHowNzRYNFJIaVFvTmFiQXdYTTA1YXNrZFE?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-12 12:00",
-          "headline": "生成AI学習に本使うなら「定価の30倍」 韓国出版界が権利保護へ [AIの時代]...",
+          "published_at": "2026-12-13 12:05",
+          "headline": "AI使った「サイバー防御」をトランプ氏が指示 弱点の洗い出しなど [AIの時代]...",
           "summary": [
-            "【概要】生成AI学習に本使うなら「定価の30倍」 韓国出版界が権利保護へ [AIの時代] - 朝日新聞",
-            "生成AI学習に本使うなら「定価の30倍」 韓国出版界が権利保護へ [AIの時代] 朝日新聞...",
+            "【概要】AI使った「サイバー防御」をトランプ氏が指示 弱点の洗い出しなど [AIの時代][トランプ再来] - 朝日新聞",
+            "AI使った「サイバー防御」をトランプ氏が指示 弱点の洗い出しなど [AIの時代][トランプ再来] 朝日新聞...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
