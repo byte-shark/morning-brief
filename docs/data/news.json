@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年12月14日 18:38",
-  "updated_at_iso": "2026-12-14T18:38:52.289480+09:00",
+  "updated_at": "2026年12月16日 00:36",
+  "updated_at_iso": "2026-12-16T00:36:53.128576+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,7 +10,7 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1797241132_1",
+          "id": "azure_1797349013_1",
           "title": "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中 - ITmedia",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xbmNvSE41SjZINzNKejY4Tlk5QTMwcFR6aDhkeWRMY2oyNUhSRXBPWFR6UjhDQTctZGtQSEhrcThUSWhjMmdsWFVBQ3k4Um9oZzdVUUVtcW5mdWMySEs1Q3dHMk9NMUFzZFE?oc=5",
           "source": "Google News (Azure)",
@@ -30,7 +30,7 @@
           "importance": 3
         },
         {
-          "id": "azure_1797241132_2",
+          "id": "azure_1797349013_2",
           "title": "Microsoftクラウド基盤「Azure」で一時障害 データ読み書きできず - 日本経済新聞",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sYWFnakE4UkJzclpoMElkaUlCc09mNXdHRUxkeXlKSFZqZTFuMTZXQUtLbjNBSW1yRFVxTk1yNFpLSzVsNHV6c0dNaHZVQ09jT2dBTVBad2pzYjFMYThnOTlhMXYxdmk2TkZ5MA?oc=5",
           "source": "Google News (Azure)",
@@ -50,36 +50,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1797241132_3",
-          "title": "マイクロソフトのAzure、14日未明から複数リージョンで障害 DBなど11サービスに影響 - ビジネス+IT",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xS084TFZZQnpWUk83NzBsTlFxSUlOd29XOGFid0RVc3EzQWNrenFZeGlQYmVTcUl4TGVSZWVCQXFzcm9VLVozTVBpTWFhdThDWmdV?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-14 12:54",
-          "headline": "マイクロソフトのAzure、14日未明から複数リージョンで障害 DBなど11サー...",
-          "summary": [
-            "【概要】マイクロソフトのAzure、14日未明から複数リージョンで障害 DBなど11サービスに影響 - ビジネス+IT",
-            "マイクロソフトのAzure、14日未明から複数リージョンで障害 DBなど11サービスに影響 ビジネス+IT...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1797241132_4",
-          "title": "Microsoft Azureで世界規模の障害、日本にも影響 - CNET Japan",
+          "id": "azure_1797349013_3",
+          "title": "Microsoft Azureの障害、約11時間で収束 サーバーの管理ソフトに異常（復旧） - CNET Japan",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14UGR0cGx0UDhUWlJ1R2tIOVVPZmhnc2dreEpmaFk4enBDQWZFYkFKN2xSaEVmNVhUZU5BaHVtY0dHQXNDQjNmMHR2bmE4OVBHQ3c?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
           "published_at": "2026-12-14 12:10",
-          "headline": "Microsoft Azureで世界規模の障害、日本にも影響 - CNET Ja...",
+          "headline": "Microsoft Azureの障害、約11時間で収束 サーバーの管理ソフトに異...",
           "summary": [
-            "【概要】Microsoft Azureで世界規模の障害、日本にも影響 - CNET Japan",
-            "Microsoft Azureで世界規模の障害、日本にも影響 CNET Japan...",
+            "【概要】Microsoft Azureの障害、約11時間で収束 サーバーの管理ソフトに異常（復旧） - CNET Japan",
+            "Microsoft Azureの障害、約11時間で収束 サーバーの管理ソフトに異常（復旧） CNET Japan...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -90,7 +70,7 @@
           "importance": 3
         },
         {
-          "id": "azure_1797241132_5",
+          "id": "azure_1797349013_4",
           "title": "Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性 - Yahoo!ニュース",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZclU0Q09TNlNqcEl1VDI2NlAyT0pGZXQ0Xy1Sa2NRbnFvdm8wSks1ckcyamktVGJrVl9QR0JxNmFvaHdhQ3V5QUd2NEZBM0dJ?oc=5",
           "source": "Google News (Azure)",
@@ -100,6 +80,26 @@
           "summary": [
             "【概要】Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性 - Yahoo!ニュース",
             "Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性 Yahoo!ニュース...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1797349013_5",
+          "title": "MS「Azure」で世界規模の障害 ストレージ基盤に不具合、日本・韓国リージョンにも警告 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkSE55VVJ4MFE2UmlWVFNYQzRKcllIX1RWRVNlRnZxbHNadWJLNHRiVXlXYVRSbTBaR1Bjc3FEMF9sUkozM25QY3ViT3ZjaWVmb1pNUlZTeG45OXFlZXdzX0djTzZ6Nm5jaUc2cnFuMXM0N2t0?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-14 09:55",
+          "headline": "MS「Azure」で世界規模の障害 ストレージ基盤に不具合、日本・韓国リージョン...",
+          "summary": [
+            "【概要】MS「Azure」で世界規模の障害 ストレージ基盤に不具合、日本・韓国リージョンにも警告 - BigGo ファイナンス",
+            "MS「Azure」で世界規模の障害 ストレージ基盤に不具合、日本・韓国リージョンにも警告 BigGo ファイナンス...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -118,16 +118,36 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1797241133_1",
-          "title": "イーロン・マスクは長年にわたり、ウォーレン・バフェットにテスラへの投資を説得しようと粘り強く試みてきたが、成功していない。 - Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRkdfajVlS3F5VFh6UDItYUxNZnZhMDZhakFXbXFQRG5vRW00S1NscGNWR1VYWk4wRVdvZEd5d3JKMnpORjVPR3FkUlVpa3A2Q3JPZG9rWmhWdnBxaGxBS2pxUGQybldjS0x3a1hWcDRCbmFMQnFoaThfNDI4Z3o0SUlPR3ZQM1JrOS1Eazg1aW1NM2Y3dmtxVVV3MTh5VTViUC15dGlVMjlyQ0lFWUNaanNn?oc=5",
+          "id": "tesla_1797349014_1",
+          "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
+          "link": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
+          "source": "Electrek (Tesla)",
+          "is_official": true,
+          "published_at": "2026-12-16 00:10",
+          "headline": "Tesla says Autopilot/FSD was engaged in ...",
+          "summary": [
+            "【概要】Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
+            "A Tesla Model Y crossed into the path of an oncoming pickup ...",
+            "情報提供元: Electrek (Tesla)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 4
+        },
+        {
+          "id": "tesla_1797349014_2",
+          "title": "EU加盟国政府、テスラの運転支援ソフトの域内展開を承認 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xbEowdVdHMDgtbFZmNG05N0kzcXBJeFlPeFZsY0YweVRlc0FBS2xRY0VMX2dVUU5lQnFPUmw5X3FyTWRRNlpTWjZKbDJtWHF2WFBUSk1SbVJnWU1NMDd0cTFEMlpMYUJQMlFVbHZXem8wN0FY?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-14 17:40",
-          "headline": "イーロン・マスクは長年にわたり、ウォーレン・バフェットにテスラへの投資を説得しよ...",
+          "published_at": "2026-12-15 23:25",
+          "headline": "EU加盟国政府、テスラの運転支援ソフトの域内展開を承認 - BigGo ファイナ...",
           "summary": [
-            "【概要】イーロン・マスクは長年にわたり、ウォーレン・バフェットにテスラへの投資を説得しようと粘り強く試みてきたが、成功していない。 - Vietnam.vn",
-            "イーロン・マスクは長年にわたり、ウォーレン・バフェットにテスラへの投資を説得しようと粘り強く試みてきたが、成功していない...",
+            "【概要】EU加盟国政府、テスラの運転支援ソフトの域内展開を承認 - BigGo ファイナンス",
+            "EU加盟国政府、テスラの運転支援ソフトの域内展開を承認 BigGo ファイナンス...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -138,16 +158,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1797241133_2",
-          "title": "【調査】米コンシューマー・レポートのオーナー満足度でテスラが1位〜「また買う」86%、2位に10ポイント差 - Touch Lab",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUlVUdkVnUlFuNHpEdmVYLVMtNFMyRFB1elBNN3FVMmV2Yjd4dVdpbTB1QmRsWTZ1dS15WTBVSFI0MGhHMks4NGNIbzNMc0VHMFM5OTB3NnJIZkN5bWkybFMxUFk4SGlfS0RCd2tvanBuRGo0aXlWY1RaaXJNWTYtUA?oc=5",
+          "id": "tesla_1797349014_3",
+          "title": "テスラの運転支援FSD、EU加盟国が全域での使用に賛成 スペインで使えるのは1月の認可以降、月99ユーロ - スペインプレス",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZG9idzIzdTEteUlKNlpxM3FUcml4aTNPaU0xUTVzNUd4czk4cGtGelRFYWI1N3gtQ1dQdVZQNFZGX1g4YzhBNmZRaWlWOTNxdllOeUV2MDE3VTloRzZYZ3dXNGVOazNZT2VVNkg1NjROcnpVMDFMOVM5c2s4ODl4UUg3Ni1FWXdSSklPWkFXQ3pNVHNJTnhPbA?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-14 11:27",
-          "headline": "【調査】米コンシューマー・レポートのオーナー満足度でテスラが1位〜「また買う」8...",
+          "published_at": "2026-12-15 21:57",
+          "headline": "テスラの運転支援FSD、EU加盟国が全域での使用に賛成 スペインで使えるのは1月...",
           "summary": [
-            "【概要】【調査】米コンシューマー・レポートのオーナー満足度でテスラが1位〜「また買う」86%、2位に10ポイント差 - Touch Lab",
-            "【調査】米コンシューマー・レポートのオーナー満足度でテスラが1位〜「また買う」86%、2位に10ポイント差 Touch ...",
+            "【概要】テスラの運転支援FSD、EU加盟国が全域での使用に賛成 スペインで使えるのは1月の認可以降、月99ユーロ - スペインプレス",
+            "テスラの運転支援FSD、EU加盟国が全域での使用に賛成 スペインで使えるのは1月の認可以降、月99ユーロ スペインプレス...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -158,64 +178,44 @@
           "importance": 3
         },
         {
-          "id": "tesla_1797241133_3",
-          "title": "Tesla Japan、最新蓄電池が補助金対象に 最大298万円の助成 - online.bci.co.jp",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxdkFGQ3BGRDV3T0xjV1dqUEpuSkJ5QTh0bXJYdnRYelU5UkRtcFViQUlGUjRPTlgwWU54QkxMS1lZM3NEZndVX0RGbUtuMzVfaml3Z3hYSQ?oc=5",
-          "source": "Google News (Tesla)",
-          "is_official": false,
-          "published_at": "2026-12-14 10:32",
-          "headline": "Tesla Japan、最新蓄電池が補助金対象に 最大298万円の助成 - on...",
+          "id": "tesla_1797349014_4",
+          "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
+          "link": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+          "source": "Electrek (Tesla)",
+          "is_official": true,
+          "published_at": "2026-12-15 21:42",
+          "headline": "Tesla wins EU-wide approval vote for Ass...",
           "summary": [
-            "【概要】Tesla Japan、最新蓄電池が補助金対象に 最大298万円の助成 - online.bci.co.jp",
-            "Tesla Japan、最新蓄電池が補助金対象に 最大298万円の助成 online.bci.co.jp...",
-            "情報提供元: Google News (Tesla)"
+            "【概要】Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
+            "Tesla Assisted Driving, the system Tesla sells as “Full Self...",
+            "情報提供元: Electrek (Tesla)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 3
+          "importance": 4
         },
         {
-          "id": "tesla_1797241133_4",
-          "title": "Tesla、米最上位「Model Y L」を2000ドル値上げ 最短納車は2027年3月 - 디지털투데이",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRGxkbFhnSlhNRG5NSzREd0dKckpJbDhDMUkzeWlWSkswczJCNXhsU3ZrLThjNW5ibHp4eS11dXVEd2dvd3Budm92VV9ZVmxaUmZDUGRMcDR1dmdlUFpZYkZKeU5nSHRKMWFKdDZweWJoZVZ3ZGVuT20tVUQ3aURtaVkySU5nXzZSbDZoa3Y1MmsteFktb2RIdXAyZDN2TGhNYk9SVVpBSU9lU3hRbHdvNEZhUkNkWHE3N1J2TDZZUQ?oc=5",
-          "source": "Google News (Tesla)",
-          "is_official": false,
-          "published_at": "2026-12-14 10:12",
-          "headline": "Tesla、米最上位「Model Y L」を2000ドル値上げ 最短納車は202...",
+          "id": "tesla_1797349014_5",
+          "title": "Tesla hit with Canada-wide class action over HW3 self-driving promise",
+          "link": "https://electrek.co/2026/12/15/tesla-hw3-canada-class-action-fsd-quebec/",
+          "source": "Electrek (Tesla)",
+          "is_official": true,
+          "published_at": "2026-12-15 21:36",
+          "headline": "Tesla hit with Canada-wide class action ...",
           "summary": [
-            "【概要】Tesla、米最上位「Model Y L」を2000ドル値上げ 最短納車は2027年3月 - 디지털투데이",
-            "Tesla、米最上位「Model Y L」を2000ドル値上げ 最短納車は2027年3月 디지털투데이...",
-            "情報提供元: Google News (Tesla)"
+            "【概要】Tesla hit with Canada-wide class action over HW3 self-driving promise",
+            "Tesla is facing a proposed Canada-wide class action over its...",
+            "情報提供元: Electrek (Tesla)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "tesla_1797241133_5",
-          "title": "テスラの自動運転FSD 有料利用者は170万人に 北米購入者の4人に3人が加入 - 自動運転ラボ",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85RGhzbWVVcURSUmxEdnNaempRd0NFZmdwa2d3TVJodmhGOFMxY1E3Z1llbUlpcDItc3JITWtMSldPT2Y5bWYzcA?oc=5",
-          "source": "Google News (Tesla)",
-          "is_official": false,
-          "published_at": "2026-12-14 07:00",
-          "headline": "テスラの自動運転FSD 有料利用者は170万人に 北米購入者の4人に3人が加入 ...",
-          "summary": [
-            "【概要】テスラの自動運転FSD 有料利用者は170万人に 北米購入者の4人に3人が加入 - 自動運転ラボ",
-            "テスラの自動運転FSD 有料利用者は170万人に 北米購入者の4人に3人が加入 自動運転ラボ...",
-            "情報提供元: Google News (Tesla)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
+          "importance": 4
         }
       ]
     },
@@ -226,16 +226,56 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1797241134_1",
-          "title": "アクションの説明責任：すべてのAIエージェントにトレース層が必要な理由 - IBM",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd3RaLWdJTDBSbkF0Q2RYNkp1V1N1M1VzN3pkelFFajdHZDdBc1MtdGVDbVJuSnZlUnQtdWlpRTJkdVFvNDdVMDlEM0hxWXZoc2dDQ3B2Y05ETlEzUXA3UDB0OU5ZUWJtQllPXzdONnliX25CenRONUdVVU9qODc4bk52WFhHdk4wRE1weVAxVnlWcmc?oc=5",
+          "id": "ai_1797349015_1",
+          "title": "How scientists really use AI, according to new data",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+          "source": "Google AI Blog",
+          "is_official": true,
+          "published_at": "2026-12-16 00:00",
+          "headline": "How scientists really use AI, according ...",
+          "summary": [
+            "【概要】How scientists really use AI, according to new data",
+            "Dark blue graphic with a glowing mesh of connected dots and ...",
+            "情報提供元: Google AI Blog"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 4
+        },
+        {
+          "id": "ai_1797349015_2",
+          "title": "3 things we learned from 60 million AI interactions",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "source": "Google AI Blog",
+          "is_official": true,
+          "published_at": "2026-12-15 23:00",
+          "headline": "3 things we learned from 60 million AI i...",
+          "summary": [
+            "【概要】3 things we learned from 60 million AI interactions",
+            "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe s...",
+            "情報提供元: Google AI Blog"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 4
+        },
+        {
+          "id": "ai_1797349015_3",
+          "title": "「校務の1丁目1番地は授業」――AIを校務に生かすみどりの学園義務教育学校：教育とICT Online - 日経BP",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWYWt1UDR0eG5FMm1tc1Rpb0dxVnM2UGxKVUFnSjlra0VLUWEtMVpJcEtPc1RxNjNVdEJpS2xVRGFHMHZaeVIwa0tIMWFGX3pIb3BUQ2lhR0pHNDkwV2dyaHdWT0VNRzhyTEd4d2EtNGtzUQ?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-14 18:05",
-          "headline": "アクションの説明責任：すべてのAIエージェントにトレース層が必要な理由 - IB...",
+          "published_at": "2026-12-15 20:48",
+          "headline": "「校務の1丁目1番地は授業」――AIを校務に生かすみどりの学園義務教育学校：教育...",
           "summary": [
-            "【概要】アクションの説明責任：すべてのAIエージェントにトレース層が必要な理由 - IBM",
-            "アクションの説明責任：すべてのAIエージェントにトレース層が必要な理由 IBM...",
+            "【概要】「校務の1丁目1番地は授業」――AIを校務に生かすみどりの学園義務教育学校：教育とICT Online - 日経BP",
+            "「校務の1丁目1番地は授業」――AIを校務に生かすみどりの学園義務教育学校：教育とICT Online 日経BP...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -246,16 +286,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797241134_2",
-          "title": "AIによる企業変革を加速させるカンファレンス「AI Innovators Forum 2027」を2027年9月8日に開催決定 〜前回は申込者5,000名を超え、参加者満足度は2年連続で9割超。第3回開催に向け協賛企業の募集を開始 〜 - 株式会社エクサウィザーズ - 株式会社エクサウィザーズ",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aVmFjWWZWdjY4R2ctSkhvdGZKUkZjZ3QwOUZfUWRqLWEyU2ZfeVVyX3BIOFFkY1BoQm55dldvM1NFMUI4dEZhcTFKaXMydU0?oc=5",
+          "id": "ai_1797349015_4",
+          "title": "そのログはAIの攻撃か、ただのスクリプトか:被害側ログで検証してみた - NEC",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84MDNrQ0ZnVzNIT3NyQUNjSXhMYlM4RjJ2VmtYVVFZaHVMdjZNTjAwZ3BmZnMzaG5sMDN3VTloR1d1MHlHdlZCNVFVbkNJM1FQRGgyMWlmN2d1ZlgydWpFNXdSa3R0MW5LdDlN?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-14 16:04",
-          "headline": "AIによる企業変革を加速させるカンファレンス「AI Innovators For...",
+          "published_at": "2026-12-15 20:41",
+          "headline": "そのログはAIの攻撃か、ただのスクリプトか:被害側ログで検証してみた - NEC",
           "summary": [
-            "【概要】AIによる企業変革を加速させるカンファレンス「AI Innovators Forum 2027」を2027年9月8日に開催決定 〜前回は申込者5,000名を超え、参加者満足度は2年連続で9割超。第3回開催に向け協賛企業の募集を開始 〜 - 株式会社エクサウィザーズ - 株式会社エクサウィザーズ",
-            "AIによる企業変革を加速させるカンファレンス「AI Innovators Forum 2027」を2027年9月8日に開...",
+            "【概要】そのログはAIの攻撃か、ただのスクリプトか:被害側ログで検証してみた - NEC",
+            "そのログはAIの攻撃か、ただのスクリプトか:被害側ログで検証してみた NEC...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -266,56 +306,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797241134_3",
-          "title": "MetaのAI「Muse」で障害発生--「Instagram」も一時繋がらず - CNET Japan",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RQVFHcEVUWHZsS1pPSTNNUk04eWhvSHkzY2JPWlR0dGN5YXRnX3FZN2gyaVpfQU5abGZoVWVxd3NEYjEwdzhGOFFyM0tmUW81OHc?oc=5",
+          "id": "ai_1797349015_5",
+          "title": "社内データ連携の生成AI・AIエージェント活用は36.5％へ拡大、『AI時代のデータマネジメント調査報告書2027』12月17日（木）発売 | インプレス総合研究所 - インプレス総合研究所",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FVU1zQnd6WjA4VUFYeXo0UTFpdEk5eDNmcTBLSjY1X0ZCRGx0V0NUbktaMXUyRG40TkxkLTZ0dFhZWm9ocjc3QnVPTXRhYkMxeHJzMFh0Yk94aF9jZnBBb2tKYlNLamdXUVpVbw?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-14 15:18",
-          "headline": "MetaのAI「Muse」で障害発生--「Instagram」も一時繋がらず -...",
+          "published_at": "2026-12-15 20:05",
+          "headline": "社内データ連携の生成AI・AIエージェント活用は36.5％へ拡大、『AI時代のデ...",
           "summary": [
-            "【概要】MetaのAI「Muse」で障害発生--「Instagram」も一時繋がらず - CNET Japan",
-            "MetaのAI「Muse」で障害発生--「Instagram」も一時繋がらず CNET Japan...",
-            "情報提供元: Google News (AI)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "ai_1797241134_4",
-          "title": "MetaのAI「Muse」に障害か、13時過ぎから「ウォーミングアップ中」のまま利用できず Instagramにも報告が拡大、公式発表はなし（テクノエッジ） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wNmxUWFhSdUF1VWhqMjF6VkhrNFppYlQ5amxmaTRpN3FWWVUwZGZDNWl6ZF9Ma1BhZFdvc1Z6U0x5M2dJOVYwRVU1aUVPODJqbEYycExiMTJOaUR2blFFLThQNm1KQXhsZVdwTFNiX1BEMEhoMy1ENkZoMlp1VmM?oc=5",
-          "source": "Google News (AI)",
-          "is_official": false,
-          "published_at": "2026-12-14 13:54",
-          "headline": "MetaのAI「Muse」に障害か、13時過ぎから「ウォーミングアップ中」のまま...",
-          "summary": [
-            "【概要】MetaのAI「Muse」に障害か、13時過ぎから「ウォーミングアップ中」のまま利用できず Instagramにも報告が拡大、公式発表はなし（テクノエッジ） - Yahoo!ニュース",
-            "MetaのAI「Muse」に障害か、13時過ぎから「ウォーミングアップ中」のまま利用できず Instagramにも報告が...",
-            "情報提供元: Google News (AI)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "ai_1797241134_5",
-          "title": "教育用AIは学びを変えるのか ―実証実験から教師とAIの協働を考える - 東京大学",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85WEhKUTN2ZDM3UEZwdjlmV3J4UThCMmgzLTlFZjRWVVhTZ0Z2N1FESUJ4Zld6eU9JX2c2UU00eExUNGhhWDR0bzAxLXp3Z2NzUDJqYld1WHBnRmF5YnJsTjhqajUxRFoydHc?oc=5",
-          "source": "Google News (AI)",
-          "is_official": false,
-          "published_at": "2026-12-14 11:50",
-          "headline": "教育用AIは学びを変えるのか ―実証実験から教師とAIの協働を考える - 東京大...",
-          "summary": [
-            "【概要】教育用AIは学びを変えるのか ―実証実験から教師とAIの協働を考える - 東京大学",
-            "教育用AIは学びを変えるのか ―実証実験から教師とAIの協働を考える 東京大学...",
+            "【概要】社内データ連携の生成AI・AIエージェント活用は36.5％へ拡大、『AI時代のデータマネジメント調査報告書2027』12月17日（木）発売 | インプレス総合研究所 - インプレス総合研究所",
+            "社内データ連携の生成AI・AIエージェント活用は36.5％へ拡大、『AI時代のデータマネジメント調査報告書2027』12...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
