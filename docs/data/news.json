@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年12月16日 18:35",
-  "updated_at_iso": "2026-12-16T18:35:44.529420+09:00",
+  "updated_at": "2026年12月17日 10:53",
+  "updated_at_iso": "2026-12-17T10:53:16.958152+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,7 +10,7 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1797413744_1",
+          "id": "azure_1797472397_1",
           "title": "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中 - ITmedia",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xbmNvSE41SjZINzNKejY4Tlk5QTMwcFR6aDhkeWRMY2oyNUhSRXBPWFR6UjhDQTctZGtQSEhrcThUSWhjMmdsWFVBQ3k4Um9oZzdVUUVtcW5mdWMySEs1Q3dHMk9NMUFzZFE?oc=5",
           "source": "Google News (Azure)",
@@ -30,7 +30,7 @@
           "importance": 3
         },
         {
-          "id": "azure_1797413744_2",
+          "id": "azure_1797472397_2",
           "title": "Microsoftクラウド基盤「Azure」で一時障害 データ読み書きできず - 日本経済新聞",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sYWFnakE4UkJzclpoMElkaUlCc09mNXdHRUxkeXlKSFZqZTFuMTZXQUtLbjNBSW1yRFVxTk1yNFpLSzVsNHV6c0dNaHZVQ09jT2dBTVBad2pzYjFMYThnOTlhMXYxdmk2TkZ5MA?oc=5",
           "source": "Google News (Azure)",
@@ -50,7 +50,27 @@
           "importance": 3
         },
         {
-          "id": "azure_1797413744_3",
+          "id": "azure_1797472397_3",
+          "title": "マイクロソフトのAzure、14日未明から複数リージョンで障害 DBなど11サービスに影響 - ビジネス+IT",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xS084TFZZQnpWUk83NzBsTlFxSUlOd29XOGFid0RVc3EzQWNrenFZeGlQYmVTcUl4TGVSZWVCQXFzcm9VLVozTVBpTWFhdThDWmdV?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-14 12:54",
+          "headline": "マイクロソフトのAzure、14日未明から複数リージョンで障害 DBなど11サー...",
+          "summary": [
+            "【概要】マイクロソフトのAzure、14日未明から複数リージョンで障害 DBなど11サービスに影響 - ビジネス+IT",
+            "マイクロソフトのAzure、14日未明から複数リージョンで障害 DBなど11サービスに影響 ビジネス+IT...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1797472397_4",
           "title": "Microsoft Azureの障害、約11時間で収束 サーバーの管理ソフトに異常（復旧） - CNET Japan",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14UGR0cGx0UDhUWlJ1R2tIOVVPZmhnc2dreEpmaFk4enBDQWZFYkFKN2xSaEVmNVhUZU5BaHVtY0dHQXNDQjNmMHR2bmE4OVBHQ3c?oc=5",
           "source": "Google News (Azure)",
@@ -70,36 +90,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1797413744_4",
-          "title": "Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性 - Yahoo!ニュース",
+          "id": "azure_1797472397_5",
+          "title": "Microsoft Azure障害 日本も影響 - Yahoo!ニュース",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZclU0Q09TNlNqcEl1VDI2NlAyT0pGZXQ0Xy1Sa2NRbnFvdm8wSks1ckcyamktVGJrVl9QR0JxNmFvaHdhQ3V5QUd2NEZBM0dJ?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
           "published_at": "2026-12-14 11:46",
-          "headline": "Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因...",
+          "headline": "Microsoft Azure障害 日本も影響 - Yahoo!ニュース",
           "summary": [
-            "【概要】Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性 - Yahoo!ニュース",
-            "Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性 Yahoo!ニュース...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1797413744_5",
-          "title": "MS「Azure」で世界規模の障害 ストレージ基盤に不具合、日本・韓国リージョンにも警告 - BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkSE55VVJ4MFE2UmlWVFNYQzRKcllIX1RWRVNlRnZxbHNadWJLNHRiVXlXYVRSbTBaR1Bjc3FEMF9sUkozM25QY3ViT3ZjaWVmb1pNUlZTeG45OXFlZXdzX0djTzZ6Nm5jaUc2cnFuMXM0N2t0?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-14 09:55",
-          "headline": "MS「Azure」で世界規模の障害 ストレージ基盤に不具合、日本・韓国リージョン...",
-          "summary": [
-            "【概要】MS「Azure」で世界規模の障害 ストレージ基盤に不具合、日本・韓国リージョンにも警告 - BigGo ファイナンス",
-            "MS「Azure」で世界規模の障害 ストレージ基盤に不具合、日本・韓国リージョンにも警告 BigGo ファイナンス...",
+            "【概要】Microsoft Azure障害 日本も影響 - Yahoo!ニュース",
+            "Microsoft Azure障害 日本も影響 Yahoo!ニュース...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -118,32 +118,12 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1797413745_1",
-          "title": "Tesla、個人向けに「Cybercab」販売…車両価格2万9,990ドルに月299ドルのサブスク料、運行統制権は維持 - BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1MktnRk1WUDdQTUhCUUtnN2lzSF9fU2tlUnBlbFNzRW1Ub1ctd09GMHdlZFpZYUZDeDlHZ2ZUOVM5UlZzdUp2cTJiYzVDRFRHcGU3Q3pZbVpFRjc3SUVqaTlsYl9TRkRWS3VVRUxHbGVNUi1N?oc=5",
-          "source": "Google News (Tesla)",
-          "is_official": false,
-          "published_at": "2026-12-16 18:05",
-          "headline": "Tesla、個人向けに「Cybercab」販売…車両価格2万9,990ドルに月2...",
-          "summary": [
-            "【概要】Tesla、個人向けに「Cybercab」販売…車両価格2万9,990ドルに月299ドルのサブスク料、運行統制権は維持 - BigGo ファイナンス",
-            "Tesla、個人向けに「Cybercab」販売…車両価格2万9,990ドルに月299ドルのサブスク料、運行統制権は維持 ...",
-            "情報提供元: Google News (Tesla)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "tesla_1797413745_2",
+          "id": "tesla_1797472398_1",
           "title": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-16 16:26",
+          "published_at": "2026-12-17 10:37",
           "headline": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "summary": [
             "【概要】テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
@@ -158,16 +138,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1797413745_3",
-          "title": "【全国23か所】テスラ、熊本・沖縄・神戸・群馬に直営サービスセンターを新設〜12月23日から順次オープン - Touch Lab",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTG8xTU1zR1hyTXE4SHFwaHl2SXJCemVUUWUxVGNFdncwRDhncndXVVVabm5aMTFRZVVDQ3AtOTZobDNJUW5jbktoNDRKSXdKbHM4djI5dEVGZmJKZnFySzB4cUI0cmdmWmFCSVExcXNQaDdIcmNISmlDSjNqMVMxVnlZbw?oc=5",
+          "id": "tesla_1797472398_2",
+          "title": "スマホHEMS、テスラEVの自動充電に3つの新機能 - 新建ハウジング",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SdjVhTFlZV00tNGZ1aFExaktxSDRJS3I4eEpDV1BaOU1PekozVG53U2NjY19MVjVyTkR5cWV2VDhSeERaUW5sS0N4VHozbHhwTlE?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-16 10:45",
-          "headline": "【全国23か所】テスラ、熊本・沖縄・神戸・群馬に直営サービスセンターを新設〜12...",
+          "published_at": "2026-12-17 09:15",
+          "headline": "スマホHEMS、テスラEVの自動充電に3つの新機能 - 新建ハウジング",
           "summary": [
-            "【概要】【全国23か所】テスラ、熊本・沖縄・神戸・群馬に直営サービスセンターを新設〜12月23日から順次オープン - Touch Lab",
-            "【全国23か所】テスラ、熊本・沖縄・神戸・群馬に直営サービスセンターを新設〜12月23日から順次オープン Touch L...",
+            "【概要】スマホHEMS、テスラEVの自動充電に3つの新機能 - 新建ハウジング",
+            "スマホHEMS、テスラEVの自動充電に3つの新機能 新建ハウジング...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -178,16 +158,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1797413745_4",
-          "title": "熊本・沖縄・兵庫・群馬にサービスセンターを新設 - PR TIMES",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04XzAxcmFNYnZQMm5XRGJvWDJodTBTRVR5SXBjVnByRmpzeHdjajZqYmRLZ3hodXh2ZlNZVXRPWVRrNGpManBacEdwZzNMeTFZbVBOVHZtem1ROW5kWnF1OGR4NURYSTZkWXc?oc=5",
+          "id": "tesla_1797472398_3",
+          "title": "テスラのFSD、なぜ日本で認可されないか 12月の保安基準改正が転機へ - 日経クロステック",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KbjNxbnZIN2JvcERFM3g0MDRERlVYZlZ1dkVfdGZHdGQ1aGI4WUxlMVhIUlcxRFE5VnFJZy1HZGFqVEU0UzFSSGJkZHJiRHBPbFJFc2Z3dXAzdUIxN1Z3YXI4TVd6UzZTMDRlbA?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-16 08:50",
-          "headline": "熊本・沖縄・兵庫・群馬にサービスセンターを新設 - PR TIMES",
+          "published_at": "2026-12-17 05:00",
+          "headline": "テスラのFSD、なぜ日本で認可されないか 12月の保安基準改正が転機へ - 日経...",
           "summary": [
-            "【概要】熊本・沖縄・兵庫・群馬にサービスセンターを新設 - PR TIMES",
-            "熊本・沖縄・兵庫・群馬にサービスセンターを新設 PR TIMES...",
+            "【概要】テスラのFSD、なぜ日本で認可されないか 12月の保安基準改正が転機へ - 日経クロステック",
+            "テスラのFSD、なぜ日本で認可されないか 12月の保安基準改正が転機へ 日経クロステック...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -198,16 +178,36 @@
           "importance": 3
         },
         {
-          "id": "tesla_1797413745_5",
-          "title": "Tesla - 自動運転にようやく青信号、でももう少し待つ必要あり - Korben",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zajlZOFVkN2piR1dCc05Ocm1QMXVsdi11N1JBbkJ3WlBLM3YtSUZxWXJwaTVQa2dkU1BRNHhfM19jOTVqVW1zZzVUWWZDRTBCbGFJWWZPblphalZnWmRxdWdvRHVrVzBzdGxsaGpIb0F2dDdqa0Z4Zm1uRQ?oc=5",
+          "id": "tesla_1797472398_4",
+          "title": "Tesla finally has the guts to seek a California driverless testing permit",
+          "link": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/",
+          "source": "Electrek (Tesla)",
+          "is_official": true,
+          "published_at": "2026-12-17 00:59",
+          "headline": "Tesla finally has the guts to seek a Cal...",
+          "summary": [
+            "【概要】Tesla finally has the guts to seek a California driverless testing permit",
+            "California’s DMV is reviewing a Tesla application to test ca...",
+            "情報提供元: Electrek (Tesla)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 4
+        },
+        {
+          "id": "tesla_1797472398_5",
+          "title": "Tesla、個人向けに「Cybercab」販売…車両価格2万9,990ドルに月299ドルのサブスク料、運行統制権は維持 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1MktnRk1WUDdQTUhCUUtnN2lzSF9fU2tlUnBlbFNzRW1Ub1ctd09GMHdlZFpZYUZDeDlHZ2ZUOVM5UlZzdUp2cTJiYzVDRFRHcGU3Q3pZbVpFRjc3SUVqaTlsYl9TRkRWS3VVRUxHbGVNUi1N?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-16 07:02",
-          "headline": "Tesla - 自動運転にようやく青信号、でももう少し待つ必要あり - Korb...",
+          "published_at": "2026-12-16 18:05",
+          "headline": "Tesla、個人向けに「Cybercab」販売…車両価格2万9,990ドルに月2...",
           "summary": [
-            "【概要】Tesla - 自動運転にようやく青信号、でももう少し待つ必要あり - Korben",
-            "Tesla - 自動運転にようやく青信号、でももう少し待つ必要あり Korben...",
+            "【概要】Tesla、個人向けに「Cybercab」販売…車両価格2万9,990ドルに月299ドルのサブスク料、運行統制権は維持 - BigGo ファイナンス",
+            "Tesla、個人向けに「Cybercab」販売…車両価格2万9,990ドルに月299ドルのサブスク料、運行統制権は維持 ...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -226,16 +226,16 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1797413746_1",
-          "title": "視覚、聴覚の次は触覚、汎用AIはどこまで感覚を獲得し賢くなるのか - 株式会社エクサウィザーズ",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fZ0JIN0NRQlRPcF9TeVFVLWZnTzM2YjBkMzY0S0tGb3V2Z2xMYnpKanowejJsMHA1b3NiRU4zSmVmZk9XNlRVSmtRNC1uWGswU1JQQkJESVk4Y1dZYmxFSEJEdF9wRnha?oc=5",
+          "id": "ai_1797472399_1",
+          "title": "COMMENTARY: コラム：ＡＩ進化が導入遅らせる皮肉、膨らむ企業のセキュリティー対策費用 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9naE5PTTlXbGZkQnA4UXZpYlppdW4wcFQ5VWlzVHh6c01rSXVjV0lrQmg3dmVyRUNDb040RlROWTU0Ri01bXBTZ0tNZmkxdlRPTWdvcV9ybG5zUG9OUFJVSDBFTDAxMzFJLXJGZzBNZ3lwWVNHdTlOTkhzNlYtZw?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-16 17:11",
-          "headline": "視覚、聴覚の次は触覚、汎用AIはどこまで感覚を獲得し賢くなるのか - 株式会社エ...",
+          "published_at": "2026-12-17 10:12",
+          "headline": "COMMENTARY: コラム：ＡＩ進化が導入遅らせる皮肉、膨らむ企業のセキュリ...",
           "summary": [
-            "【概要】視覚、聴覚の次は触覚、汎用AIはどこまで感覚を獲得し賢くなるのか - 株式会社エクサウィザーズ",
-            "視覚、聴覚の次は触覚、汎用AIはどこまで感覚を獲得し賢くなるのか 株式会社エクサウィザーズ...",
+            "【概要】COMMENTARY: コラム：ＡＩ進化が導入遅らせる皮肉、膨らむ企業のセキュリティー対策費用 - Reuters",
+            "COMMENTARY: コラム：ＡＩ進化が導入遅らせる皮肉、膨らむ企業のセキュリティー対策費用 Reuters...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -246,16 +246,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797413746_2",
-          "title": "中国、次世代AI人材の早期育成へ―小・中・高校の段階別教育・評価基準を整備 - Science Portal Asia Pacific",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mMlhhZDZBUWt4LUtyLXRBeDcyMldOVjFSNW4xY1NJWlh3NDJtVTNrSElNMy1rUk16UlBQQWRxN2xxODlEU1hpMTRycG1IeHlqNzlnVDE5T2w4clE1aUtudGUxaVRQUnRCNE5NdTNoRnF2MUxVSDBlMA?oc=5",
+          "id": "ai_1797472399_2",
+          "title": "4割近い大学が試験やレポートで学生のAI活用を認める―文科省調査 - Between情報サイト",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11MWN2X3paSjd2OTZtUTRmUjlHZVNhenpwdjdPRUM5WTBPMEI1VlI5Ri1FWXRmNTIwTXhFRU5FQlAtZm5nQUZNR0xFTFQ1OWtzZjhuRXgtRDVVaVFIQjdaRWxkeWZ6WmJGYjVvQmlrZ0M?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-16 16:39",
-          "headline": "中国、次世代AI人材の早期育成へ―小・中・高校の段階別教育・評価基準を整備 - ...",
+          "published_at": "2026-12-17 09:09",
+          "headline": "4割近い大学が試験やレポートで学生のAI活用を認める―文科省調査 - Betwe...",
           "summary": [
-            "【概要】中国、次世代AI人材の早期育成へ―小・中・高校の段階別教育・評価基準を整備 - Science Portal Asia Pacific",
-            "中国、次世代AI人材の早期育成へ―小・中・高校の段階別教育・評価基準を整備 Science Portal Asia Pa...",
+            "【概要】4割近い大学が試験やレポートで学生のAI活用を認める―文科省調査 - Between情報サイト",
+            "4割近い大学が試験やレポートで学生のAI活用を認める―文科省調査 Between情報サイト...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -266,16 +266,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797413746_3",
-          "title": "公開セミナー「Generative AI and Public Trust in Democracy: Evidence from India」 - 立教大学",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3Z1RHVDhjdHJsUG9yVnJQMDNGY2x3dWVzTnRhMERNbWphT05rVmdnb3E3dDFVWGlDbVhrNGVILThPNE5USDc5dkMtbkFxWk9UVXBZZDQ3bFplcjBVUENNQjdhMnNYbG05Z1hvbVR3?oc=5",
+          "id": "ai_1797472399_3",
+          "title": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態 - ITmedia",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tVWFuNVJ0bjJXOGhNellCcjNXa3RqY1cwSHJZTnhrb3FXMHBMQ2FRNnVpYVhSWGdwQ3l6a3ZoXzlObzlFZlNnOGtRT3pINEZ1dy1QT2tZYXB4Z1M0TlRYUE9HZ3BTbGlVbzBldllyS2ROQQ?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-16 15:04",
-          "headline": "公開セミナー「Generative AI and Public Trust in...",
+          "published_at": "2026-12-17 07:45",
+          "headline": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い...",
           "summary": [
-            "【概要】公開セミナー「Generative AI and Public Trust in Democracy: Evidence from India」 - 立教大学",
-            "公開セミナー「Generative AI and Public Trust in Democracy: Evidence...",
+            "【概要】大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態 - ITmedia",
+            "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態 ITmedia...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -286,36 +286,36 @@
           "importance": 3
         },
         {
-          "id": "ai_1797413746_4",
+          "id": "ai_1797472399_4",
+          "title": "「AIを使ったことはありますか？」イチローが野球の相談をしたら…⇨返答に感じた“怖さ”が鋭すぎた（ハフポスト日本版） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Fd0lvc09jUTJQc2Vrc1VVR1psWHY0VjhWMjZtclFOVmxZZlA1VjNyd1ZoZlF6UXAwcWNCTmwtSUdFd0VHTi1hRms1MGFEdE9UblA4Z0FQandYV1VNZ1dnQzgtX0ZVNmU5QUlvV0tneXh3d2doNXVEYjdjLVBMTzA?oc=5",
+          "source": "Google News (AI)",
+          "is_official": false,
+          "published_at": "2026-12-17 07:00",
+          "headline": "「AIを使ったことはありますか？」イチローが野球の相談をしたら…⇨返答に感じた“...",
+          "summary": [
+            "【概要】「AIを使ったことはありますか？」イチローが野球の相談をしたら…⇨返答に感じた“怖さ”が鋭すぎた（ハフポスト日本版） - Yahoo!ニュース",
+            "「AIを使ったことはありますか？」イチローが野球の相談をしたら…⇨返答に感じた“怖さ”が鋭すぎた（ハフポスト日本版） Y...",
+            "情報提供元: Google News (AI)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "ai_1797472399_5",
           "title": "生成AI大賞2026 - 日経BPイベント＆セミナー",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMYVlDRmRJUlM5Vk1QV2pIYkt5WkZBanRXWXF6eFo4ZjdoWDZOa0lUUXA2TmsweThzODNOZElJU2trbEVUVHI3S0JKajBoNms5UmREemVuRHFacC1FNFBYRFhiUlJoZw?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-16 12:05",
+          "published_at": "2026-12-17 01:45",
           "headline": "生成AI大賞2026 - 日経BPイベント＆セミナー",
           "summary": [
             "【概要】生成AI大賞2026 - 日経BPイベント＆セミナー",
             "生成AI大賞2026 日経BPイベント＆セミナー...",
-            "情報提供元: Google News (AI)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "ai_1797413746_5",
-          "title": "G20成果文書 AI規制に踏み込まず - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2Sl9TcGdPaXd2RUFwSG1VNFJPaHF6U3JfWnZIUmlDSW5iOTlDQzVqQ1hacnh6QW1kYUV2eEpxd1pPdU0yWjRNc2NfOW5tTFpB?oc=5",
-          "source": "Google News (AI)",
-          "is_official": false,
-          "published_at": "2026-12-16 10:10",
-          "headline": "G20成果文書 AI規制に踏み込まず - Yahoo!ニュース",
-          "summary": [
-            "【概要】G20成果文書 AI規制に踏み込まず - Yahoo!ニュース",
-            "G20成果文書 AI規制に踏み込まず Yahoo!ニュース...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
