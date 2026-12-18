@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年12月17日 10:53",
-  "updated_at_iso": "2026-12-17T10:53:16.958152+09:00",
+  "updated_at": "2026年12月18日 09:55",
+  "updated_at_iso": "2026-12-18T09:55:43.152619+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,16 +10,16 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1797472397_1",
-          "title": "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中 - ITmedia",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xbmNvSE41SjZINzNKejY4Tlk5QTMwcFR6aDhkeWRMY2oyNUhSRXBPWFR6UjhDQTctZGtQSEhrcThUSWhjMmdsWFVBQ3k4Um9oZzdVUUVtcW5mdWMySEs1Q3dHMk9NMUFzZFE?oc=5",
+          "id": "azure_1797555343_1",
+          "title": "なぜ「Microsoft一択」になってしまうのか 費用が膨らむ構造と盲点：特選プレミアムコンテンツガイド - TechTargetジャパン",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BSkM3akY2Z3ZHQlJMWDdzbGtQanZIVHdaVUVZNjM1VjBhN0FBMVZHZ3FwWE1QbHJNcnlFVVJKRlpzamt6UldEaU05M0lTV3VBRXVRUGhUUnNqa0JlRklRQ3BlOHRoUmI0Ui1tcjYwOUY?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-14 15:16",
-          "headline": "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き...",
+          "published_at": "2026-12-18 05:00",
+          "headline": "なぜ「Microsoft一択」になってしまうのか 費用が膨らむ構造と盲点：特選プ...",
           "summary": [
-            "【概要】Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中 - ITmedia",
-            "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中 ITmedia...",
+            "【概要】なぜ「Microsoft一択」になってしまうのか 費用が膨らむ構造と盲点：特選プレミアムコンテンツガイド - TechTargetジャパン",
+            "なぜ「Microsoft一択」になってしまうのか 費用が膨らむ構造と盲点：特選プレミアムコンテンツガイド TechTar...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -30,16 +30,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1797472397_2",
-          "title": "Microsoftクラウド基盤「Azure」で一時障害 データ読み書きできず - 日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sYWFnakE4UkJzclpoMElkaUlCc09mNXdHRUxkeXlKSFZqZTFuMTZXQUtLbjNBSW1yRFVxTk1yNFpLSzVsNHV6c0dNaHZVQ09jT2dBTVBad2pzYjFMYThnOTlhMXYxdmk2TkZ5MA?oc=5",
+          "id": "azure_1797555343_2",
+          "title": "マイクロソフト、Azure障害の原因を公表 社内の許可済みスキャンが潜在欠陥を誘発 - ビジネス+IT",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EYVVQM09ibDdZM2Q1d1Azcm9FMUMwa3BCQWZUejg1TFBoajZRNDFVLXBsS0UwaFJQYVdzTERhNVJCZUxzZVM4S0s4SXhnNm5QM29V?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-14 14:16",
-          "headline": "Microsoftクラウド基盤「Azure」で一時障害 データ読み書きできず -...",
+          "published_at": "2026-12-18 00:44",
+          "headline": "マイクロソフト、Azure障害の原因を公表 社内の許可済みスキャンが潜在欠陥を誘...",
           "summary": [
-            "【概要】Microsoftクラウド基盤「Azure」で一時障害 データ読み書きできず - 日本経済新聞",
-            "Microsoftクラウド基盤「Azure」で一時障害 データ読み書きできず 日本経済新聞...",
+            "【概要】マイクロソフト、Azure障害の原因を公表 社内の許可済みスキャンが潜在欠陥を誘発 - ビジネス+IT",
+            "マイクロソフト、Azure障害の原因を公表 社内の許可済みスキャンが潜在欠陥を誘発 ビジネス+IT...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -50,16 +50,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1797472397_3",
-          "title": "マイクロソフトのAzure、14日未明から複数リージョンで障害 DBなど11サービスに影響 - ビジネス+IT",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xS084TFZZQnpWUk83NzBsTlFxSUlOd29XOGFid0RVc3EzQWNrenFZeGlQYmVTcUl4TGVSZWVCQXFzcm9VLVozTVBpTWFhdThDWmdV?oc=5",
+          "id": "azure_1797555343_3",
+          "title": "Microsoft Entra IDとは？ 旧Azure ADの役割と、Macのログイン・SSO・アクセス制御でできること - マイナビニュース",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yaldpUlhaWjk5dkt4Vl8tR1pId3VlaEVRenlOTWEzVVVIbV9kWG5oMnJkZTVEQUM1UnZRQ1BPUEwwV3RpeVRHbUZ4S19WTjYwdlhyUmNyMWY2YmVsVmo5NkVMZVhaejBT?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-14 12:54",
-          "headline": "マイクロソフトのAzure、14日未明から複数リージョンで障害 DBなど11サー...",
+          "published_at": "2026-12-17 17:00",
+          "headline": "Microsoft Entra IDとは？ 旧Azure ADの役割と、Macの...",
           "summary": [
-            "【概要】マイクロソフトのAzure、14日未明から複数リージョンで障害 DBなど11サービスに影響 - ビジネス+IT",
-            "マイクロソフトのAzure、14日未明から複数リージョンで障害 DBなど11サービスに影響 ビジネス+IT...",
+            "【概要】Microsoft Entra IDとは？ 旧Azure ADの役割と、Macのログイン・SSO・アクセス制御でできること - マイナビニュース",
+            "Microsoft Entra IDとは？ 旧Azure ADの役割と、Macのログイン・SSO・アクセス制御でできるこ...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -70,16 +70,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1797472397_4",
-          "title": "Microsoft Azureの障害、約11時間で収束 サーバーの管理ソフトに異常（復旧） - CNET Japan",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14UGR0cGx0UDhUWlJ1R2tIOVVPZmhnc2dreEpmaFk4enBDQWZFYkFKN2xSaEVmNVhUZU5BaHVtY0dHQXNDQjNmMHR2bmE4OVBHQ3c?oc=5",
+          "id": "azure_1797555343_4",
+          "title": "AI の安全性確保に猶予はない― 人々を守るため、今こそ大胆な行動を - Microsoft Source",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbTZKVGVmT3dIOUR0S3lockRWSnpMdWVnbjJaR1N1aE9sQUhRb24wbDlUcFRGcGJNdWJxQzF5T1pIOXFnMUZlTW01cEhfQWVocXF1RFB5WkVfLUtqNGVlY3l0MndsazFZTUVWaEhzVEtQUHhSVlB4cmhYSDhObm03ZFZB?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-14 12:10",
-          "headline": "Microsoft Azureの障害、約11時間で収束 サーバーの管理ソフトに異...",
+          "published_at": "2026-12-17 11:42",
+          "headline": "AI の安全性確保に猶予はない― 人々を守るため、今こそ大胆な行動を - Mic...",
           "summary": [
-            "【概要】Microsoft Azureの障害、約11時間で収束 サーバーの管理ソフトに異常（復旧） - CNET Japan",
-            "Microsoft Azureの障害、約11時間で収束 サーバーの管理ソフトに異常（復旧） CNET Japan...",
+            "【概要】AI の安全性確保に猶予はない― 人々を守るため、今こそ大胆な行動を - Microsoft Source",
+            "AI の安全性確保に猶予はない― 人々を守るため、今こそ大胆な行動を Microsoft Source...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -90,16 +90,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1797472397_5",
-          "title": "Microsoft Azure障害 日本も影響 - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZclU0Q09TNlNqcEl1VDI2NlAyT0pGZXQ0Xy1Sa2NRbnFvdm8wSks1ckcyamktVGJrVl9QR0JxNmFvaHdhQ3V5QUd2NEZBM0dJ?oc=5",
+          "id": "azure_1797555343_5",
+          "title": "SAPとMicrosoft、協業によるイノベーションで企業のAI活用価値を拡大 - SAP News Center",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPWnhfME1aRGRlOFRaMWVNNnU4ZnMtNVpjaFBzZkpfSHpkcjlGZWRWalVwZHlWaFFhcHlEbGxJaFAtU0xrdzhKb2plRHFoNDFsX3hySF90UU92RDBnNVhIeHh6bUFSUWlkdXBqc0FlWHRUbWFxZGQ2a1lyMTZvc3Bjb2ZDMzZCUk5SUmQ0MlhId2FDbE9jVERsWmdKSm5ENzFmNGZjOExjcmwxRF9NeGZhOGxrZHRTZVk2V0JmTWRJOHMwWkxyMW5VUm9PY2kyRjZzT21wRlBQcVBlRGtrbzJadzBpMXNMYm9vTmNJVjFVN2YyYkR4ZFRLb2R6WkRXZFlzTWlaQXhvNkd3NnhvUUtHMm15Q1FMUl9UUl9TcVZrSGd4YjN1Mk5aLVZxYjJYdzdmYmE4TTFOV3pnQ3hIWHlJa3hEWVJlOXRFNk1TUHdNRQ?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-14 11:46",
-          "headline": "Microsoft Azure障害 日本も影響 - Yahoo!ニュース",
+          "published_at": "2026-12-16 16:05",
+          "headline": "SAPとMicrosoft、協業によるイノベーションで企業のAI活用価値を拡大 ...",
           "summary": [
-            "【概要】Microsoft Azure障害 日本も影響 - Yahoo!ニュース",
-            "Microsoft Azure障害 日本も影響 Yahoo!ニュース...",
+            "【概要】SAPとMicrosoft、協業によるイノベーションで企業のAI活用価値を拡大 - SAP News Center",
+            "SAPとMicrosoft、協業によるイノベーションで企業のAI活用価値を拡大 SAP News Center...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -118,12 +118,32 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1797472398_1",
+          "id": "tesla_1797555344_1",
+          "title": "テスラ、日本のFSD審査「レスポンスが遅い傾向」--国交相などに体制強化を求める - CNET Japan",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yT0ZxVWhaN2IzTENtQ1FBWXJwZW5SNk9URmd4MW45SHhMWTVQV0djSUFIZGxydmttaGhGMG9wcm81RnhpT0tCWThGMFVNVEhzQ3c?oc=5",
+          "source": "Google News (Tesla)",
+          "is_official": false,
+          "published_at": "2026-12-18 08:02",
+          "headline": "テスラ、日本のFSD審査「レスポンスが遅い傾向」--国交相などに体制強化を求める...",
+          "summary": [
+            "【概要】テスラ、日本のFSD審査「レスポンスが遅い傾向」--国交相などに体制強化を求める - CNET Japan",
+            "テスラ、日本のFSD審査「レスポンスが遅い傾向」--国交相などに体制強化を求める CNET Japan...",
+            "情報提供元: Google News (Tesla)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "tesla_1797555344_2",
           "title": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-17 10:37",
+          "published_at": "2026-12-18 07:50",
           "headline": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "summary": [
             "【概要】テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
@@ -138,16 +158,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1797472398_2",
-          "title": "スマホHEMS、テスラEVの自動充電に3つの新機能 - 新建ハウジング",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SdjVhTFlZV00tNGZ1aFExaktxSDRJS3I4eEpDV1BaOU1PekozVG53U2NjY19MVjVyTkR5cWV2VDhSeERaUW5sS0N4VHozbHhwTlE?oc=5",
+          "id": "tesla_1797555344_3",
+          "title": "自動運転業界、2026年は「破産ニュース」が最も読まれる - 自動運転ラボ",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WZlkxa09adkI3eTktSWYtclVrWWtma1RyQVo1LWtPSkRxMC1HeFB0Q2d2YXdWRjFyd3gtVUFWZ0JYajhVV21MZQ?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-17 09:15",
-          "headline": "スマホHEMS、テスラEVの自動充電に3つの新機能 - 新建ハウジング",
+          "published_at": "2026-12-18 06:35",
+          "headline": "自動運転業界、2026年は「破産ニュース」が最も読まれる - 自動運転ラボ",
           "summary": [
-            "【概要】スマホHEMS、テスラEVの自動充電に3つの新機能 - 新建ハウジング",
-            "スマホHEMS、テスラEVの自動充電に3つの新機能 新建ハウジング...",
+            "【概要】自動運転業界、2026年は「破産ニュース」が最も読まれる - 自動運転ラボ",
+            "自動運転業界、2026年は「破産ニュース」が最も読まれる 自動運転ラボ...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -158,16 +178,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1797472398_3",
-          "title": "テスラのFSD、なぜ日本で認可されないか 12月の保安基準改正が転機へ - 日経クロステック",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KbjNxbnZIN2JvcERFM3g0MDRERlVYZlZ1dkVfdGZHdGQ1aGI4WUxlMVhIUlcxRFE5VnFJZy1HZGFqVEU0UzFSSGJkZHJiRHBPbFJFc2Z3dXAzdUIxN1Z3YXI4TVd6UzZTMDRlbA?oc=5",
+          "id": "tesla_1797555344_4",
+          "title": "テスラ、NVIDIA「アルパマヨ」に対抗心 E2E自動運転基盤で覇権争い - 日経クロステック",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xQkVmQWZmRFdVWmozS2RCYXVVYW1DZXRNR2VCTGg5Rzh3VHExLW9LRzdUN1ZyWkl1emdFc2Iydjl6R0t0MEdfTVZrMjdqaThrMUd5TGZHcTNBUHZDMlRkTkpuQkNObUk?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-17 05:00",
-          "headline": "テスラのFSD、なぜ日本で認可されないか 12月の保安基準改正が転機へ - 日経...",
+          "published_at": "2026-12-18 05:02",
+          "headline": "テスラ、NVIDIA「アルパマヨ」に対抗心 E2E自動運転基盤で覇権争い - 日...",
           "summary": [
-            "【概要】テスラのFSD、なぜ日本で認可されないか 12月の保安基準改正が転機へ - 日経クロステック",
-            "テスラのFSD、なぜ日本で認可されないか 12月の保安基準改正が転機へ 日経クロステック...",
+            "【概要】テスラ、NVIDIA「アルパマヨ」に対抗心 E2E自動運転基盤で覇権争い - 日経クロステック",
+            "テスラ、NVIDIA「アルパマヨ」に対抗心 E2E自動運転基盤で覇権争い 日経クロステック...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -178,16 +198,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1797472398_4",
-          "title": "Tesla finally has the guts to seek a California driverless testing permit",
-          "link": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/",
+          "id": "tesla_1797555344_5",
+          "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
+          "link": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
           "source": "Electrek (Tesla)",
           "is_official": true,
-          "published_at": "2026-12-17 00:59",
-          "headline": "Tesla finally has the guts to seek a Cal...",
+          "published_at": "2026-12-18 04:27",
+          "headline": "Tesla claims zero Robotaxi injuries, but...",
           "summary": [
-            "【概要】Tesla finally has the guts to seek a California driverless testing permit",
-            "California’s DMV is reviewing a Tesla application to test ca...",
+            "【概要】Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
+            "Tesla says its driverless “Robotaxi” fleet has injured zero ...",
             "情報提供元: Electrek (Tesla)"
           ],
           "key_points": [
@@ -196,26 +216,6 @@
           ],
           "badge": "注目",
           "importance": 4
-        },
-        {
-          "id": "tesla_1797472398_5",
-          "title": "Tesla、個人向けに「Cybercab」販売…車両価格2万9,990ドルに月299ドルのサブスク料、運行統制権は維持 - BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1MktnRk1WUDdQTUhCUUtnN2lzSF9fU2tlUnBlbFNzRW1Ub1ctd09GMHdlZFpZYUZDeDlHZ2ZUOVM5UlZzdUp2cTJiYzVDRFRHcGU3Q3pZbVpFRjc3SUVqaTlsYl9TRkRWS3VVRUxHbGVNUi1N?oc=5",
-          "source": "Google News (Tesla)",
-          "is_official": false,
-          "published_at": "2026-12-16 18:05",
-          "headline": "Tesla、個人向けに「Cybercab」販売…車両価格2万9,990ドルに月2...",
-          "summary": [
-            "【概要】Tesla、個人向けに「Cybercab」販売…車両価格2万9,990ドルに月299ドルのサブスク料、運行統制権は維持 - BigGo ファイナンス",
-            "Tesla、個人向けに「Cybercab」販売…車両価格2万9,990ドルに月299ドルのサブスク料、運行統制権は維持 ...",
-            "情報提供元: Google News (Tesla)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
         }
       ]
     },
@@ -226,16 +226,16 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1797472399_1",
-          "title": "COMMENTARY: コラム：ＡＩ進化が導入遅らせる皮肉、膨らむ企業のセキュリティー対策費用 - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9naE5PTTlXbGZkQnA4UXZpYlppdW4wcFQ5VWlzVHh6c01rSXVjV0lrQmg3dmVyRUNDb040RlROWTU0Ri01bXBTZ0tNZmkxdlRPTWdvcV9ybG5zUG9OUFJVSDBFTDAxMzFJLXJGZzBNZ3lwWVNHdTlOTkhzNlYtZw?oc=5",
+          "id": "ai_1797555345_1",
+          "title": "介護業務に特化した生成AIサービス「エクサベース AI for 介護」の提供を開始 〜議事録・介護記録・シフト作成など、30種類以上のAIエージェントを標準搭載 - 株式会社エクサウィザーズ",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXWVUzOC1XdGN5eHlmU3owNjRiRy1LUTVDcDU5TUE3N1NET1c2eXZoZnlSVXpteHhQXzVrRmZEVGE3RHFFdkxOVl9KdmNBTTA?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-17 10:12",
-          "headline": "COMMENTARY: コラム：ＡＩ進化が導入遅らせる皮肉、膨らむ企業のセキュリ...",
+          "published_at": "2026-12-18 08:30",
+          "headline": "介護業務に特化した生成AIサービス「エクサベース AI for 介護」の提供を開...",
           "summary": [
-            "【概要】COMMENTARY: コラム：ＡＩ進化が導入遅らせる皮肉、膨らむ企業のセキュリティー対策費用 - Reuters",
-            "COMMENTARY: コラム：ＡＩ進化が導入遅らせる皮肉、膨らむ企業のセキュリティー対策費用 Reuters...",
+            "【概要】介護業務に特化した生成AIサービス「エクサベース AI for 介護」の提供を開始 〜議事録・介護記録・シフト作成など、30種類以上のAIエージェントを標準搭載 - 株式会社エクサウィザーズ",
+            "介護業務に特化した生成AIサービス「エクサベース AI for 介護」の提供を開始 〜議事録・介護記録・シフト作成など、...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -246,16 +246,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797472399_2",
-          "title": "4割近い大学が試験やレポートで学生のAI活用を認める―文科省調査 - Between情報サイト",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11MWN2X3paSjd2OTZtUTRmUjlHZVNhenpwdjdPRUM5WTBPMEI1VlI5Ri1FWXRmNTIwTXhFRU5FQlAtZm5nQUZNR0xFTFQ1OWtzZjhuRXgtRDVVaVFIQjdaRWxkeWZ6WmJGYjVvQmlrZ0M?oc=5",
+          "id": "ai_1797555345_2",
+          "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか - MONOist",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KRFFtLU52aUlfOXlGUmEtRzJRU3laLVZadzdHRGcxVUVYTjJtZUVzeHQwTWFPLTIyZkJhVHlJVUtNdGg5UlF0Tk5MR3pEcExGNkM0cW0waE5jV1UwQ0wtWWxkUXBfOG9CSWlMYThmTQ?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-17 09:09",
-          "headline": "4割近い大学が試験やレポートで学生のAI活用を認める―文科省調査 - Betwe...",
+          "published_at": "2026-12-18 08:00",
+          "headline": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得...",
           "summary": [
-            "【概要】4割近い大学が試験やレポートで学生のAI活用を認める―文科省調査 - Between情報サイト",
-            "4割近い大学が試験やレポートで学生のAI活用を認める―文科省調査 Between情報サイト...",
+            "【概要】三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか - MONOist",
+            "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか MONOist...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -266,16 +266,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797472399_3",
-          "title": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態 - ITmedia",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tVWFuNVJ0bjJXOGhNellCcjNXa3RqY1cwSHJZTnhrb3FXMHBMQ2FRNnVpYVhSWGdwQ3l6a3ZoXzlObzlFZlNnOGtRT3pINEZ1dy1QT2tZYXB4Z1M0TlRYUE9HZ3BTbGlVbzBldllyS2ROQQ?oc=5",
+          "id": "ai_1797555345_3",
+          "title": "マイクロン売上高見通しが予想超え、ＡＩデータセンター向け需要堅調 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMFBaRDJjSE5oWDh3X0dkRDEzM1A1MHM2YzdXbmZKOGpaS0xFaWJwd2pDZ0x6aDBSbTVscWNCUzctcS1iRWYwVXZTTnN5cm5xRm1IUUNJQlBNdDJma0Z0YmRJdXZhUFF3b2ptTjQzNXp2Q3dPdlpyM05fMXVhNEdqdlh3d1E1Vm1Ic0VDOXg3M1JMUQ?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-17 07:45",
-          "headline": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い...",
+          "published_at": "2026-12-18 07:14",
+          "headline": "マイクロン売上高見通しが予想超え、ＡＩデータセンター向け需要堅調 - Reute...",
           "summary": [
-            "【概要】大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態 - ITmedia",
-            "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態 ITmedia...",
+            "【概要】マイクロン売上高見通しが予想超え、ＡＩデータセンター向け需要堅調 - Reuters",
+            "マイクロン売上高見通しが予想超え、ＡＩデータセンター向け需要堅調 Reuters...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -286,16 +286,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797472399_4",
-          "title": "「AIを使ったことはありますか？」イチローが野球の相談をしたら…⇨返答に感じた“怖さ”が鋭すぎた（ハフポスト日本版） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Fd0lvc09jUTJQc2Vrc1VVR1psWHY0VjhWMjZtclFOVmxZZlA1VjNyd1ZoZlF6UXAwcWNCTmwtSUdFd0VHTi1hRms1MGFEdE9UblA4Z0FQandYV1VNZ1dnQzgtX0ZVNmU5QUlvV0tneXh3d2doNXVEYjdjLVBMTzA?oc=5",
+          "id": "ai_1797555345_4",
+          "title": "今年のブレイクスルーに「数学におけるＡＩ革命」選出…「リーマン予想」証明などで脚光 - 読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuLWM3X0cyZkVzN0tEY0xfcThGLTIxUmNLZExRUlAtWlVOdXNOVE4zUklETkdsaWdqcUdPczI5Z28xVUlKSElUVGtOcWdrWUF4SzFiRzRXZnluRnB3VjRZdlBlbzQ?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-17 07:00",
-          "headline": "「AIを使ったことはありますか？」イチローが野球の相談をしたら…⇨返答に感じた“...",
+          "published_at": "2026-12-18 04:00",
+          "headline": "今年のブレイクスルーに「数学におけるＡＩ革命」選出…「リーマン予想」証明などで脚...",
           "summary": [
-            "【概要】「AIを使ったことはありますか？」イチローが野球の相談をしたら…⇨返答に感じた“怖さ”が鋭すぎた（ハフポスト日本版） - Yahoo!ニュース",
-            "「AIを使ったことはありますか？」イチローが野球の相談をしたら…⇨返答に感じた“怖さ”が鋭すぎた（ハフポスト日本版） Y...",
+            "【概要】今年のブレイクスルーに「数学におけるＡＩ革命」選出…「リーマン予想」証明などで脚光 - 読売新聞",
+            "今年のブレイクスルーに「数学におけるＡＩ革命」選出…「リーマン予想」証明などで脚光 読売新聞...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -306,24 +306,24 @@
           "importance": 3
         },
         {
-          "id": "ai_1797472399_5",
-          "title": "生成AI大賞2026 - 日経BPイベント＆セミナー",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMYVlDRmRJUlM5Vk1QV2pIYkt5WkZBanRXWXF6eFo4ZjdoWDZOa0lUUXA2TmsweThzODNOZElJU2trbEVUVHI3S0JKajBoNms5UmREemVuRHFacC1FNFBYRFhiUlJoZw?oc=5",
-          "source": "Google News (AI)",
-          "is_official": false,
-          "published_at": "2026-12-17 01:45",
-          "headline": "生成AI大賞2026 - 日経BPイベント＆セミナー",
+          "id": "ai_1797555345_5",
+          "title": "Global post-election report",
+          "link": "https://openai.com/index/global-post-election-report",
+          "source": "OpenAI Official Blog",
+          "is_official": true,
+          "published_at": "2026-12-18 02:00",
+          "headline": "Global post-election report",
           "summary": [
-            "【概要】生成AI大賞2026 - 日経BPイベント＆セミナー",
-            "生成AI大賞2026 日経BPイベント＆セミナー...",
-            "情報提供元: Google News (AI)"
+            "【概要】Global post-election report",
+            "OpenAI reviews how ChatGPT helped voters find reliable infor...",
+            "情報提供元: OpenAI Official Blog"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 3
+          "importance": 4
         }
       ]
     }
