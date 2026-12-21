@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年12月20日 08:58",
-  "updated_at_iso": "2026-12-20T08:58:14.721660+09:00",
+  "updated_at": "2026年12月21日 09:37",
+  "updated_at_iso": "2026-12-21T09:37:33.783164+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,104 +10,104 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1797724702_1",
-          "title": "AI safety can’t wait—We need bold action now to protect the public",
-          "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-          "source": "Microsoft Official Blog",
-          "is_official": true,
-          "published_at": "2026-12-08 21:00",
-          "headline": "AI safety can’t wait—We need bold action...",
+          "id": "azure_1797813454_1",
+          "title": "Azure11時間停止で露呈した共通リスク 「マルチリージョンなら安心」の崩壊：地理的冗長性の死角 - TechTargetジャパン",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05M1BVR3puRVRHZ2Fid3ZRTUNwQjFQczkyVE8waElKYXpjdlMxOE1wNDd2Vlh5NWFERVQxUzFNNHAwWjFITUxOd0pNb3dKUENNdmN4dHFiODN5S2NJb1p5X2tEWG1UXzlKdG1vWFZXXzg?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-21 05:00",
+          "headline": "Azure11時間停止で露呈した共通リスク 「マルチリージョンなら安心」の崩壊：...",
           "summary": [
-            "【概要】AI safety can’t wait—We need bold action now to protect the public",
-            "AI must remain under human control. Yet in 2026, AI systems ...",
-            "情報提供元: Microsoft Official Blog"
+            "【概要】Azure11時間停止で露呈した共通リスク 「マルチリージョンなら安心」の崩壊：地理的冗長性の死角 - TechTargetジャパン",
+            "Azure11時間停止で露呈した共通リスク 「マルチリージョンなら安心」の崩壊：地理的冗長性の死角 TechTarget...",
+            "情報提供元: Google News (Azure)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         },
         {
-          "id": "azure_1797724702_2",
-          "title": "Ignite 2026: Building the frontier ecosystem",
-          "link": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
-          "source": "Microsoft Official Blog",
-          "is_official": true,
-          "published_at": "2026-11-18 03:36",
-          "headline": "Ignite 2026: Building the frontier ecosy...",
+          "id": "azure_1797813454_2",
+          "title": "マイクロソフト、ポスト量子暗号の導入を来年末に前倒し Azure幹部「存亡に関わること」 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13TkY1ZjhvMVZDbWdNU0EwUGZyLWFkVWRtU1pCbF9kT1ZWeVlzd0d3QWpuRFdKaG8xNnJ1Qmpvbl8zRF9lVVJRcl95NTlQVEF3VHJZTXJhb194QmJpcWxEeTBYc3ZfbU1nbXBaYlpCQ3Jqb3Nr?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-19 02:35",
+          "headline": "マイクロソフト、ポスト量子暗号の導入を来年末に前倒し Azure幹部「存亡に関わ...",
           "summary": [
-            "【概要】Ignite 2026: Building the frontier ecosystem",
-            "Satya Nadella, Microsoft Chairman and CEO, delivered the ope...",
-            "情報提供元: Microsoft Official Blog"
+            "【概要】マイクロソフト、ポスト量子暗号の導入を来年末に前倒し Azure幹部「存亡に関わること」 - BigGo ファイナンス",
+            "マイクロソフト、ポスト量子暗号の導入を来年末に前倒し Azure幹部「存亡に関わること」 BigGo ファイナンス...",
+            "情報提供元: Google News (Azure)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         },
         {
-          "id": "azure_1797724702_3",
-          "title": "From AI ambition to business impact",
-          "link": "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/",
-          "source": "Microsoft Official Blog",
-          "is_official": true,
-          "published_at": "2026-11-13 02:00",
-          "headline": "From AI ambition to business impact",
+          "id": "azure_1797813454_3",
+          "title": "富士ソフト、日本マイクロソフトのエンジニアとAIエージェント基盤のクラウド実行環境を共同検証 開発環境がなくても専門ス - ニコニコニュース",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaeDZKTXk3UzlmWnM0LUdwelFCc0VBVnZ0N0pKRGk5SHRlWTM0TVBUTHNBM2w3Vm9vTHNjeE1NdnVzV3BCZVB4Z3Y5QkQ2aFQ3aE9qUw?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-19 00:48",
+          "headline": "富士ソフト、日本マイクロソフトのエンジニアとAIエージェント基盤のクラウド実行環...",
           "summary": [
-            "【概要】From AI ambition to business impact",
-            "Most business leaders I meet no longer need to be convinced ...",
-            "情報提供元: Microsoft Official Blog"
+            "【概要】富士ソフト、日本マイクロソフトのエンジニアとAIエージェント基盤のクラウド実行環境を共同検証 開発環境がなくても専門ス - ニコニコニュース",
+            "富士ソフト、日本マイクロソフトのエンジニアとAIエージェント基盤のクラウド実行環境を共同検証 開発環境がなくても専門ス ...",
+            "情報提供元: Google News (Azure)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         },
         {
-          "id": "azure_1797724702_4",
-          "title": "Scaling AI value without losing control: Lessons from Frontier Firms",
-          "link": "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/",
-          "source": "Microsoft Official Blog",
-          "is_official": true,
-          "published_at": "2026-11-13 01:00",
-          "headline": "Scaling AI value without losing control:...",
+          "id": "azure_1797813454_4",
+          "title": "マイクロソフトがAzureで空孔コアファイバーを1万5000km敷設、2028年末までに10倍増を計画 - ビジネスネットワーク",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YaUEwME41a3l4aFJRQTlKMGh6MnE4YUFPZXFqSkh4aURVaUZFNkVDQmJsZkhTaER3TF9PbFRxaWdtUG1IcDR2U3B5eFRNUnRCVXo4?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-18 15:42",
+          "headline": "マイクロソフトがAzureで空孔コアファイバーを1万5000km敷設、2028年...",
           "summary": [
-            "【概要】Scaling AI value without losing control: Lessons from Frontier Firms",
-            "Results are widespread. Value at scale is not, and that gap ...",
-            "情報提供元: Microsoft Official Blog"
+            "【概要】マイクロソフトがAzureで空孔コアファイバーを1万5000km敷設、2028年末までに10倍増を計画 - ビジネスネットワーク",
+            "マイクロソフトがAzureで空孔コアファイバーを1万5000km敷設、2028年末までに10倍増を計画 ビジネスネットワ...",
+            "情報提供元: Google News (Azure)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         },
         {
-          "id": "azure_1797724702_5",
-          "title": "Introducing the Microsoft Copilot harness: Unlocking the potential of truly multi-model agentic work",
-          "link": "https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work/",
-          "source": "Microsoft Official Blog",
-          "is_official": true,
-          "published_at": "2026-10-29 01:51",
-          "headline": "Introducing the Microsoft Copilot harnes...",
+          "id": "azure_1797813454_5",
+          "title": "ヘッドウォータース、「2026 Microsoft Japan Partner of the Year Awards」において「Japan - SIアワード」を受賞 - PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jQkM3OTBMRFVjcTZlVExpZG5VYWRXdThlOEZqaGVYWFQ0NFBGY3JhZEdDX2ZlcVJ3c2ZkMWpUbWVJV1hlMGN0cmFlZ05NMGVZWTllRDJOVWtyMy1zRjE0RzVmd01OOXYxOE5n?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-18 11:00",
+          "headline": "ヘッドウォータース、「2026 Microsoft Japan Partner ...",
           "summary": [
-            "【概要】Introducing the Microsoft Copilot harness: Unlocking the potential of truly multi-model agentic work",
-            "If you want to compete, you need to be multi-model. And if y...",
-            "情報提供元: Microsoft Official Blog"
+            "【概要】ヘッドウォータース、「2026 Microsoft Japan Partner of the Year Awards」において「Japan - SIアワード」を受賞 - PR TIMES",
+            "ヘッドウォータース、「2026 Microsoft Japan Partner of the Year Awards」に...",
+            "情報提供元: Google News (Azure)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         }
       ]
     },
@@ -118,104 +118,104 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1797724712_1",
-          "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
-          "link": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
-          "source": "Electrek (Tesla)",
-          "is_official": true,
-          "published_at": "2026-12-18 04:27",
-          "headline": "Tesla claims zero Robotaxi injuries, but...",
+          "id": "tesla_1797813454_1",
+          "title": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
+          "source": "Google News (Tesla)",
+          "is_official": false,
+          "published_at": "2026-12-21 08:25",
+          "headline": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "summary": [
-            "【概要】Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
-            "Tesla says its driverless “Robotaxi” fleet has injured zero ...",
-            "情報提供元: Electrek (Tesla)"
+            "【概要】テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
+            "テスラ【TSLA】：株価・株式情報 Yahoo!ファイナンス...",
+            "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         },
         {
-          "id": "tesla_1797724712_2",
-          "title": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
-          "link": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/",
-          "source": "Electrek (Tesla)",
-          "is_official": true,
-          "published_at": "2026-12-18 01:46",
-          "headline": "Tesla Cybercab drives onto pedestrian-on...",
+          "id": "tesla_1797813454_2",
+          "title": "テスラのロボタクシーどこまで乗っても1回約810円 東京の初乗りより高い？ - 自動運転ラボ",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBvcGlibkVnZHhBcFVaLTRiQzlxUzRYa3VxbXhhaTBLUnBkOTNnVW14QTFjQWc2VWhIWW1ib0ZBTnJlUVBleHplTA?oc=5",
+          "source": "Google News (Tesla)",
+          "is_official": false,
+          "published_at": "2026-12-21 07:00",
+          "headline": "テスラのロボタクシーどこまで乗っても1回約810円 東京の初乗りより高い？ - ...",
           "summary": [
-            "【概要】Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
-            "A driverless Tesla Cybercab left the road in Miami Beach on ...",
-            "情報提供元: Electrek (Tesla)"
+            "【概要】テスラのロボタクシーどこまで乗っても1回約810円 東京の初乗りより高い？ - 自動運転ラボ",
+            "テスラのロボタクシーどこまで乗っても1回約810円 東京の初乗りより高い？ 自動運転ラボ...",
+            "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         },
         {
-          "id": "tesla_1797724712_3",
-          "title": "Tesla finally has the guts to seek a California driverless testing permit",
-          "link": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/",
-          "source": "Electrek (Tesla)",
-          "is_official": true,
-          "published_at": "2026-12-17 00:59",
-          "headline": "Tesla finally has the guts to seek a Cal...",
+          "id": "tesla_1797813454_3",
+          "title": "統合破談のテスラ、ロボ企業へ転換険しく 身の丈超える年3兆円投資 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKeXg2Y3NRZ3YxLXFhOUlCZUxXVzhWZGdVUGRCSVg4RDk2YXVvaElzUS1vSnAtcFhLX2k0Z0ZXclZVNmJweFlrQzFJcDdZQjFGUFlqR0VsMzFxMDJpaUVzbVV5QkNJOURyUVJLTw?oc=5",
+          "source": "Google News (Tesla)",
+          "is_official": false,
+          "published_at": "2026-12-21 05:00",
+          "headline": "統合破談のテスラ、ロボ企業へ転換険しく 身の丈超える年3兆円投資 - 日本経済新...",
           "summary": [
-            "【概要】Tesla finally has the guts to seek a California driverless testing permit",
-            "California’s DMV is reviewing a Tesla application to test ca...",
-            "情報提供元: Electrek (Tesla)"
+            "【概要】統合破談のテスラ、ロボ企業へ転換険しく 身の丈超える年3兆円投資 - 日本経済新聞",
+            "統合破談のテスラ、ロボ企業へ転換険しく 身の丈超える年3兆円投資 日本経済新聞...",
+            "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         },
         {
-          "id": "tesla_1797724712_4",
-          "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
-          "link": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
-          "source": "Electrek (Tesla)",
-          "is_official": true,
-          "published_at": "2026-12-16 00:10",
-          "headline": "Tesla says Autopilot/FSD was engaged in ...",
+          "id": "tesla_1797813454_4",
+          "title": "韓国消費者の72%が「電気自動車といえばTesla」…Hyundai Motor・Kiaの「革新イメージ」後退 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iUVBubVhVSzVlM2IyV0lCc1F3dHRnT0VObTg0bTFwb05CXzdZOXdQQ2ExUzR2eGNSOU1DV01wcGc1ZnlONWJrcHpHY2dOdzZNUTdiVkVBMW96THlEdUNiQVd0ZjdpYnY1V2s4VGNaOGUycjBW?oc=5",
+          "source": "Google News (Tesla)",
+          "is_official": false,
+          "published_at": "2026-12-20 15:35",
+          "headline": "韓国消費者の72%が「電気自動車といえばTesla」…Hyundai Motor...",
           "summary": [
-            "【概要】Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
-            "A Tesla Model Y crossed into the path of an oncoming pickup ...",
-            "情報提供元: Electrek (Tesla)"
+            "【概要】韓国消費者の72%が「電気自動車といえばTesla」…Hyundai Motor・Kiaの「革新イメージ」後退 - BigGo ファイナンス",
+            "韓国消費者の72%が「電気自動車といえばTesla」…Hyundai Motor・Kiaの「革新イメージ」後退 BigG...",
+            "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         },
         {
-          "id": "tesla_1797724712_5",
-          "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
-          "link": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
-          "source": "Electrek (Tesla)",
-          "is_official": true,
-          "published_at": "2026-12-15 21:42",
-          "headline": "Tesla wins EU-wide approval vote for Ass...",
+          "id": "tesla_1797813454_5",
+          "title": "「EVは維持費が安い」は本当か テスラ「モデル3」5年の実績とプリウスの試算で検証 - ITmedia",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GQl9jUU1iVGgtdjh5djE3ZFdzSGlEQUdpOVhjZmpFdzFxRDRhUTduQVc3eXhiT3lRWTBfTGo3ZVhBRjJjajNsV21aSFk1VFMtc2lLLUpxakxCZ3ZETkRQRkphenE2eWlyQWc?oc=5",
+          "source": "Google News (Tesla)",
+          "is_official": false,
+          "published_at": "2026-12-20 13:00",
+          "headline": "「EVは維持費が安い」は本当か テスラ「モデル3」5年の実績とプリウスの試算で検...",
           "summary": [
-            "【概要】Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
-            "Tesla Assisted Driving, the system Tesla sells as “Full Self...",
-            "情報提供元: Electrek (Tesla)"
+            "【概要】「EVは維持費が安い」は本当か テスラ「モデル3」5年の実績とプリウスの試算で検証 - ITmedia",
+            "「EVは維持費が安い」は本当か テスラ「モデル3」5年の実績とプリウスの試算で検証 ITmedia...",
+            "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         }
       ]
     },
@@ -226,104 +226,104 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1797724720_1",
-          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-          "source": "Google AI Blog",
-          "is_official": true,
-          "published_at": "2026-12-19 01:00",
-          "headline": "Google’s 2026 year in review: Research b...",
+          "id": "ai_1797813455_1",
+          "title": "Okta ハリッシュ・ペリ氏が示す AI エージェント安全活用の 4 つの問い - ScanNetSecurity",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aX1pKMkhBVndDM2h4WUtqNHZxY3ItZm12aGFGUDNZcVRLRlZVZkRTSVFRZDNpTnZyU09MenM2NHd4LU9xZlFJeVp6aFExMEF5SlFaQkhjeWRJem5zaXRlQ0Q4ellLclFKUVA1Uw?oc=5",
+          "source": "Google News (AI)",
+          "is_official": false,
+          "published_at": "2026-12-21 08:15",
+          "headline": "Okta ハリッシュ・ペリ氏が示す AI エージェント安全活用の 4 つの問い ...",
           "summary": [
-            "【概要】Google’s 2026 year in review: Research breakthroughs for the agentic era",
-            "Collage of 2026 research visuals, including a robot in a kit...",
-            "情報提供元: Google AI Blog"
+            "【概要】Okta ハリッシュ・ペリ氏が示す AI エージェント安全活用の 4 つの問い - ScanNetSecurity",
+            "Okta ハリッシュ・ペリ氏が示す AI エージェント安全活用の 4 つの問い ScanNetSecurity...",
+            "情報提供元: Google News (AI)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         },
         {
-          "id": "ai_1797724720_2",
-          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "link": "https://openai.com/index/human-oversight-of-ai-research",
-          "source": "OpenAI Official Blog",
-          "is_official": true,
-          "published_at": "2026-12-18 20:30",
-          "headline": "Staying in the loop: Measuring human ove...",
+          "id": "ai_1797813455_2",
+          "title": "生成AIが偽サイトに誘導 なぜ誤信 - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VT3RmUjFvNmN5c1VNYXRmZUMwb1dsanpBRlJjNFpJRVZsNUxhT3N3MjUzdWZmWEVueEVWei0zNTNGZWhTRENMRWdwMTNvQWdt?oc=5",
+          "source": "Google News (AI)",
+          "is_official": false,
+          "published_at": "2026-12-21 08:12",
+          "headline": "生成AIが偽サイトに誘導 なぜ誤信 - Yahoo!ニュース",
           "summary": [
-            "【概要】Staying in the loop: Measuring human oversight of agent-mediated AI research",
-            "OpenAI measures human oversight in AI research, tracking the...",
-            "情報提供元: OpenAI Official Blog"
+            "【概要】生成AIが偽サイトに誘導 なぜ誤信 - Yahoo!ニュース",
+            "生成AIが偽サイトに誘導 なぜ誤信 Yahoo!ニュース...",
+            "情報提供元: Google News (AI)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         },
         {
-          "id": "ai_1797724720_3",
-          "title": "How we built Intelligent UI in ChatGPT",
-          "link": "https://openai.com/index/how-we-built-intelligent-ui",
-          "source": "OpenAI Official Blog",
-          "is_official": true,
-          "published_at": "2026-12-18 17:00",
-          "headline": "How we built Intelligent UI in ChatGPT",
+          "id": "ai_1797813455_3",
+          "title": "オープンＡＩ、融資条件厳格化 信用力に懸念＝ＦＴ - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMmdraG5OYzVXNGxHX2RSdkU0ZWk0aURWN0d5T3JYQWN6aVFRTlV0QlEwQUVwd1NqNmEySlZZVExFRDdldU5Va3NoblZER2l4QjduZnZRdnk4MFp1N29FeWpRODc0UmVjRDl3ekdJUHFNY3JqRUJQeWhKNmM2Q2M3NU5CU3VDQQ?oc=5",
+          "source": "Google News (AI)",
+          "is_official": false,
+          "published_at": "2026-12-21 07:13",
+          "headline": "オープンＡＩ、融資条件厳格化 信用力に懸念＝ＦＴ - Reuters",
           "summary": [
-            "【概要】How we built Intelligent UI in ChatGPT",
-            "Learn how OpenAI built Intelligent UI in ChatGPT using a new...",
-            "情報提供元: OpenAI Official Blog"
+            "【概要】オープンＡＩ、融資条件厳格化 信用力に懸念＝ＦＴ - Reuters",
+            "オープンＡＩ、融資条件厳格化 信用力に懸念＝ＦＴ Reuters...",
+            "情報提供元: Google News (AI)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         },
         {
-          "id": "ai_1797724720_4",
-          "title": "Introducing GPT-Live-1.2 with full-duplex video",
-          "link": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "OpenAI Official Blog",
-          "is_official": true,
-          "published_at": "2026-12-18 17:00",
-          "headline": "Introducing GPT-Live-1.2 with full-duple...",
+          "id": "ai_1797813455_4",
+          "title": "JCB、Googleと「AIショッピング」開発 商品選びから決済まで一任 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5icGxwRUdyQXhVRC0xOV94NjZybzlkM1U4VDBkUXhnUEtpV3dGRk5PY3B1M0Y0WXNKTzhjY0NWRUtoT2ZFNC1GQkMzN0xBamhLMzliQ3FfWWJlemVYYmNNbmtFcnUySVNGRkdBbw?oc=5",
+          "source": "Google News (AI)",
+          "is_official": false,
+          "published_at": "2026-12-21 05:00",
+          "headline": "JCB、Googleと「AIショッピング」開発 商品選びから決済まで一任 - 日...",
           "summary": [
-            "【概要】Introducing GPT-Live-1.2 with full-duplex video",
-            "GPT-Live-1.2 brings full-duplex video to ChatGPT and the Ope...",
-            "情報提供元: OpenAI Official Blog"
+            "【概要】JCB、Googleと「AIショッピング」開発 商品選びから決済まで一任 - 日本経済新聞",
+            "JCB、Googleと「AIショッピング」開発 商品選びから決済まで一任 日本経済新聞...",
+            "情報提供元: Google News (AI)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         },
         {
-          "id": "ai_1797724720_5",
-          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-          "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-          "source": "OpenAI Official Blog",
-          "is_official": true,
-          "published_at": "2026-12-18 09:00",
-          "headline": "How a small wealth firm puts ChatGPT, Co...",
+          "id": "ai_1797813455_5",
+          "title": "「自社で動かせば安全」は大間違い？ オープンウエートAIに潜む5つの落とし穴：AIとサイバー攻防のダイナミクス（1/2 ページ） - ITmedia",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95M2h5NFpzTXBuWnRSM3FGWkloQUdHQUpZd214Zm9wNEN6cjRTVWlRZXRfZzNhcXZfV0o2MVVPUDByZWZlb2lsSmtCYkxZVEY5UDBtQm94bXpaeXN3UTBIZDlPS1I3ekpTVFhFZUlmdlZTZw?oc=5",
+          "source": "Google News (AI)",
+          "is_official": false,
+          "published_at": "2026-12-21 05:00",
+          "headline": "「自社で動かせば安全」は大間違い？ オープンウエートAIに潜む5つの落とし穴：A...",
           "summary": [
-            "【概要】How a small wealth firm puts ChatGPT, Codex, and dots to work",
-            "Abundance Wealth Counselors leverages AI to automate paperwo...",
-            "情報提供元: OpenAI Official Blog"
+            "【概要】「自社で動かせば安全」は大間違い？ オープンウエートAIに潜む5つの落とし穴：AIとサイバー攻防のダイナミクス（1/2 ページ） - ITmedia",
+            "「自社で動かせば安全」は大間違い？ オープンウエートAIに潜む5つの落とし穴：AIとサイバー攻防のダイナミクス（1/2 ...",
+            "情報提供元: Google News (AI)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         }
       ]
     }
