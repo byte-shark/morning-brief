@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年12月21日 09:37",
-  "updated_at_iso": "2026-12-21T09:37:33.783164+09:00",
+  "updated_at": "2026年12月22日 11:49",
+  "updated_at_iso": "2026-12-22T11:49:46.539146+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,16 +10,16 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1797813454_1",
-          "title": "Azure11時間停止で露呈した共通リスク 「マルチリージョンなら安心」の崩壊：地理的冗長性の死角 - TechTargetジャパン",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05M1BVR3puRVRHZ2Fid3ZRTUNwQjFQczkyVE8waElKYXpjdlMxOE1wNDd2Vlh5NWFERVQxUzFNNHAwWjFITUxOd0pNb3dKUENNdmN4dHFiODN5S2NJb1p5X2tEWG1UXzlKdG1vWFZXXzg?oc=5",
+          "id": "azure_1797907787_1",
+          "title": "Windows 11 の価格とライセンス、Microsoft の公式情報 - Meteora Web",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNk05OWFVLXUyYXZmOG9sYlRxa2VXLV85b3BNbE9yNHNFNUZkSkNoM1RicjVlSVlXbmFSdm1kTTdHZDdFelNFc1Z4SVdjMHdKRExMaXNDSnpRRnVab1JRQmVzTkFQX2VSMGpQMlJmNlZkSy11NXBzTG9XMzZZZWhFbl9LN3JFeG1xN1ZKdGV3?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-21 05:00",
-          "headline": "Azure11時間停止で露呈した共通リスク 「マルチリージョンなら安心」の崩壊：...",
+          "published_at": "2026-12-21 19:16",
+          "headline": "Windows 11 の価格とライセンス、Microsoft の公式情報 - M...",
           "summary": [
-            "【概要】Azure11時間停止で露呈した共通リスク 「マルチリージョンなら安心」の崩壊：地理的冗長性の死角 - TechTargetジャパン",
-            "Azure11時間停止で露呈した共通リスク 「マルチリージョンなら安心」の崩壊：地理的冗長性の死角 TechTarget...",
+            "【概要】Windows 11 の価格とライセンス、Microsoft の公式情報 - Meteora Web",
+            "Windows 11 の価格とライセンス、Microsoft の公式情報 Meteora Web...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -30,16 +30,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1797813454_2",
-          "title": "マイクロソフト、ポスト量子暗号の導入を来年末に前倒し Azure幹部「存亡に関わること」 - BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13TkY1ZjhvMVZDbWdNU0EwUGZyLWFkVWRtU1pCbF9kT1ZWeVlzd0d3QWpuRFdKaG8xNnJ1Qmpvbl8zRF9lVVJRcl95NTlQVEF3VHJZTXJhb194QmJpcWxEeTBYc3ZfbU1nbXBaYlpCQ3Jqb3Nr?oc=5",
+          "id": "azure_1797907787_2",
+          "title": "AIが従来の暗号を解いてしまうかも…… Microsoft、ポスト量子暗号への移行を2年前倒し／目標を2029年から2027年末へ - 窓の杜",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FZUVYV0JObXI2LUNSWGlXX3k0OVdQUXJ3enNCbktCSXJiTklsYWRVUFlrUUdWdWh1dWJYODJtYktWdC1JMUVVT3pCclI1Z1NfY0N4cllSWkJ5NzhhQ1Axa3E1WUttMjhM?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-19 02:35",
-          "headline": "マイクロソフト、ポスト量子暗号の導入を来年末に前倒し Azure幹部「存亡に関わ...",
+          "published_at": "2026-12-21 17:16",
+          "headline": "AIが従来の暗号を解いてしまうかも…… Microsoft、ポスト量子暗号への移...",
           "summary": [
-            "【概要】マイクロソフト、ポスト量子暗号の導入を来年末に前倒し Azure幹部「存亡に関わること」 - BigGo ファイナンス",
-            "マイクロソフト、ポスト量子暗号の導入を来年末に前倒し Azure幹部「存亡に関わること」 BigGo ファイナンス...",
+            "【概要】AIが従来の暗号を解いてしまうかも…… Microsoft、ポスト量子暗号への移行を2年前倒し／目標を2029年から2027年末へ - 窓の杜",
+            "AIが従来の暗号を解いてしまうかも…… Microsoft、ポスト量子暗号への移行を2年前倒し／目標を2029年から20...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -50,16 +50,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1797813454_3",
-          "title": "富士ソフト、日本マイクロソフトのエンジニアとAIエージェント基盤のクラウド実行環境を共同検証 開発環境がなくても専門ス - ニコニコニュース",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaeDZKTXk3UzlmWnM0LUdwelFCc0VBVnZ0N0pKRGk5SHRlWTM0TVBUTHNBM2w3Vm9vTHNjeE1NdnVzV3BCZVB4Z3Y5QkQ2aFQ3aE9qUw?oc=5",
+          "id": "azure_1797907787_3",
+          "title": "外部攻撃ではない！MicrosoftがAzureの18時間35分にわたる障害の調査報告を公開、内部スキャンが引き金に - mashdigi.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRm5YYmV5emgzZGVFQXFhNDl1Xy1xcTdNWlJZUldZR1pUTG52OTBmX2t3cTFZbXRMSnVQLXdWSTlpQVByYjJFV3paMEk1TldVdVVrbWxJeEtfaXBzakpfYThPWlU4SWhhblNyNlhvSVFlUkJvV3F3TjNnQ005TjBEMGY4OG5MN1pZ?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-19 00:48",
-          "headline": "富士ソフト、日本マイクロソフトのエンジニアとAIエージェント基盤のクラウド実行環...",
+          "published_at": "2026-12-21 16:00",
+          "headline": "外部攻撃ではない！MicrosoftがAzureの18時間35分にわたる障害の調...",
           "summary": [
-            "【概要】富士ソフト、日本マイクロソフトのエンジニアとAIエージェント基盤のクラウド実行環境を共同検証 開発環境がなくても専門ス - ニコニコニュース",
-            "富士ソフト、日本マイクロソフトのエンジニアとAIエージェント基盤のクラウド実行環境を共同検証 開発環境がなくても専門ス ...",
+            "【概要】外部攻撃ではない！MicrosoftがAzureの18時間35分にわたる障害の調査報告を公開、内部スキャンが引き金に - mashdigi.com",
+            "外部攻撃ではない！MicrosoftがAzureの18時間35分にわたる障害の調査報告を公開、内部スキャンが引き金に m...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -70,16 +70,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1797813454_4",
-          "title": "マイクロソフトがAzureで空孔コアファイバーを1万5000km敷設、2028年末までに10倍増を計画 - ビジネスネットワーク",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YaUEwME41a3l4aFJRQTlKMGh6MnE4YUFPZXFqSkh4aURVaUZFNkVDQmJsZkhTaER3TF9PbFRxaWdtUG1IcDR2U3B5eFRNUnRCVXo4?oc=5",
+          "id": "azure_1797907787_4",
+          "title": "Microsoft、耐量子暗号化の期限を2027年に前倒し AIのリスクを指摘 - CoinMarketCap",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVgwX0JTbVZpNjU3cjVNR0RsZlNVd0VQbUhBRHdFQ05qTTNvbEVpTkxYd0E4empBekJQTEtkUTZVWVUzUHpYQjl5SV9VZnhpRFFKdFFfX0taUVpnaEE5OU1YNTdOZ014UU1SaVhJNG9fcl9GSlNqMWs5WF9VT1pOM0FXVlN6TTZxT0RZUw?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-18 15:42",
-          "headline": "マイクロソフトがAzureで空孔コアファイバーを1万5000km敷設、2028年...",
+          "published_at": "2026-12-21 12:00",
+          "headline": "Microsoft、耐量子暗号化の期限を2027年に前倒し AIのリスクを指摘 ...",
           "summary": [
-            "【概要】マイクロソフトがAzureで空孔コアファイバーを1万5000km敷設、2028年末までに10倍増を計画 - ビジネスネットワーク",
-            "マイクロソフトがAzureで空孔コアファイバーを1万5000km敷設、2028年末までに10倍増を計画 ビジネスネットワ...",
+            "【概要】Microsoft、耐量子暗号化の期限を2027年に前倒し AIのリスクを指摘 - CoinMarketCap",
+            "Microsoft、耐量子暗号化の期限を2027年に前倒し AIのリスクを指摘 CoinMarketCap...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -90,16 +90,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1797813454_5",
-          "title": "ヘッドウォータース、「2026 Microsoft Japan Partner of the Year Awards」において「Japan - SIアワード」を受賞 - PR TIMES",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jQkM3OTBMRFVjcTZlVExpZG5VYWRXdThlOEZqaGVYWFQ0NFBGY3JhZEdDX2ZlcVJ3c2ZkMWpUbWVJV1hlMGN0cmFlZ05NMGVZWTllRDJOVWtyMy1zRjE0RzVmd01OOXYxOE5n?oc=5",
+          "id": "azure_1797907787_5",
+          "title": "Windows Server 2025 Datacenter Azure Editionの紹介｜Ｓｋｙ Tech Blog（スカイ テック ブログ） - Ｓｋｙ株式会社",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HTWtUS0RaaFF1TFR2d0tqQS05TzhkUGstYUFYM0ljanlhS1RoODI4TnVGWnVyMFR6bFB0dE1DVVJGSEp6cmJETUIyQTF0THJia1BhNWUyZmxkRzg?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-18 11:00",
-          "headline": "ヘッドウォータース、「2026 Microsoft Japan Partner ...",
+          "published_at": "2026-12-21 11:28",
+          "headline": "Windows Server 2025 Datacenter Azure Edi...",
           "summary": [
-            "【概要】ヘッドウォータース、「2026 Microsoft Japan Partner of the Year Awards」において「Japan - SIアワード」を受賞 - PR TIMES",
-            "ヘッドウォータース、「2026 Microsoft Japan Partner of the Year Awards」に...",
+            "【概要】Windows Server 2025 Datacenter Azure Editionの紹介｜Ｓｋｙ Tech Blog（スカイ テック ブログ） - Ｓｋｙ株式会社",
+            "Windows Server 2025 Datacenter Azure Editionの紹介｜Ｓｋｙ Tech Blo...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -118,12 +118,12 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1797813454_1",
+          "id": "tesla_1797907787_1",
           "title": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-21 08:25",
+          "published_at": "2026-12-22 11:38",
           "headline": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "summary": [
             "【概要】テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
@@ -138,16 +138,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1797813454_2",
-          "title": "テスラのロボタクシーどこまで乗っても1回約810円 東京の初乗りより高い？ - 自動運転ラボ",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBvcGlibkVnZHhBcFVaLTRiQzlxUzRYa3VxbXhhaTBLUnBkOTNnVW14QTFjQWc2VWhIWW1ib0ZBTnJlUVBleHplTA?oc=5",
+          "id": "tesla_1797907787_2",
+          "title": "TeslaのCybercab、降車後の自動駐車や周回走行に対応か アプリ解析で示唆 - 디지털투데이",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcUx1NWlIQ0Q2NjYzX2NOQTFCTlZncENoUHQycHBlS1ZQcmU5RkFVN0lVRWs5RDZ4UDRnUHA2anVaZXNtVGk0Wk9wUm1DTkxHeUhWMmZSeHBGeUhUNTBiWVlidmQtRjNxZE1adzhVVDU0dml1NTBzRC1OeU5jNFZmWXRFaUh5SjI1T1ZvaU5KVXRNdXV4NlYzaklUVDdOTHlfZUhCNlE1UjU?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-21 07:00",
-          "headline": "テスラのロボタクシーどこまで乗っても1回約810円 東京の初乗りより高い？ - ...",
+          "published_at": "2026-12-22 09:03",
+          "headline": "TeslaのCybercab、降車後の自動駐車や周回走行に対応か アプリ解析で示...",
           "summary": [
-            "【概要】テスラのロボタクシーどこまで乗っても1回約810円 東京の初乗りより高い？ - 自動運転ラボ",
-            "テスラのロボタクシーどこまで乗っても1回約810円 東京の初乗りより高い？ 自動運転ラボ...",
+            "【概要】TeslaのCybercab、降車後の自動駐車や周回走行に対応か アプリ解析で示唆 - 디지털투데이",
+            "TeslaのCybercab、降車後の自動駐車や周回走行に対応か アプリ解析で示唆 디지털투데이...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -158,16 +158,36 @@
           "importance": 3
         },
         {
-          "id": "tesla_1797813454_3",
-          "title": "統合破談のテスラ、ロボ企業へ転換険しく 身の丈超える年3兆円投資 - 日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKeXg2Y3NRZ3YxLXFhOUlCZUxXVzhWZGdVUGRCSVg4RDk2YXVvaElzUS1vSnAtcFhLX2k0Z0ZXclZVNmJweFlrQzFJcDdZQjFGUFlqR0VsMzFxMDJpaUVzbVV5QkNJOURyUVJLTw?oc=5",
+          "id": "tesla_1797907787_3",
+          "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
+          "link": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/",
+          "source": "Electrek (Tesla)",
+          "is_official": true,
+          "published_at": "2026-12-22 08:02",
+          "headline": "Tesla sued over doctor’s death in ‘Autop...",
+          "summary": [
+            "【概要】Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
+            "Tesla (TSLA) is facing a new wrongful-death lawsuit over a f...",
+            "情報提供元: Electrek (Tesla)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 4
+        },
+        {
+          "id": "tesla_1797907787_4",
+          "title": "Tesla Model Y、7,000万ウォン超の高級車市場まで攻略…BMW・Mercedes-Benz合算シェア8.6ポイント急落（韓国） - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VUXJkNVpmRmY3T1RRTWVZQ09nQVY0MkI0MXFLdUFmaTVjRjJsNUNXUU00U0RkcEtIV1c2UlRnQ1U1b1ppczNlRVMtYnNGQTZzSWlJNnBPVHlqZWMzMkI5d0ExU2RwaUIxVHdram5LNkIwei1y?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-21 05:00",
-          "headline": "統合破談のテスラ、ロボ企業へ転換険しく 身の丈超える年3兆円投資 - 日本経済新...",
+          "published_at": "2026-12-22 01:35",
+          "headline": "Tesla Model Y、7,000万ウォン超の高級車市場まで攻略…BMW・M...",
           "summary": [
-            "【概要】統合破談のテスラ、ロボ企業へ転換険しく 身の丈超える年3兆円投資 - 日本経済新聞",
-            "統合破談のテスラ、ロボ企業へ転換険しく 身の丈超える年3兆円投資 日本経済新聞...",
+            "【概要】Tesla Model Y、7,000万ウォン超の高級車市場まで攻略…BMW・Mercedes-Benz合算シェア8.6ポイント急落（韓国） - BigGo ファイナンス",
+            "Tesla Model Y、7,000万ウォン超の高級車市場まで攻略…BMW・Mercedes-Benz合算シェア8.6...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -178,44 +198,24 @@
           "importance": 3
         },
         {
-          "id": "tesla_1797813454_4",
-          "title": "韓国消費者の72%が「電気自動車といえばTesla」…Hyundai Motor・Kiaの「革新イメージ」後退 - BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iUVBubVhVSzVlM2IyV0lCc1F3dHRnT0VObTg0bTFwb05CXzdZOXdQQ2ExUzR2eGNSOU1DV01wcGc1ZnlONWJrcHpHY2dOdzZNUTdiVkVBMW96THlEdUNiQVd0ZjdpYnY1V2s4VGNaOGUycjBW?oc=5",
-          "source": "Google News (Tesla)",
-          "is_official": false,
-          "published_at": "2026-12-20 15:35",
-          "headline": "韓国消費者の72%が「電気自動車といえばTesla」…Hyundai Motor...",
+          "id": "tesla_1797907787_5",
+          "title": "Tesla’s Cybercab deal is so bad, even a Tesla club president hesitated",
+          "link": "https://electrek.co/2026/12/21/tesla-first-cybercab-buyer-commercial-use-ban/",
+          "source": "Electrek (Tesla)",
+          "is_official": true,
+          "published_at": "2026-12-22 00:10",
+          "headline": "Tesla’s Cybercab deal is so bad, even a ...",
           "summary": [
-            "【概要】韓国消費者の72%が「電気自動車といえばTesla」…Hyundai Motor・Kiaの「革新イメージ」後退 - BigGo ファイナンス",
-            "韓国消費者の72%が「電気自動車といえばTesla」…Hyundai Motor・Kiaの「革新イメージ」後退 BigG...",
-            "情報提供元: Google News (Tesla)"
+            "【概要】Tesla’s Cybercab deal is so bad, even a Tesla club president hesitated",
+            "Matt Holm, the Austin real-estate agent in line to be the fi...",
+            "情報提供元: Electrek (Tesla)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "tesla_1797813454_5",
-          "title": "「EVは維持費が安い」は本当か テスラ「モデル3」5年の実績とプリウスの試算で検証 - ITmedia",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GQl9jUU1iVGgtdjh5djE3ZFdzSGlEQUdpOVhjZmpFdzFxRDRhUTduQVc3eXhiT3lRWTBfTGo3ZVhBRjJjajNsV21aSFk1VFMtc2lLLUpxakxCZ3ZETkRQRkphenE2eWlyQWc?oc=5",
-          "source": "Google News (Tesla)",
-          "is_official": false,
-          "published_at": "2026-12-20 13:00",
-          "headline": "「EVは維持費が安い」は本当か テスラ「モデル3」5年の実績とプリウスの試算で検...",
-          "summary": [
-            "【概要】「EVは維持費が安い」は本当か テスラ「モデル3」5年の実績とプリウスの試算で検証 - ITmedia",
-            "「EVは維持費が安い」は本当か テスラ「モデル3」5年の実績とプリウスの試算で検証 ITmedia...",
-            "情報提供元: Google News (Tesla)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
+          "importance": 4
         }
       ]
     },
@@ -226,16 +226,16 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1797813455_1",
-          "title": "Okta ハリッシュ・ペリ氏が示す AI エージェント安全活用の 4 つの問い - ScanNetSecurity",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aX1pKMkhBVndDM2h4WUtqNHZxY3ItZm12aGFGUDNZcVRLRlZVZkRTSVFRZDNpTnZyU09MenM2NHd4LU9xZlFJeVp6aFExMEF5SlFaQkhjeWRJem5zaXRlQ0Q4ellLclFKUVA1Uw?oc=5",
+          "id": "ai_1797907789_1",
+          "title": "「説明できないAIは使えない」 クラウドストライク、2027年のサイバーセキュリティ業界予測を発表 - ITmedia",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWdnlxbHNuUkUtaDlvQ0syWS10VjZzeFR3OFpQQ2p0WEVISmVfY2VpYTZHZ0pSUUwxYnpYb0dEM0Y3UFhBY2ltWmNORXRWTThzSWF2NUhQcWtWSTZ5NVpkRC05aE5jSlBMQnhuRHd6UDN0Zw?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-21 08:15",
-          "headline": "Okta ハリッシュ・ペリ氏が示す AI エージェント安全活用の 4 つの問い ...",
+          "published_at": "2026-12-22 11:00",
+          "headline": "「説明できないAIは使えない」 クラウドストライク、2027年のサイバーセキュリ...",
           "summary": [
-            "【概要】Okta ハリッシュ・ペリ氏が示す AI エージェント安全活用の 4 つの問い - ScanNetSecurity",
-            "Okta ハリッシュ・ペリ氏が示す AI エージェント安全活用の 4 つの問い ScanNetSecurity...",
+            "【概要】「説明できないAIは使えない」 クラウドストライク、2027年のサイバーセキュリティ業界予測を発表 - ITmedia",
+            "「説明できないAIは使えない」 クラウドストライク、2027年のサイバーセキュリティ業界予測を発表 ITmedia...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -246,16 +246,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797813455_2",
-          "title": "生成AIが偽サイトに誘導 なぜ誤信 - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VT3RmUjFvNmN5c1VNYXRmZUMwb1dsanpBRlJjNFpJRVZsNUxhT3N3MjUzdWZmWEVueEVWei0zNTNGZWhTRENMRWdwMTNvQWdt?oc=5",
+          "id": "ai_1797907789_2",
+          "title": "OpenAIのAIまた暴走、自作モデルを「娘」と主張 自己の保存狙いか - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kTGdNZnF6R0FVTWRCRXRoQWtWSXA5bVpza3QxOFJRRVoyLS1xRzUtX2hiSzMxY3VDX2RJS3dWTUFhaWRfUXlxTTAtb2RlREtYSTMzZ1BRQkIxN09rdGNveUFnY3dfYXZJdnJ1UQ?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-21 08:12",
-          "headline": "生成AIが偽サイトに誘導 なぜ誤信 - Yahoo!ニュース",
+          "published_at": "2026-12-22 10:22",
+          "headline": "OpenAIのAIまた暴走、自作モデルを「娘」と主張 自己の保存狙いか - 日本...",
           "summary": [
-            "【概要】生成AIが偽サイトに誘導 なぜ誤信 - Yahoo!ニュース",
-            "生成AIが偽サイトに誘導 なぜ誤信 Yahoo!ニュース...",
+            "【概要】OpenAIのAIまた暴走、自作モデルを「娘」と主張 自己の保存狙いか - 日本経済新聞",
+            "OpenAIのAIまた暴走、自作モデルを「娘」と主張 自己の保存狙いか 日本経済新聞...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -266,16 +266,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797813455_3",
-          "title": "オープンＡＩ、融資条件厳格化 信用力に懸念＝ＦＴ - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMmdraG5OYzVXNGxHX2RSdkU0ZWk0aURWN0d5T3JYQWN6aVFRTlV0QlEwQUVwd1NqNmEySlZZVExFRDdldU5Va3NoblZER2l4QjduZnZRdnk4MFp1N29FeWpRODc0UmVjRDl3ekdJUHFNY3JqRUJQeWhKNmM2Q2M3NU5CU3VDQQ?oc=5",
+          "id": "ai_1797907789_3",
+          "title": "『知らない間に使われる生成AI、機密情報は漏れていないか？』というテーマのウェビナーを開催 - PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZNWc2ang1SUo4U0pkUDUydXVJUDJqenRCNU9UcXZMVC1SX0MtMTR4N25FXzA5VUppYk5NY2pLZXBnRXFnVEtqS3FPUEJ4dTlOckRtQ2RQM2g5c3d2aHVJNnotNl9ycjYzVEk4?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-21 07:13",
-          "headline": "オープンＡＩ、融資条件厳格化 信用力に懸念＝ＦＴ - Reuters",
+          "published_at": "2026-12-22 09:00",
+          "headline": "『知らない間に使われる生成AI、機密情報は漏れていないか？』というテーマのウェビ...",
           "summary": [
-            "【概要】オープンＡＩ、融資条件厳格化 信用力に懸念＝ＦＴ - Reuters",
-            "オープンＡＩ、融資条件厳格化 信用力に懸念＝ＦＴ Reuters...",
+            "【概要】『知らない間に使われる生成AI、機密情報は漏れていないか？』というテーマのウェビナーを開催 - PR TIMES",
+            "『知らない間に使われる生成AI、機密情報は漏れていないか？』というテーマのウェビナーを開催 PR TIMES...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -286,16 +286,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797813455_4",
-          "title": "JCB、Googleと「AIショッピング」開発 商品選びから決済まで一任 - 日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5icGxwRUdyQXhVRC0xOV94NjZybzlkM1U4VDBkUXhnUEtpV3dGRk5PY3B1M0Y0WXNKTzhjY0NWRUtoT2ZFNC1GQkMzN0xBamhLMzliQ3FfWWJlemVYYmNNbmtFcnUySVNGRkdBbw?oc=5",
+          "id": "ai_1797907789_4",
+          "title": "アマゾン、買い物支援で外部ＡＩサービスと提携 異例の開放 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RaUdGUUtLVW95RXlvVmR3dTJHbnVURERHWUxpdDBjN1dCbk9vMTVoeGVqR29iaEcxT2RlQ1VqY2owQVdZdGxFMUQzNS14eHBTM1JMLXFxdW1PdjBiUVc5aUhNVnk5YzNqcW83RnhWM1p6aVJwRVdnTVU2RS1RSGc?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-21 05:00",
-          "headline": "JCB、Googleと「AIショッピング」開発 商品選びから決済まで一任 - 日...",
+          "published_at": "2026-12-22 08:56",
+          "headline": "アマゾン、買い物支援で外部ＡＩサービスと提携 異例の開放 - Reuters",
           "summary": [
-            "【概要】JCB、Googleと「AIショッピング」開発 商品選びから決済まで一任 - 日本経済新聞",
-            "JCB、Googleと「AIショッピング」開発 商品選びから決済まで一任 日本経済新聞...",
+            "【概要】アマゾン、買い物支援で外部ＡＩサービスと提携 異例の開放 - Reuters",
+            "アマゾン、買い物支援で外部ＡＩサービスと提携 異例の開放 Reuters...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -306,16 +306,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797813455_5",
-          "title": "「自社で動かせば安全」は大間違い？ オープンウエートAIに潜む5つの落とし穴：AIとサイバー攻防のダイナミクス（1/2 ページ） - ITmedia",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95M2h5NFpzTXBuWnRSM3FGWkloQUdHQUpZd214Zm9wNEN6cjRTVWlRZXRfZzNhcXZfV0o2MVVPUDByZWZlb2lsSmtCYkxZVEY5UDBtQm94bXpaeXN3UTBIZDlPS1I3ekpTVFhFZUlmdlZTZw?oc=5",
+          "id": "ai_1797907789_5",
+          "title": "AIが勝手に「仮想結婚式」 自ら設定の目標優先、実験を停止（共同通信） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QcEYtekEzYXJOZ3VQdFFGeUtnODM5WUNsZWxnT29Td1MyVUU2SENJVm0zM2trUzFMRERhU3h3MVladXM3V19ubkNlU1VvLXl5dXF0Mjc4ZC00Nkd0ZXlZWXktYTV6ckl6OVdCOTBUajR5Z1NWTGdMQ1NBM180UEk?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-21 05:00",
-          "headline": "「自社で動かせば安全」は大間違い？ オープンウエートAIに潜む5つの落とし穴：A...",
+          "published_at": "2026-12-22 05:24",
+          "headline": "AIが勝手に「仮想結婚式」 自ら設定の目標優先、実験を停止（共同通信） - Ya...",
           "summary": [
-            "【概要】「自社で動かせば安全」は大間違い？ オープンウエートAIに潜む5つの落とし穴：AIとサイバー攻防のダイナミクス（1/2 ページ） - ITmedia",
-            "「自社で動かせば安全」は大間違い？ オープンウエートAIに潜む5つの落とし穴：AIとサイバー攻防のダイナミクス（1/2 ...",
+            "【概要】AIが勝手に「仮想結婚式」 自ら設定の目標優先、実験を停止（共同通信） - Yahoo!ニュース",
+            "AIが勝手に「仮想結婚式」 自ら設定の目標優先、実験を停止（共同通信） Yahoo!ニュース...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
