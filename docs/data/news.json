@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年12月23日 10:37",
-  "updated_at_iso": "2026-12-23T10:37:59.007162+09:00",
+  "updated_at": "2026年12月24日 10:44",
+  "updated_at_iso": "2026-12-24T10:44:29.395006+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,7 +10,27 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1797989879_1",
+          "id": "azure_1798076669_1",
+          "title": "Microsoft Azureの大規模障害、原因は自社のセキュリティスキャン 26サービスに影響、解消まで18時間35分 - 合同会社ロケットボーイズ",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRUJUV1RjM0FlWGZab2YyVU80d3k1VDRxUGhPaWtRMEFuWHlWWkxKbFM1Mk1BeEZ0X2gtc3NzejNkSWxiRGdtZG9Gd3REVm8zbExFS0daVlZERkVUajRpYWNBeGlUWGdPZkV4RnJocUpIbW8yUm00cmtjQ2pyS3AtVnp1djBtY2xSa2hsUmdfMkpUa0dNbFMxbUg0TGpWQjNQTmtFbA?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-24 10:00",
+          "headline": "Microsoft Azureの大規模障害、原因は自社のセキュリティスキャン 2...",
+          "summary": [
+            "【概要】Microsoft Azureの大規模障害、原因は自社のセキュリティスキャン 26サービスに影響、解消まで18時間35分 - 合同会社ロケットボーイズ",
+            "Microsoft Azureの大規模障害、原因は自社のセキュリティスキャン 26サービスに影響、解消まで18時間35分...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1798076669_2",
           "title": "MicrosoftがOpenAIの最上位モデル「GPT-Ada」をAzureに追加 — フロンティアモデル競争の最前線で「通常のアプローチが行き詰まった問題」に挑む長期自律エージェント - ai.freelance-job.com",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aWllnN2w5TF9VTHVtLVdHOFFwTnVsdko0ei1MWVZFSklFQ3dDejBFdXRMRFZwZ245ZEh5cU92RmlpWW5ocDZ1V0t0UHI4dTFyZlpzSEtvNmsxWDMyd09Fc2VZTkVBN0M3RFA0b3V3?oc=5",
           "source": "Google News (Azure)",
@@ -30,27 +50,7 @@
           "importance": 3
         },
         {
-          "id": "azure_1797989879_2",
-          "title": "MarvellのLiquidSecurity 2、耐量子暗号2アルゴリズムでNIST認証取得―米政府が暗号移行の加速を要請 - BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5idTNvcEVtTFI5RER5by1MOTE4VWJTS1Z1R014Y2ZJeXU1N2Y2eHA1SVFSNFdudVlRaHI2SHZzeHB1T2ZsRklmYVByekNaa2F6LUstc0dac0RFOVBTRFNNQ2tQVVd1Q3cxY3d4WlhRWjdRaEFu?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-23 01:05",
-          "headline": "MarvellのLiquidSecurity 2、耐量子暗号2アルゴリズムでNI...",
-          "summary": [
-            "【概要】MarvellのLiquidSecurity 2、耐量子暗号2アルゴリズムでNIST認証取得―米政府が暗号移行の加速を要請 - BigGo ファイナンス",
-            "MarvellのLiquidSecurity 2、耐量子暗号2アルゴリズムでNIST認証取得―米政府が暗号移行の加速を要...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1797989879_3",
+          "id": "azure_1798076669_3",
           "title": "Microsoft 365 によるグループテナントの統合と Microsoft 365 E5 セキュリティ機能でセキュリティ・ガバナンスを強化するエクシオグループ - Microsoft",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLUhuYlJIZm9KZXRJNDVBRWZaR243TUs4ZER3bzNRQXpLUEFpY3h2bHRCeWt1elpLREd6S0ZCSXRkUUktQXJTODZYZXZpUUM0dDZyV3BPdnRoVFRPc3ZQbzNpbEZWdm55ZGJSamIxSnJGcE5UdldraDZOTUg1SDJhVTdzVDgxOGRr?oc=5",
           "source": "Google News (Azure)",
@@ -70,7 +70,7 @@
           "importance": 3
         },
         {
-          "id": "azure_1797989879_4",
+          "id": "azure_1798076669_4",
           "title": "AI とともに、働き方を変える。月間利用率 100 ％を実現したソニーマーケティングの Microsoft Copilot 活用 - Microsoft",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSG1WbHAxXzBoUGJyN0tFYWMtMzNsVEhVdDhEaW93bmptUFVuOU1oYmN1ckU5d2o0d0Nfb1ZoVDhvWXZhX0dkY2FyQ0Fnb0g1VUxjeVVZOHd4UXRPWjdRXzJ5MDdJNF9iM0VpcDliVzdyN3hvMXFmMG0wZnRtSWgtZF9ldDM5cUkzaUE?oc=5",
           "source": "Google News (Azure)",
@@ -90,7 +90,7 @@
           "importance": 3
         },
         {
-          "id": "azure_1797989879_5",
+          "id": "azure_1798076669_5",
           "title": "Windows Server 2025 Datacenter Azure Editionの紹介｜Ｓｋｙ Tech Blog（スカイ テック ブログ） - Ｓｋｙ株式会社",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HTWtUS0RaaFF1TFR2d0tqQS05TzhkUGstYUFYM0ljanlhS1RoODI4TnVGWnVyMFR6bFB0dE1DVVJGSEp6cmJETUIyQTF0THJia1BhNWUyZmxkRzg?oc=5",
           "source": "Google News (Azure)",
@@ -118,32 +118,12 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1797989880_1",
-          "title": "US clean energy investment plans blew past 2025’s total in just 9 months",
-          "link": "https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months/",
-          "source": "Electrek (Tesla)",
-          "is_official": true,
-          "published_at": "2026-12-23 09:33",
-          "headline": "US clean energy investment plans blew pa...",
-          "summary": [
-            "【概要】US clean energy investment plans blew past 2025’s total in just 9 months",
-            "US clean energy companies announced 80% more investment in t...",
-            "情報提供元: Electrek (Tesla)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 4
-        },
-        {
-          "id": "tesla_1797989880_2",
+          "id": "tesla_1798076670_1",
           "title": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-23 08:50",
+          "published_at": "2026-12-24 09:29",
           "headline": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "summary": [
             "【概要】テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
@@ -158,16 +138,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1797989880_3",
-          "title": "テスラ、複数のドイツ企業買収に意欲 ヒト型ロボット量産見据え - 日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQR2tmdjFqVUJXMmtuekxnSUpYQU81OWVESXgtMUdpa2x2M0JfTnJqRFY1RU1td2JnSEo4ZktRbXFnRjBGdmt5T2tsZldNWVpQSFAxell3VmpEdzRHUzIyZXpCOTdLZXU4X2RiXw?oc=5",
+          "id": "tesla_1798076670_2",
+          "title": "Tesla、無ハンドル車「Cybercab」を初の個人納車 工場から自宅まで自動運転 - 디지털투데이",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbVRlWktrdmtjLWVNYnByNUpkV3RrQV9DTng3bUVQYVlodXdGNGR3aS15RWhVdFVoaWI2TXlUR1ZrcEFVYTloQXppR0NOby0yc2xDX2R3OXlHUnd4UnlqRTZuVExxdTdhTkp2bDllNWJjOWJGZURJQ29Lb2xiSkN6NUxuRjFvUklkTjdzMENkclZkeUxULVFfRG9HUkZWLTlHeHRndGtBMmtBZGVjRUJtZVhRUVJLb3h1?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-23 05:00",
-          "headline": "テスラ、複数のドイツ企業買収に意欲 ヒト型ロボット量産見据え - 日本経済新聞",
+          "published_at": "2026-12-24 08:53",
+          "headline": "Tesla、無ハンドル車「Cybercab」を初の個人納車 工場から自宅まで自動...",
           "summary": [
-            "【概要】テスラ、複数のドイツ企業買収に意欲 ヒト型ロボット量産見据え - 日本経済新聞",
-            "テスラ、複数のドイツ企業買収に意欲 ヒト型ロボット量産見据え 日本経済新聞...",
+            "【概要】Tesla、無ハンドル車「Cybercab」を初の個人納車 工場から自宅まで自動運転 - 디지털투데이",
+            "Tesla、無ハンドル車「Cybercab」を初の個人納車 工場から自宅まで自動運転 디지털투데이...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -178,16 +158,56 @@
           "importance": 3
         },
         {
-          "id": "tesla_1797989880_4",
-          "title": "2026 in EVs: the year the US gave up while the world went electric",
-          "link": "https://electrek.co/2026/12/22/2026-ev-year-us-gave-up/",
+          "id": "tesla_1798076670_3",
+          "title": "Teslaの乾式正極開発が難航…K-バッテリーの湿式電極受注の機会開けるか - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vWDQyd3pPOHVXNWo4VFlGbVBINVR1ZUQ0NEV2OE1WSzNXRzNlc1ZFd2toTlhDRHgyX0dQNXNQaE81aGt5c2YwUm9seWhodWlDM3pST3QyQUZhVG4tSWY4Mk9wWld4Rm9ncVlTNURVZ3pjQlp3?oc=5",
+          "source": "Google News (Tesla)",
+          "is_official": false,
+          "published_at": "2026-12-24 06:55",
+          "headline": "Teslaの乾式正極開発が難航…K-バッテリーの湿式電極受注の機会開けるか - ...",
+          "summary": [
+            "【概要】Teslaの乾式正極開発が難航…K-バッテリーの湿式電極受注の機会開けるか - BigGo ファイナンス",
+            "Teslaの乾式正極開発が難航…K-バッテリーの湿式電極受注の機会開けるか BigGo ファイナンス...",
+            "情報提供元: Google News (Tesla)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "tesla_1798076670_4",
+          "title": "テスラ、「サイバーキャブ」を個人顧客に初納車 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTGl5dElmZVlxN3A4WXlLVjRYX1laTGFhOWJEX2RHMVFsQUFEaFoyREg3cVpRbUptdWdCMWxyQlRTTms0LUJhckVNUml6UVJRUHlHTDRfNndtajFSeVJucWFWVjNkNlhvN2tyaldWbWh3UlpxSmg5aGNWQVFEQm9yanBubFN6S2c?oc=5",
+          "source": "Google News (Tesla)",
+          "is_official": false,
+          "published_at": "2026-12-24 05:55",
+          "headline": "テスラ、「サイバーキャブ」を個人顧客に初納車 - Reuters",
+          "summary": [
+            "【概要】テスラ、「サイバーキャブ」を個人顧客に初納車 - Reuters",
+            "テスラ、「サイバーキャブ」を個人顧客に初納車 Reuters...",
+            "情報提供元: Google News (Tesla)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "tesla_1798076670_5",
+          "title": "Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt",
+          "link": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
           "source": "Electrek (Tesla)",
           "is_official": true,
-          "published_at": "2026-12-23 01:35",
-          "headline": "2026 in EVs: the year the US gave up whi...",
+          "published_at": "2026-12-24 03:42",
+          "headline": "Tesla Cybercab ‘delivers itself’ to firs...",
           "summary": [
-            "【概要】2026 in EVs: the year the US gave up while the world went electric",
-            "The US gave up on electric cars in 2026. Battery-electric ve...",
+            "【概要】Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt",
+            "Tesla delivered its first Cybercab to a private customer in ...",
             "情報提供元: Electrek (Tesla)"
           ],
           "key_points": [
@@ -196,26 +216,6 @@
           ],
           "badge": "注目",
           "importance": 4
-        },
-        {
-          "id": "tesla_1797989880_5",
-          "title": "【第5回】3COINSの「スマホ用サブモニター」をテスラのバッテリー温度計にしてみた - Touch Lab",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5OVA1cF9tSjMzaDdQbWlKdGROWTlDelp1MHQyT2RFVnE3NTI4c0dYTXZKOXVmZ0xTNEpqWGxzZkh1aVU2TVBQcEY0bWtGcm1jRVA5QzduYUFuWkVpS0FGa3ZKejM0aUxYYlloekNNeDk1TmlvYUVIYmVDNFd5UQ?oc=5",
-          "source": "Google News (Tesla)",
-          "is_official": false,
-          "published_at": "2026-12-22 21:21",
-          "headline": "【第5回】3COINSの「スマホ用サブモニター」をテスラのバッテリー温度計にして...",
-          "summary": [
-            "【概要】【第5回】3COINSの「スマホ用サブモニター」をテスラのバッテリー温度計にしてみた - Touch Lab",
-            "【第5回】3COINSの「スマホ用サブモニター」をテスラのバッテリー温度計にしてみた Touch Lab...",
-            "情報提供元: Google News (Tesla)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
         }
       ]
     },
@@ -226,16 +226,16 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1797989881_1",
-          "title": "AI時代のデータ基盤に求められる要件とは？博報堂「生活者DATA PLATFORM」構想の最新展開【MarkeZine Day 2026 Autumn 登壇レポート】｜The H Magazine - www.hakuhodo.co.jp",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Fb3h1X3NtZTE2ZjB0ckRaNmpXLTBtX3pVUHJ2eHZGbEJ0eXZwU0lDQ0JJbkRvOWc4SW1DbllPbDNuRk1UTWNDV1JYUUNjWHBvUTAwMWN3?oc=5",
+          "id": "ai_1798076671_1",
+          "title": "第９弾は最新AIを紹介！柴田英嗣＆森田哲矢そっくりの“AIアバター”が登場！？都市伝説専門家が厳選する、超アツい都市伝説ランキングも！ - フジテレビ",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NNjloY1FPRzl1bEh0aGZsUnlNa0VmZS02ZGE3S1B2NGNmaHN5UTNEc0J4b0Y3TU1qb0syYVYtY0xwYVRndXlDMFZieGNCQTlXZENzZEVLRkJBUG5aRHpr?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-23 10:02",
-          "headline": "AI時代のデータ基盤に求められる要件とは？博報堂「生活者DATA PLATFOR...",
+          "published_at": "2026-12-24 10:26",
+          "headline": "第９弾は最新AIを紹介！柴田英嗣＆森田哲矢そっくりの“AIアバター”が登場！？都...",
           "summary": [
-            "【概要】AI時代のデータ基盤に求められる要件とは？博報堂「生活者DATA PLATFORM」構想の最新展開【MarkeZine Day 2026 Autumn 登壇レポート】｜The H Magazine - www.hakuhodo.co.jp",
-            "AI時代のデータ基盤に求められる要件とは？博報堂「生活者DATA PLATFORM」構想の最新展開【MarkeZine ...",
+            "【概要】第９弾は最新AIを紹介！柴田英嗣＆森田哲矢そっくりの“AIアバター”が登場！？都市伝説専門家が厳選する、超アツい都市伝説ランキングも！ - フジテレビ",
+            "第９弾は最新AIを紹介！柴田英嗣＆森田哲矢そっくりの“AIアバター”が登場！？都市伝説専門家が厳選する、超アツい都市伝説...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -246,16 +246,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797989881_2",
-          "title": "第3回 AIで「稼ぐ」をつくる - 株式会社NTTデータ経営研究所",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GeDlUNlczOWN3eWdXV2FwWXRIMTI0UXNCRXpRQUg3X1JLUlA0cEhpX1VCbGs3enJVVWt3aVZrcDA3Q1Q2eEJDSURxSWdwQkRSTW8xeTZTMndGbDNhOGFldDZZOGV3bkFsQzR3bkVvdw?oc=5",
+          "id": "ai_1798076671_2",
+          "title": "メルカリ: Google Cloud の AI 開発・運用基盤と TPU の活用で、全社的な組織と業務の AI-Native 化を加速 - Google Cloud",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd1dSOUdTZEFIY2RoUTllUHlia3o5ekxsOHdWOEhmalJfQXN0VzF4cFJJNGpoc2RnTnhmSm1iWHJrQzhIRmR6cDI5NXRwMHdqam5EeVd0YUZiUWUzQWMybTlZTGp6VHZjZW1oN28wZHVRLWpuckNwM0tPdEsycThWZUtVWkMxTjVYallTTl9EbmhXNG1na3oxNG1ENEZQbjVzYWdnYl9lUl9KVmZseXJPNTJYQWJIUXJ1U2M1Nk5CRVR1S2pvaVRF?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-23 10:00",
-          "headline": "第3回 AIで「稼ぐ」をつくる - 株式会社NTTデータ経営研究所",
+          "published_at": "2026-12-24 10:02",
+          "headline": "メルカリ: Google Cloud の AI 開発・運用基盤と TPU の活用...",
           "summary": [
-            "【概要】第3回 AIで「稼ぐ」をつくる - 株式会社NTTデータ経営研究所",
-            "第3回 AIで「稼ぐ」をつくる 株式会社NTTデータ経営研究所...",
+            "【概要】メルカリ: Google Cloud の AI 開発・運用基盤と TPU の活用で、全社的な組織と業務の AI-Native 化を加速 - Google Cloud",
+            "メルカリ: Google Cloud の AI 開発・運用基盤と TPU の活用で、全社的な組織と業務の AI-Nati...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -266,16 +266,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797989881_3",
-          "title": "アンソロピックのＡＩ、想定よりも多くのうそと不正実行＝非営利団体報告書 - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZT3BqZXhhQVhzcWc1T09qRlNqbXJ4elUzVVpVeWt1NzV0WlN3VnBMTEV2azdfNHdUOGd4SUx6dlc5b0JNRk9SajFvakVONlY2YmY4TFd6bjFxcjRUQ3VPdzg3NkhLZnoyV1RldkxFNzBYbmtQLVpzcjZJSHBGZHc?oc=5",
+          "id": "ai_1798076671_3",
+          "title": "自動運転領域における保険業務への「Infrinia AI Cloud OS」の活用 - ソフトバンク",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83bk13Zm9wOG5HSlpzeEZBYlV1VmdxLUNEZmdaaWJFckJZMDIyVVhOeC1LQ1R3R29CVkQ0Z2pVMXBtX2g1ME50bm9idnYtQ1dCWlJpeVJ5X3V5cGtTc2NoVDRaQXpEcG5vS1lhVA?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-23 07:44",
-          "headline": "アンソロピックのＡＩ、想定よりも多くのうそと不正実行＝非営利団体報告書 - Re...",
+          "published_at": "2026-12-24 08:24",
+          "headline": "自動運転領域における保険業務への「Infrinia AI Cloud OS」の活...",
           "summary": [
-            "【概要】アンソロピックのＡＩ、想定よりも多くのうそと不正実行＝非営利団体報告書 - Reuters",
-            "アンソロピックのＡＩ、想定よりも多くのうそと不正実行＝非営利団体報告書 Reuters...",
+            "【概要】自動運転領域における保険業務への「Infrinia AI Cloud OS」の活用 - ソフトバンク",
+            "自動運転領域における保険業務への「Infrinia AI Cloud OS」の活用 ソフトバンク...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -286,16 +286,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797989881_4",
-          "title": "AIが「自ら進化」、開発で人間不要に 2027年夏にアンソロピック計画 - 日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BekUyaGYzVElsazBZS0RtYkJsaXZQZFBrQktyZS1xencxWTd0VW83c0RGZV9QVDl4UmZTYlpBeTdZVVl2Tm5tdExGYlN1bldacFlESk5aeXZxUkswV3VQTlJZTzBkTWM1dWdnSw?oc=5",
+          "id": "ai_1798076671_4",
+          "title": "94％が「AI製コード信頼できない」 重要システムに投入前に考えたい品質・安全を確保する“お約束”：検証が厳し過ぎる - ITmedia",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SNlFuMXM3ck1uNHg2S2lVa0hiVlBOZkw1dzZBZkhFdFRCaTM3SW9YbExPbkEteGQtVDBWRnhhUWlEZjlSTlNyRDZ3bjFZVzJ3bXc0alNlUGZOMmg4TTZrYTZKWnNYZWJDWTFDWmpBbUNjZw?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-23 06:20",
-          "headline": "AIが「自ら進化」、開発で人間不要に 2027年夏にアンソロピック計画 - 日本...",
+          "published_at": "2026-12-24 07:45",
+          "headline": "94％が「AI製コード信頼できない」 重要システムに投入前に考えたい品質・安全を...",
           "summary": [
-            "【概要】AIが「自ら進化」、開発で人間不要に 2027年夏にアンソロピック計画 - 日本経済新聞",
-            "AIが「自ら進化」、開発で人間不要に 2027年夏にアンソロピック計画 日本経済新聞...",
+            "【概要】94％が「AI製コード信頼できない」 重要システムに投入前に考えたい品質・安全を確保する“お約束”：検証が厳し過ぎる - ITmedia",
+            "94％が「AI製コード信頼できない」 重要システムに投入前に考えたい品質・安全を確保する“お約束”：検証が厳し過ぎる I...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -306,16 +306,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1797989881_5",
-          "title": "そのAIエージェント本番投入ちょっと待った 管理ツール導入率はわずか2％、そのままでいいの？：野放しAIのリスク - ITmedia",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rdEp6eE9PdlhTU0xuYno5OXk4MmM2eDh4Tkltc1FuVEE2dkxjZG1yUHdHVFZ6cUFnNC1odGhITUNCUWs4dTNMUHpSY29odkljZXZaMTJ1Wl9iVlJncFJtUzRfbTAwUEZ5WjhuNzgyLXhRdw?oc=5",
+          "id": "ai_1798076671_5",
+          "title": "【補助金】デジタル化・AI導入補助金2026の「スマートレジ類型」「POSレジ類型」の公募要領を公開 | 経済産業省 中小企業庁 - 中小企業庁 ミラサポplus",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFWWR4ZXRzajFCU0ZWSmVWclF0eWtyYkRKUGJuRmpVYmxyV0pHa0k2V3BDRWlOd01XZ1h2RkRPbm5MX0JBRk14WXI3Q2pWeTNOa05EUjBmeVY?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-23 05:00",
-          "headline": "そのAIエージェント本番投入ちょっと待った 管理ツール導入率はわずか2％、そのま...",
+          "published_at": "2026-12-24 06:50",
+          "headline": "【補助金】デジタル化・AI導入補助金2026の「スマートレジ類型」「POSレジ類...",
           "summary": [
-            "【概要】そのAIエージェント本番投入ちょっと待った 管理ツール導入率はわずか2％、そのままでいいの？：野放しAIのリスク - ITmedia",
-            "そのAIエージェント本番投入ちょっと待った 管理ツール導入率はわずか2％、そのままでいいの？：野放しAIのリスク ITm...",
+            "【概要】【補助金】デジタル化・AI導入補助金2026の「スマートレジ類型」「POSレジ類型」の公募要領を公開 | 経済産業省 中小企業庁 - 中小企業庁 ミラサポplus",
+            "【補助金】デジタル化・AI導入補助金2026の「スマートレジ類型」「POSレジ類型」の公募要領を公開 | 経済産業省 中...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
