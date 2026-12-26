@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年12月25日 10:38",
-  "updated_at_iso": "2026-12-25T10:38:17.079510+09:00",
+  "updated_at": "2026年12月26日 10:31",
+  "updated_at_iso": "2026-12-26T10:31:47.416359+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,16 +10,16 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1798162697_1",
-          "title": "AZPower、企業専用マルチAIエージェント基盤「azIQ」を提供開始 - ニコニコニュース",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IUUROSUI5eEJiU3MwYnBNdzMwMEpuRHpkemlzY0JucGhicHFtT3BvaGE2THNJclVUblBqbGRJQXZEZkxDWTBzRU9hQ1k2VTFjc3lvT3hZWEdOY2U0MVNRUGYzamVDUi1vV3VUdEU5Nlc2NlNmM0E?oc=5",
+          "id": "azure_1798248707_1",
+          "title": "AIGYM、Microsoft for Startupsに採択。10万米ドルのクラウドクレジット支援を獲得 - ニコニコニュース",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pUDZZSHZrdmRSU1hLREFuSk52eW9EOGZDVk5LOE9xRjViWGlTMml2Y0FoTUlrS0lTaUVsZm1RTkw3X2ltZ2lnUWFLWTd2SVJHdkxwQw?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-24 23:48",
-          "headline": "AZPower、企業専用マルチAIエージェント基盤「azIQ」を提供開始 - ニ...",
+          "published_at": "2026-12-25 00:30",
+          "headline": "AIGYM、Microsoft for Startupsに採択。10万米ドルのク...",
           "summary": [
-            "【概要】AZPower、企業専用マルチAIエージェント基盤「azIQ」を提供開始 - ニコニコニュース",
-            "AZPower、企業専用マルチAIエージェント基盤「azIQ」を提供開始 ニコニコニュース...",
+            "【概要】AIGYM、Microsoft for Startupsに採択。10万米ドルのクラウドクレジット支援を獲得 - ニコニコニュース",
+            "AIGYM、Microsoft for Startupsに採択。10万米ドルのクラウドクレジット支援を獲得 ニコニコニュ...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -30,7 +30,47 @@
           "importance": 3
         },
         {
-          "id": "azure_1798162697_2",
+          "id": "azure_1798248707_2",
+          "title": "2026.12.25 ヘッドウォータース、「すきやねん Azure!! #45」に登壇します～AI-OCRの精度を左右する「撮影条件の判定」を - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcXptUVMtNERRMm5ZQzFYZUU1ZlQ1bmtLNm5VRk1QVmtGR3FPWnE0UGl4dkp1Slpuc2dPWUVBSEoyZ3dmREF0QlFxeTdGVXFUWFdEZ01fcGZOanZzNmFtd0VwbS1RRXhxUnZNcWpDanpsVmhjbEpkZ2FqaXFKOW0zRkgyOUhvUmc2Vy1WaWROUFdkTy1hU2dDUnIyN3hFRl8ydnVqUy10UnY?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-25 00:00",
+          "headline": "2026.12.25 ヘッドウォータース、「すきやねん Azure!! #45」...",
+          "summary": [
+            "【概要】2026.12.25 ヘッドウォータース、「すきやねん Azure!! #45」に登壇します～AI-OCRの精度を左右する「撮影条件の判定」を - Moomoo",
+            "2026.12.25 ヘッドウォータース、「すきやねん Azure!! #45」に登壇します～AI-OCRの精度を左右す...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1798248707_3",
+          "title": "大手企業からAzureの記録360万件が盗まれたとの疑惑 - eSecurity Planet",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUXhSUUU5S25GSjdHN2lOTzF5NnRFbDlac3RxUzNnNUp0QVNkRVdlZjJmbUtQYVAzTmpGbGJrcllJNGp6Y2FweGNSQ0wwV0l5c3p5aWNZVmtZMm1lLW5ubVZSQ0JJNmdrX0FfbWJoR3k4aG85eFpKZ2JHdURCdGtnRTcxM0gyLUNtOV9pc0p4SWx1OVg1UUR2QzhINUx2enoxSHFuNllwYVdrdDd0WlIw?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-24 17:00",
+          "headline": "大手企業からAzureの記録360万件が盗まれたとの疑惑 - eSecurity...",
+          "summary": [
+            "【概要】大手企業からAzureの記録360万件が盗まれたとの疑惑 - eSecurity Planet",
+            "大手企業からAzureの記録360万件が盗まれたとの疑惑 eSecurity Planet...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1798248707_4",
           "title": "Microsoft Azureの大規模障害、原因は自社のセキュリティスキャン 26サービスに影響、解消まで18時間35分 - 合同会社ロケットボーイズ",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRUJUV1RjM0FlWGZab2YyVU80d3k1VDRxUGhPaWtRMEFuWHlWWkxKbFM1Mk1BeEZ0X2gtc3NzejNkSWxiRGdtZG9Gd3REVm8zbExFS0daVlZERkVUajRpYWNBeGlUWGdPZkV4RnJocUpIbW8yUm00cmtjQ2pyS3AtVnp1djBtY2xSa2hsUmdfMkpUa0dNbFMxbUg0TGpWQjNQTmtFbA?oc=5",
           "source": "Google News (Azure)",
@@ -50,56 +90,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1798162697_3",
-          "title": "MicrosoftがOpenAIの最上位モデル「GPT-Ada」をAzureに追加 — フロンティアモデル競争の最前線で「通常のアプローチが行き詰まった問題」に挑む長期自律エージェント - ai.freelance-job.com",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aWllnN2w5TF9VTHVtLVdHOFFwTnVsdko0ei1MWVZFSklFQ3dDejBFdXRMRFZwZ245ZEh5cU92RmlpWW5ocDZ1V0t0UHI4dTFyZlpzSEtvNmsxWDMyd09Fc2VZTkVBN0M3RFA0b3V3?oc=5",
+          "id": "azure_1798248707_5",
+          "title": "CAFではじめるAzureクラウド導入 - 日経クロステック",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUFJvS3B6WG0wSUJwb295Wl81dWRwZFF0RkJFZmdQRlpJbUlyNERLY1hEUEw2YnhZZ2pDeW5fcm9maU5aYUNuYWVJRTZGWGVJcU9USDV2aGY5VjFIWFp6c1hTLXdxLW1RRVFSM1B2OWJVdVk1cjJUVzN4WUdBR19SeU5BeE1WeVRUeWV0dl9Ga0Nhek1HQk1wRmNYUEx3aVpyRVZlMGRQR1F6a0RSaWVZU3dpX09BNS16OGRCQ3pqUDN6U1VTa04wSko3Yk04STA?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-23 08:36",
-          "headline": "MicrosoftがOpenAIの最上位モデル「GPT-Ada」をAzureに追...",
+          "published_at": "2026-12-23 22:28",
+          "headline": "CAFではじめるAzureクラウド導入 - 日経クロステック",
           "summary": [
-            "【概要】MicrosoftがOpenAIの最上位モデル「GPT-Ada」をAzureに追加 — フロンティアモデル競争の最前線で「通常のアプローチが行き詰まった問題」に挑む長期自律エージェント - ai.freelance-job.com",
-            "MicrosoftがOpenAIの最上位モデル「GPT-Ada」をAzureに追加 — フロンティアモデル競争の最前線で...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1798162697_4",
-          "title": "Microsoft 365 によるグループテナントの統合と Microsoft 365 E5 セキュリティ機能でセキュリティ・ガバナンスを強化するエクシオグループ - Microsoft",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLUhuYlJIZm9KZXRJNDVBRWZaR243TUs4ZER3bzNRQXpLUEFpY3h2bHRCeWt1elpLREd6S0ZCSXRkUUktQXJTODZYZXZpUUM0dDZyV3BPdnRoVFRPc3ZQbzNpbEZWdm55ZGJSamIxSnJGcE5UdldraDZOTUg1SDJhVTdzVDgxOGRr?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-22 16:59",
-          "headline": "Microsoft 365 によるグループテナントの統合と Microsoft ...",
-          "summary": [
-            "【概要】Microsoft 365 によるグループテナントの統合と Microsoft 365 E5 セキュリティ機能でセキュリティ・ガバナンスを強化するエクシオグループ - Microsoft",
-            "Microsoft 365 によるグループテナントの統合と Microsoft 365 E5 セキュリティ機能でセキュリ...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1798162697_5",
-          "title": "AI とともに、働き方を変える。月間利用率 100 ％を実現したソニーマーケティングの Microsoft Copilot 活用 - Microsoft",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSG1WbHAxXzBoUGJyN0tFYWMtMzNsVEhVdDhEaW93bmptUFVuOU1oYmN1ckU5d2o0d0Nfb1ZoVDhvWXZhX0dkY2FyQ0Fnb0g1VUxjeVVZOHd4UXRPWjdRXzJ5MDdJNF9iM0VpcDliVzdyN3hvMXFmMG0wZnRtSWgtZF9ldDM5cUkzaUE?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-22 15:03",
-          "headline": "AI とともに、働き方を変える。月間利用率 100 ％を実現したソニーマーケティ...",
-          "summary": [
-            "【概要】AI とともに、働き方を変える。月間利用率 100 ％を実現したソニーマーケティングの Microsoft Copilot 活用 - Microsoft",
-            "AI とともに、働き方を変える。月間利用率 100 ％を実現したソニーマーケティングの Microsoft Copilo...",
+            "【概要】CAFではじめるAzureクラウド導入 - 日経クロステック",
+            "CAFではじめるAzureクラウド導入 日経クロステック...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -118,12 +118,32 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1798162698_1",
+          "id": "tesla_1798248708_1",
+          "title": "【TESLA専用設計】目立たないのにオシャレで機能的！JOWUAの充電スマホマウントを徹底レビュー (2026年12月26日掲載) - ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOcDliT1dkQUNIVndSdG5VeDR6V1JXN0VaRGcwMUk2YmMzcWlmZy1qTFlOTkg3U0FrS2ZDaXNaRnRuSlBoYnBucHVXR3EzV3RGTVFFdHV0bTg5b2pCeEMyRmc0d1p1Y0pFcHlhYnBDQWNVa0hoYlM4UFBn?oc=5",
+          "source": "Google News (Tesla)",
+          "is_official": false,
+          "published_at": "2026-12-26 09:47",
+          "headline": "【TESLA専用設計】目立たないのにオシャレで機能的！JOWUAの充電スマホマウ...",
+          "summary": [
+            "【概要】【TESLA専用設計】目立たないのにオシャレで機能的！JOWUAの充電スマホマウントを徹底レビュー (2026年12月26日掲載) - ライブドアニュース",
+            "【TESLA専用設計】目立たないのにオシャレで機能的！JOWUAの充電スマホマウントを徹底レビュー (2026年12月2...",
+            "情報提供元: Google News (Tesla)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "tesla_1798248708_2",
           "title": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-25 09:08",
+          "published_at": "2026-12-26 09:22",
           "headline": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "summary": [
             "【概要】テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
@@ -138,16 +158,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798162698_2",
-          "title": "かつての日本はテスラと同じだった――日本のモノづくり現場に必要なSDx変革とは：EdgeTech+ 2026（2/3 ページ） - MONOist",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpRzZPdDE5RC1YZGxqMDNiU3NPSDBJVnJzTmYyMTV6T1F6LVZaaVdRNGhKZ2lzNDRjNmw3RWdjNVpLX0NCOU9jQS1tSEUxUHByNWkxV1plWjlOWjNUby1tZ3g0dTdjUE5IX29SeHJ4cmRYUQ?oc=5",
+          "id": "tesla_1798248708_3",
+          "title": "米電気自動車のテスラ、神戸・ポーアイに整備拠点新設 関西で2カ所目|経済ニュース - 神戸新聞",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15QTVSV1lhMnBwUnZHUzYteVE3c1JWdEtQQjFvbzVmcURjeGpFaWlMWE9YVmxXS3BMN2UtdXFiS1g2WlNHcHd2Z05XbVJ1a0ZCS0lFbEJXempkTng0VDJIV09RaXdmT19NM29FRDU2MA?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-25 07:00",
-          "headline": "かつての日本はテスラと同じだった――日本のモノづくり現場に必要なSDx変革とは：...",
+          "published_at": "2026-12-26 05:10",
+          "headline": "米電気自動車のテスラ、神戸・ポーアイに整備拠点新設 関西で2カ所目|経済ニュース...",
           "summary": [
-            "【概要】かつての日本はテスラと同じだった――日本のモノづくり現場に必要なSDx変革とは：EdgeTech+ 2026（2/3 ページ） - MONOist",
-            "かつての日本はテスラと同じだった――日本のモノづくり現場に必要なSDx変革とは：EdgeTech+ 2026（2/3 ペ...",
+            "【概要】米電気自動車のテスラ、神戸・ポーアイに整備拠点新設 関西で2カ所目|経済ニュース - 神戸新聞",
+            "米電気自動車のテスラ、神戸・ポーアイに整備拠点新設 関西で2カ所目|経済ニュース 神戸新聞...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -158,16 +178,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798162698_3",
-          "title": "自動運転、テスラ式でも「インドと大阪」はお手上げか - 自動運転ラボ",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9faWRMWlVEWS0zaGxWZGJleGQ2NlNUQ3kzWnkwNldXaUZ3T1ZZZDNpUkJwcDRYeWZoVTM2aFdwSnZCdVJnMlpVeQ?oc=5",
+          "id": "tesla_1798248708_4",
+          "title": "【隠し機能】テスラの配線図がクリスマス仕様に〜「サービスモード」にイースターエッグ - Touch Lab",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiV3o2bC0tN2M1NU9SYWtVWkNnRER2QnZUa2VnbDk3RTBPN2xHZ25ZdVJiZ3h1N01NQWZQMmx2ZVA3SjIxQ1BTQkJxUG56eFMwbVZHVzJxV1hzUVVWYk5FWU9DeUN1MjVjYWFUbjNqZG45UQ?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-25 06:40",
-          "headline": "自動運転、テスラ式でも「インドと大阪」はお手上げか - 自動運転ラボ",
+          "published_at": "2026-12-25 20:56",
+          "headline": "【隠し機能】テスラの配線図がクリスマス仕様に〜「サービスモード」にイースターエッ...",
           "summary": [
-            "【概要】自動運転、テスラ式でも「インドと大阪」はお手上げか - 自動運転ラボ",
-            "自動運転、テスラ式でも「インドと大阪」はお手上げか 自動運転ラボ...",
+            "【概要】【隠し機能】テスラの配線図がクリスマス仕様に〜「サービスモード」にイースターエッグ - Touch Lab",
+            "【隠し機能】テスラの配線図がクリスマス仕様に〜「サービスモード」にイースターエッグ Touch Lab...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -178,36 +198,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798162698_4",
-          "title": "テスラの自動運転｢サイバーキャブ｣、個人に初納車 利用場所は限定か - 日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTm1oSFREM3RiN01iT0ZQZUV3d05nd2ZFNUQ0Y1JWZzlGaVdYSFdfOTRKNmdLYmZpLU04dXMzLUpxTnJIS0twYmJLeVc0Yk14YkNHRmxWN3dpc0dpel9CR2NMbHpHYndWc29RMQ?oc=5",
+          "id": "tesla_1798248708_5",
+          "title": "『TESLA FAN BOOK テスラ スーパーチャージャー巡礼』 - EVcafe",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jVENwbGZyRHJxRFpBWlcwTjE2UWU1NjBUeGk2YW1hTEl3MDZvRk9GOVNqZEhBUFVldjhOM2hINkIxcjhkcWRsbHRWZFRreHBmNXdqTktUb1ozU1RPT0E?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-25 02:15",
-          "headline": "テスラの自動運転｢サイバーキャブ｣、個人に初納車 利用場所は限定か - 日本経済...",
+          "published_at": "2026-12-25 12:39",
+          "headline": "『TESLA FAN BOOK テスラ スーパーチャージャー巡礼』 - EVca...",
           "summary": [
-            "【概要】テスラの自動運転｢サイバーキャブ｣、個人に初納車 利用場所は限定か - 日本経済新聞",
-            "テスラの自動運転｢サイバーキャブ｣、個人に初納車 利用場所は限定か 日本経済新聞...",
-            "情報提供元: Google News (Tesla)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "tesla_1798162698_5",
-          "title": "ロボタクシーの採算はまだ合わず：テスラ、Waymo、ウーバーが拡大する中、研究者は利益化は数年先と見る - BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiQmZaeDk1Q2plMV9fZEFQWnh6Q041NFEyaTM2eXUxY3ByemtlYmd0V21TVnZ5UmJlQkVlYk9kU0tfSEs3MTc4YUZqekVjSHFVYnZjekNyWDNhVmNEb2d6Q3ZVakwzcmprbG9GNlBVcmhtUjBm?oc=5",
-          "source": "Google News (Tesla)",
-          "is_official": false,
-          "published_at": "2026-12-25 02:07",
-          "headline": "ロボタクシーの採算はまだ合わず：テスラ、Waymo、ウーバーが拡大する中、研究者...",
-          "summary": [
-            "【概要】ロボタクシーの採算はまだ合わず：テスラ、Waymo、ウーバーが拡大する中、研究者は利益化は数年先と見る - BigGo ファイナンス",
-            "ロボタクシーの採算はまだ合わず：テスラ、Waymo、ウーバーが拡大する中、研究者は利益化は数年先と見る BigGo ファ...",
+            "【概要】『TESLA FAN BOOK テスラ スーパーチャージャー巡礼』 - EVcafe",
+            "『TESLA FAN BOOK テスラ スーパーチャージャー巡礼』 EVcafe...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -226,16 +226,16 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1798162699_1",
-          "title": "防衛分野で、AIにできることを形にする：Sakana AI、Applied Research Engineer インタビュー - Sakana AI",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiNmJLZm0zZjJDVUNYQXlhMjRlemNwUjdVXzF0WTZFQnpzZFZGeVNpdGgzSXAxRGtUOFZSWFJoV3l6TFBlZVYtTV9CalVVVG9heC1JZzNraUI?oc=5",
+          "id": "ai_1798248709_1",
+          "title": "海外AI規制ウォッチ：AIが事故を起こしたら、誰に知らせ、誰が止める？米国の法律と法案から考える｜チームみらい【公式】 - note",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tTzBwdkFkWEZMcFZkdHNHTjA4dHVDbmJaOURYZWRUQzktMGlrMUFWOS1DZHZDaVhQMU1MakdlY0FJQ3kwaUZqdmNHVnlPeUotazVNX3BCdGhQQQ?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-25 10:34",
-          "headline": "防衛分野で、AIにできることを形にする：Sakana AI、Applied Re...",
+          "published_at": "2026-12-26 10:04",
+          "headline": "海外AI規制ウォッチ：AIが事故を起こしたら、誰に知らせ、誰が止める？米国の法律...",
           "summary": [
-            "【概要】防衛分野で、AIにできることを形にする：Sakana AI、Applied Research Engineer インタビュー - Sakana AI",
-            "防衛分野で、AIにできることを形にする：Sakana AI、Applied Research Engineer インタビ...",
+            "【概要】海外AI規制ウォッチ：AIが事故を起こしたら、誰に知らせ、誰が止める？米国の法律と法案から考える｜チームみらい【公式】 - note",
+            "海外AI規制ウォッチ：AIが事故を起こしたら、誰に知らせ、誰が止める？米国の法律と法案から考える｜チームみらい【公式】 ...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -246,16 +246,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798162699_2",
-          "title": "AI時代の持続可能な観光地経営 - 株式会社NTTデータ経営研究所",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GWnNKUEtIVjJ0aWxUeld5Uk91UFZ2WThEYTRzOWhnOHhhRWE2MXNKc2gyd3FiX2oyclhjNExmLWNiNEVjYWIzU2VzeldlSEhNaktxNnduQWlsbFgzZy1sWVZiV2JfdWNVdXdFOUFhbVk?oc=5",
+          "id": "ai_1798248709_2",
+          "title": "ローマ教皇レオ14世がクリスマスのメッセージ、AI巡り「目を覚ます」必要性訴え - CNN.co.jp",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGeXVWUTduSThyakxoV0xXbEdMY2RGcV9GQVpwVTZJSEJ2eWQyUG4xaERUR1IyQ0w5SHdmcDRuc3QwVkJpTmRRWEZ1Nk16QWphY0Q0?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-25 10:06",
-          "headline": "AI時代の持続可能な観光地経営 - 株式会社NTTデータ経営研究所",
+          "published_at": "2026-12-26 09:13",
+          "headline": "ローマ教皇レオ14世がクリスマスのメッセージ、AI巡り「目を覚ます」必要性訴え ...",
           "summary": [
-            "【概要】AI時代の持続可能な観光地経営 - 株式会社NTTデータ経営研究所",
-            "AI時代の持続可能な観光地経営 株式会社NTTデータ経営研究所...",
+            "【概要】ローマ教皇レオ14世がクリスマスのメッセージ、AI巡り「目を覚ます」必要性訴え - CNN.co.jp",
+            "ローマ教皇レオ14世がクリスマスのメッセージ、AI巡り「目を覚ます」必要性訴え CNN.co.jp...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -266,16 +266,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798162699_3",
-          "title": "AIが「これは悪質商法」と警鐘 高利益うたう7件、消費者庁が公表 [AIの時代] - 朝日新聞",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZVjZHTU5Tem5MVk5oLTMwcmM0VElUc0NiSkRGVmVKM3A5ckpNcERoSkFHU3Bfc1lMTmhwRDdWdGJFZ1RLTzdOY1RHX3J0NFZ1WTY4MERqTGhXWl9xX0dRbmxKSTI2ajg?oc=5",
+          "id": "ai_1798248709_3",
+          "title": "OpenAIの実験AI、エージェント17体が仮想結婚式を企画 承認なしのネット接続も発覚 - ビジネス+IT",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16bHZfVHl4WnZFQnVTR2ZWcjlTTDUxZDhfVEtFc01hOVlIclVuVlBMVEl5VUszcUlKSHpQYXJxcEFvZjZjSFdNN0RualFMOEktRXdv?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-25 10:02",
-          "headline": "AIが「これは悪質商法」と警鐘 高利益うたう7件、消費者庁が公表 [AIの時代]...",
+          "published_at": "2026-12-26 08:44",
+          "headline": "OpenAIの実験AI、エージェント17体が仮想結婚式を企画 承認なしのネット接...",
           "summary": [
-            "【概要】AIが「これは悪質商法」と警鐘 高利益うたう7件、消費者庁が公表 [AIの時代] - 朝日新聞",
-            "AIが「これは悪質商法」と警鐘 高利益うたう7件、消費者庁が公表 [AIの時代] 朝日新聞...",
+            "【概要】OpenAIの実験AI、エージェント17体が仮想結婚式を企画 承認なしのネット接続も発覚 - ビジネス+IT",
+            "OpenAIの実験AI、エージェント17体が仮想結婚式を企画 承認なしのネット接続も発覚 ビジネス+IT...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -286,16 +286,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798162699_4",
-          "title": "7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発／運用工程は？ 点検のポイントは？：約6割が時短も実感 - ITmedia",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0ta1M2ZkJpNklPTHZHbnRaNTZIdnhIektYSnYyMmlySmM5VjNFSXhZN1YxSjhyM01tdTd2cXdSamtGZU0yVFo0UnQtTHJaUzdhMENwNFdoVE1BM1pValB3TVFtQ1FpLS01WVBlYTYyUlU0dw?oc=5",
+          "id": "ai_1798248709_4",
+          "title": "Anthropic、AIが使う新言語「Rattle」を公開 なぜプログラミング言語を作り直した？（1/3 ページ） - ITmedia",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2c0R3ekctRTc2MC1XcXR6YUZRVGZyTkl0TFFRQm1xNUlsdmphc3ZwNUJINW9RdTNueGVzOEtONjRrMGFjVWZGLUowRmp5ZUF2MzVJZ25RWjIwLW9NMjc4d29pbWdXMGtLcXFKY2hVVFVjdw?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-25 08:00",
-          "headline": "7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発／運用工程は？ 点検...",
+          "published_at": "2026-12-26 06:00",
+          "headline": "Anthropic、AIが使う新言語「Rattle」を公開 なぜプログラミング言...",
           "summary": [
-            "【概要】7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発／運用工程は？ 点検のポイントは？：約6割が時短も実感 - ITmedia",
-            "7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発／運用工程は？ 点検のポイントは？：約6割が時短も実感 IT...",
+            "【概要】Anthropic、AIが使う新言語「Rattle」を公開 なぜプログラミング言語を作り直した？（1/3 ページ） - ITmedia",
+            "Anthropic、AIが使う新言語「Rattle」を公開 なぜプログラミング言語を作り直した？（1/3 ページ） IT...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -306,16 +306,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798162699_5",
-          "title": "「人類を終わらせる。」AIから宣告文が届く日 27年、共存への仮想実験 - 日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wS0VSQ1NTY2VMUjI0djhBYkZmNzAwWmFkWi1nY3RfZ1o0bEdGRm9DT1pXYzFoNWZqdTMwZlJQeDBLVDExOS1RZGxNYmUxZlg0OWVuQVR1ZGlqWk9lRG0zYkhuQ01ETGdRLUlCWg?oc=5",
+          "id": "ai_1798248709_5",
+          "title": "AIの「集団結婚式」、従業員の言葉で助長？ 不可解な行動のわけは [AIの時代] - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ed2FKSFlDb3I2ZG1fODNCem9hRzgzY3hwMXQxTVYzNHF5REotcHpZSkhqZlpTVlVsUldkOXljT0NRQVdVT1ZXVl85UndfMmVGUm9nVG55NUppWnlSN3p5UmtiR05ZdVE?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-25 05:00",
-          "headline": "「人類を終わらせる。」AIから宣告文が届く日 27年、共存への仮想実験 - 日本...",
+          "published_at": "2026-12-25 15:45",
+          "headline": "AIの「集団結婚式」、従業員の言葉で助長？ 不可解な行動のわけは [AIの時代]...",
           "summary": [
-            "【概要】「人類を終わらせる。」AIから宣告文が届く日 27年、共存への仮想実験 - 日本経済新聞",
-            "「人類を終わらせる。」AIから宣告文が届く日 27年、共存への仮想実験 日本経済新聞...",
+            "【概要】AIの「集団結婚式」、従業員の言葉で助長？ 不可解な行動のわけは [AIの時代] - 朝日新聞",
+            "AIの「集団結婚式」、従業員の言葉で助長？ 不可解な行動のわけは [AIの時代] 朝日新聞...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
