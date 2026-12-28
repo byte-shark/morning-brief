@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年12月27日 09:59",
-  "updated_at_iso": "2026-12-27T09:59:56.304110+09:00",
+  "updated_at": "2026年12月28日 10:31",
+  "updated_at_iso": "2026-12-28T10:31:44.591104+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,7 +10,47 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1798333196_1",
+          "id": "azure_1798421505_1",
+          "title": "SSPIN Technology、Microsoftの「Support Services Designation」を取得 - 디지털투데이",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONHFQWFExNHhzcThqSUFwLUVaZGZLU1psWVExaGk4TkVzU0U0aUNNaTlTNk9YN3Y1dUN1MWNaRENDV1o2UjJjYUs1T0dsbVFTVXpZRFpWR0ZaTXlRNWpnMENiMEFJWEt0QUpPLVlDU3pTQVNoU3plRk0wOFB3MlBmVGNrVGg0cW1ScTZpUU92WUItVi1LdlVVSV9zS0hCUGFrdWVhaWY2dVptNmo2?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-28 08:36",
+          "headline": "SSPIN Technology、Microsoftの「Support Serv...",
+          "summary": [
+            "【概要】SSPIN Technology、Microsoftの「Support Services Designation」を取得 - 디지털투데이",
+            "SSPIN Technology、Microsoftの「Support Services Designation」を取得...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1798421505_2",
+          "title": "Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January’s Report Must Show Capex Pays - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUTBoenZ1aVZNY2RVYlcwVTQyY014UC16bl90Y1gycXRfbGxLb1NlenoteE5fRzFLN1p4TVVaandjREFDUGl3VmdDZmNtYmx0eGpnQncyZmJRbFhoSUZ5MlRHYnhvaWR4dVFtbF9wNUhaRGZmbXM3b015TUoxeFZvNERkcElPYzVsMHEwSzJhWUNhTG81bnZZbUtZZXhfcVgzV0VsbGttUWNkNlBrVjlnck56U1Vpc1VzTzhF?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-28 06:10",
+          "headline": "Microsoft Is Down 1.3% in 2026 Despite 4...",
+          "summary": [
+            "【概要】Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January’s Report Must Show Capex Pays - TIKR.com",
+            "Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. Jan...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1798421505_3",
           "title": "Bedrock・Azure OpenAI・Vertex AIはデフォルトでデータを保存している — 「学習に使わない」は「保存しない」と別物だった - ai.freelance-job.com",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04X0g3ZnVERTNCSzNLQlNoTVE2Z0NiREdqNmtBT1FqNmF4V0xoNVhJWVhqcVFVTzJ0VE8zLVlNTTF0SmpoRVo0SU41QmNDMWVaaklwX2FYNkxValh0eFpFcDhZbGhObDRJMGlfYjl3?oc=5",
           "source": "Google News (Azure)",
@@ -30,7 +70,27 @@
           "importance": 3
         },
         {
-          "id": "azure_1798333196_2",
+          "id": "azure_1798421505_4",
+          "title": "Microsoft Azureの障害、約11時間で収束 サーバーの管理ソフトに異常（復旧） - CNET Japan",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nRVBWRUM3bTIyeXhTcmpTSkpad3JTNkJEMjlZY3FiYU9uakppNnJSZVUwMDMtRWJKcEpzckR4eGhXQ1BQZ2xrR0FoQUlGbUZISXppNm9VU1NqcGF6SVZLLXNud1lhSjVQZjI3cGJPaW5DN3RKMjFr?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-26 16:13",
+          "headline": "Microsoft Azureの障害、約11時間で収束 サーバーの管理ソフトに異...",
+          "summary": [
+            "【概要】Microsoft Azureの障害、約11時間で収束 サーバーの管理ソフトに異常（復旧） - CNET Japan",
+            "Microsoft Azureの障害、約11時間で収束 サーバーの管理ソフトに異常（復旧） CNET Japan...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1798421505_5",
           "title": "AWS・Azure・Google Cloud 三つ巴の進化 - 日経クロステック",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRUd0TmlzZVh4amNhWkFkMWRrTWdBSXFKZG5JVEZMT0Q1TTlPVFppcnkwd25obGRLRlI4bjRFd3hSNk1tS3pYYXlGZHRSOXNBb3Q5X3hTeU9XWE1XWi1aaElHVVhOcnhzcFNXS1VZUHlrdExhdUthSnBVSnlCTEpxNnBLZkFSdzR6X2lLaklZbTd1bWxNa2NJU1o4UHNFVE5pVXBsOGQxdHBNeHctOFB5X243TjN6TjcweWxQVEdGalV0c0huaUdV?oc=5",
           "source": "Google News (Azure)",
@@ -40,66 +100,6 @@
           "summary": [
             "【概要】AWS・Azure・Google Cloud 三つ巴の進化 - 日経クロステック",
             "AWS・Azure・Google Cloud 三つ巴の進化 日経クロステック...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1798333196_3",
-          "title": "AIGYM、Microsoft for Startupsに採択。10万米ドルのクラウドクレジット支援を獲得 - ニコニコニュース",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pUDZZSHZrdmRSU1hLREFuSk52eW9EOGZDVk5LOE9xRjViWGlTMml2Y0FoTUlrS0lTaUVsZm1RTkw3X2ltZ2lnUWFLWTd2SVJHdkxwQw?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-25 00:30",
-          "headline": "AIGYM、Microsoft for Startupsに採択。10万米ドルのク...",
-          "summary": [
-            "【概要】AIGYM、Microsoft for Startupsに採択。10万米ドルのクラウドクレジット支援を獲得 - ニコニコニュース",
-            "AIGYM、Microsoft for Startupsに採択。10万米ドルのクラウドクレジット支援を獲得 ニコニコニュ...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1798333196_4",
-          "title": "2026.12.25 ヘッドウォータース、「すきやねん Azure!! #45」に登壇します～AI-OCRの精度を左右する「撮影条件の判定」を - Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcXptUVMtNERRMm5ZQzFYZUU1ZlQ1bmtLNm5VRk1QVmtGR3FPWnE0UGl4dkp1Slpuc2dPWUVBSEoyZ3dmREF0QlFxeTdGVXFUWFdEZ01fcGZOanZzNmFtd0VwbS1RRXhxUnZNcWpDanpsVmhjbEpkZ2FqaXFKOW0zRkgyOUhvUmc2Vy1WaWROUFdkTy1hU2dDUnIyN3hFRl8ydnVqUy10UnY?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-25 00:00",
-          "headline": "2026.12.25 ヘッドウォータース、「すきやねん Azure!! #45」...",
-          "summary": [
-            "【概要】2026.12.25 ヘッドウォータース、「すきやねん Azure!! #45」に登壇します～AI-OCRの精度を左右する「撮影条件の判定」を - Moomoo",
-            "2026.12.25 ヘッドウォータース、「すきやねん Azure!! #45」に登壇します～AI-OCRの精度を左右す...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1798333196_5",
-          "title": "Microsoft Azureの大規模障害、原因は自社のセキュリティスキャン 26サービスに影響、解消まで18時間35分 - 合同会社ロケットボーイズ",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRUJUV1RjM0FlWGZab2YyVU80d3k1VDRxUGhPaWtRMEFuWHlWWkxKbFM1Mk1BeEZ0X2gtc3NzejNkSWxiRGdtZG9Gd3REVm8zbExFS0daVlZERkVUajRpYWNBeGlUWGdPZkV4RnJocUpIbW8yUm00cmtjQ2pyS3AtVnp1djBtY2xSa2hsUmdfMkpUa0dNbFMxbUg0TGpWQjNQTmtFbA?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-24 10:00",
-          "headline": "Microsoft Azureの大規模障害、原因は自社のセキュリティスキャン 2...",
-          "summary": [
-            "【概要】Microsoft Azureの大規模障害、原因は自社のセキュリティスキャン 26サービスに影響、解消まで18時間35分 - 合同会社ロケットボーイズ",
-            "Microsoft Azureの大規模障害、原因は自社のセキュリティスキャン 26サービスに影響、解消まで18時間35分...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -118,12 +118,12 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1798333197_1",
+          "id": "tesla_1798421505_1",
           "title": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-27 09:08",
+          "published_at": "2026-12-28 08:04",
           "headline": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "summary": [
             "【概要】テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
@@ -138,16 +138,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798333197_2",
-          "title": "テスラ運転支援FSD、高齢者に「移動の自由」売り込み－その裏にあるリスク - TBS NEWS DIG",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSnNRemkyUWFyTEU0NWlzc0I2ZFVOZ2F0dDd4eWwtNjNvNjNYbkdKUExnUngwdkxiUThNc09walhHd2QzcjB3X000Q1laWU8yMC0za1JsTnlTcDdMSFQ2bGpxUkNhblBKUnY5czZoTWt4V2hPUXBBTlkzNlNkTENOeVU3X29kMWs?oc=5",
+          "id": "tesla_1798421505_2",
+          "title": "#テスラ、EUおよび中国でのFSD（完全自動運転）監視付き走行 - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQldFS1cyeENublZoSEN5eTBjRE1RUXlyV1ZHWWd0Z3lPbkRCQ1FWMzkwV05OZVJhbm1iWEZUQi0xc2JTc2N5VFkyS012NW1VSFV1U2RVNy1FLTdGWDZHcjM4TjJKRDNZS2FfdHhrSmRWeFUzVlRHTWdpU01DOVZpSlFXTXMyZi1yTWRkeGFQVmRCTExIWXdjaElOMGRvUQ?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-26 23:09",
-          "headline": "テスラ運転支援FSD、高齢者に「移動の自由」売り込み－その裏にあるリスク - T...",
+          "published_at": "2026-12-27 23:14",
+          "headline": "#テスラ、EUおよび中国でのFSD（完全自動運転）監視付き走行 - Moomoo",
           "summary": [
-            "【概要】テスラ運転支援FSD、高齢者に「移動の自由」売り込み－その裏にあるリスク - TBS NEWS DIG",
-            "テスラ運転支援FSD、高齢者に「移動の自由」売り込み－その裏にあるリスク TBS NEWS DIG...",
+            "【概要】#テスラ、EUおよび中国でのFSD（完全自動運転）監視付き走行 - Moomoo",
+            "#テスラ、EUおよび中国でのFSD（完全自動運転）監視付き走行 Moomoo...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -158,16 +158,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798333197_3",
-          "title": "米テスラの2万9,990ドル「サイバーキャブ」登場、マスク氏の「公約」を巡る賭けはまだ決着せず - BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03Y2l2SXhLYmdfQVFURlRGVFNSYTl1SkJJSkQxRzFZMlZqSll3SjNqX3VvZ1BxaEYwU3ZhNEhzVHhqUHhubllRNUxQdHoxZDQtVzdQSWdPV2VlWXNVQU1Ia2FoV2tzbk5FRS1TT3FEbzQtd2RU?oc=5",
+          "id": "tesla_1798421505_3",
+          "title": "2026.44.25.2版のリリースノート - テスラ車のソフトウェア アップデート - Not a Tesla App",
+          "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPMDBYQnk1YlZ3QmdmN1Z3NUkyWmNXQjgyMlYxdFBwaEhzV19vbE5qYmc4b21CTWRkV1Z1bXd4MmUzbGFmc3pEaTNHaVJyMHBKbXFlQ0dybWQ0WnpoZzNCUVhYQ3A3ZVpib0JBelNVNEhnZVA4SjN2Vi1GOEV6VVpzTjNuWmthRmRRNEFQSlJwSGhZN3dEaWNLcFJ1Q0l6cU15MWN4T0JRN0lnN0NYeHNENHFsMXhHbG9jNlZDWXhwdTNHRzhrRzdsVU02QWl2ZjFxS2Y3cFRrektoQWpzcEFUdmpwZ2hUQzQ3U2xIM3FQVW8zVE9HMTVNUFlHLVhiWUVIX29rbmpiWE8zTEEtYXBuTm5nWUV1MzhsLVBudGEyVDhZMmFZclVteWxQbFA3dEpLQ3g1R3Njb1pPOEZkcnFSdF9wVmUyd1RHUVJhbU1GQlc3UjVnQkNhZk9VUWFwTlRIalo5blBSQlBCbUE5LUFFbW5hbUxVMDlUNktB?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-26 21:05",
-          "headline": "米テスラの2万9,990ドル「サイバーキャブ」登場、マスク氏の「公約」を巡る賭け...",
+          "published_at": "2026-12-27 17:32",
+          "headline": "2026.44.25.2版のリリースノート - テスラ車のソフトウェア アップデ...",
           "summary": [
-            "【概要】米テスラの2万9,990ドル「サイバーキャブ」登場、マスク氏の「公約」を巡る賭けはまだ決着せず - BigGo ファイナンス",
-            "米テスラの2万9,990ドル「サイバーキャブ」登場、マスク氏の「公約」を巡る賭けはまだ決着せず BigGo ファイナンス...",
+            "【概要】2026.44.25.2版のリリースノート - テスラ車のソフトウェア アップデート - Not a Tesla App",
+            "2026.44.25.2版のリリースノート - テスラ車のソフトウェア アップデート Not a Tesla App...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -178,16 +178,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798333197_4",
-          "title": "【TESLA専用設計】目立たないのにオシャレで機能的！JOWUAの充電スマホマウントを徹底レビュー (2026年12月26日掲載) - ライブドアニュース",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOcDliT1dkQUNIVndSdG5VeDR6V1JXN0VaRGcwMUk2YmMzcWlmZy1qTFlOTkg3U0FrS2ZDaXNaRnRuSlBoYnBucHVXR3EzV3RGTVFFdHV0bTg5b2pCeEMyRmc0d1p1Y0pFcHlhYnBDQWNVa0hoYlM4UFBn?oc=5",
+          "id": "tesla_1798421505_4",
+          "title": "Tesla・SpaceX合併交渉の再開期待…「株式交換比率3倍なら成立」 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rU3Jma0JfWWlYV0dpa2VTeDZtTy1yZ2hqWnlFQ0t3UTktS0lwX1NTMEhVYUVOQ0pRSVV5Z2w2VmgzbGZKSUxkQmhBeU9qTlJGd2NFTjdSR19GZ3g1Ti1MODBNMEJfc1pqT2ZmbGxWTHJfUUZa?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-26 09:47",
-          "headline": "【TESLA専用設計】目立たないのにオシャレで機能的！JOWUAの充電スマホマウ...",
+          "published_at": "2026-12-27 17:25",
+          "headline": "Tesla・SpaceX合併交渉の再開期待…「株式交換比率3倍なら成立」 - B...",
           "summary": [
-            "【概要】【TESLA専用設計】目立たないのにオシャレで機能的！JOWUAの充電スマホマウントを徹底レビュー (2026年12月26日掲載) - ライブドアニュース",
-            "【TESLA専用設計】目立たないのにオシャレで機能的！JOWUAの充電スマホマウントを徹底レビュー (2026年12月2...",
+            "【概要】Tesla・SpaceX合併交渉の再開期待…「株式交換比率3倍なら成立」 - BigGo ファイナンス",
+            "Tesla・SpaceX合併交渉の再開期待…「株式交換比率3倍なら成立」 BigGo ファイナンス...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -198,7 +198,7 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798333197_5",
+          "id": "tesla_1798421505_5",
           "title": "『TESLA FAN BOOK テスラ スーパーチャージャー巡礼』 - EVcafe",
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jVENwbGZyRHJxRFpBWlcwTjE2UWU1NjBUeGk2YW1hTEl3MDZvRk9GOVNqZEhBUFVldjhOM2hINkIxcjhkcWRsbHRWZFRreHBmNXdqTktUb1ozU1RPT0E?oc=5",
           "source": "Google News (Tesla)",
@@ -226,16 +226,16 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1798333198_1",
-          "title": "【2027年1月開講】AIを「使う」から「任せる」へ！自分専用の「AI社員」を60分で構築する実践型オンラインワークショップを開催 - PR TIMES",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlbS1mYVZLeXpPV0RvalRFYk9Qc1dWQVdJakpXVFJXSkZIb2JPYXNHRzBLRDJEN1FaUUJ3czEtYjVqeFk3WVZweTI2NThNQmNBRG9nS1N2RHpKRHF3RlpxWE1vWUxleVo4dHVB?oc=5",
+          "id": "ai_1798421506_1",
+          "title": "生成AIを組み込んだERPをどう使いこなすか─「NetSuite Next」先行ユーザーの実践 - IT Leaders",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lSDRCOGdtenV4Wjd0WU8xV0JleGlNenhrUml5a3Q1dVJnSDBzOTcwUHNSZ3dQQU43UXFCclo2Q1RLZWhCZVNCVXdReHhCVTBfN3Fn?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-27 09:00",
-          "headline": "【2027年1月開講】AIを「使う」から「任せる」へ！自分専用の「AI社員」を6...",
+          "published_at": "2026-12-28 10:02",
+          "headline": "生成AIを組み込んだERPをどう使いこなすか─「NetSuite Next」先行...",
           "summary": [
-            "【概要】【2027年1月開講】AIを「使う」から「任せる」へ！自分専用の「AI社員」を60分で構築する実践型オンラインワークショップを開催 - PR TIMES",
-            "【2027年1月開講】AIを「使う」から「任せる」へ！自分専用の「AI社員」を60分で構築する実践型オンラインワークショ...",
+            "【概要】生成AIを組み込んだERPをどう使いこなすか─「NetSuite Next」先行ユーザーの実践 - IT Leaders",
+            "生成AIを組み込んだERPをどう使いこなすか─「NetSuite Next」先行ユーザーの実践 IT Leaders...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -246,16 +246,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798333198_2",
-          "title": "「インフラエンジニアに残される仕事」は何か？ AI時代にこそ問われる技術力 - ITmedia",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51VlU0WjFuYlA3NE0xelRYSkF5LVpTSU5ZbTRlSmg4Tkd5RkU3SVB6VzlIODRQSTNKSkJaOHFiaEsxQ1VTMFpOdjVLV0s3ano1YnRVOWJ2clFUdkJ5cXp1YWtMWHJXOWZ5YVk5YzZZc05tUQ?oc=5",
+          "id": "ai_1798421506_2",
+          "title": "韓国ＳＫ、次世代ＡＩ向けメモリー生産開始 サムスンとの競争激化に対応 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFV2kzWFdjR3J6VmdyTk1KVHBNeWQ5UkZiMzBRRkNmSElPMDg4Qm5raTVWRHA0QUJaeUFaZ1lsVDIxcTNhY04zLUtyWDhZWGt0Yi1abFVMaHk5b3p3Z3FCRVBCU2p4V2pMbTIyWGlndjdxX2xZM2tZdE5lNTV2NW8?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-27 08:00",
-          "headline": "「インフラエンジニアに残される仕事」は何か？ AI時代にこそ問われる技術力 - ...",
+          "published_at": "2026-12-28 08:43",
+          "headline": "韓国ＳＫ、次世代ＡＩ向けメモリー生産開始 サムスンとの競争激化に対応 - Reu...",
           "summary": [
-            "【概要】「インフラエンジニアに残される仕事」は何か？ AI時代にこそ問われる技術力 - ITmedia",
-            "「インフラエンジニアに残される仕事」は何か？ AI時代にこそ問われる技術力 ITmedia...",
+            "【概要】韓国ＳＫ、次世代ＡＩ向けメモリー生産開始 サムスンとの競争激化に対応 - Reuters",
+            "韓国ＳＫ、次世代ＡＩ向けメモリー生産開始 サムスンとの競争激化に対応 Reuters...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -266,16 +266,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798333198_3",
-          "title": "“完全AI”の楽曲にはサブスクリプションの分配金なし。YouTubeとTidalが引いた人間とAIの境界線 - WIRED.jp",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXM0pVMlFaMzY3V1FwcHNiX1l2ZEVERUhFbXJaSHJ5QW15MjhGM0lhbU43WTUxbGt2T0w2bFBhN05SdGVYMlpoYm11N1l6aFp5aGhRYlFVMUlnNHdhUHlIVWtucnNJU0lndUpsQnFXYTFzZlE?oc=5",
+          "id": "ai_1798421506_3",
+          "title": "AI解析で崩れる安全の前提、製造業向けソフトの収益化とIP保護をどう両立するか：製造マネジメントニュース（1/2 ページ） - MONOist",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TaWhCVGQ4ckJjY3B3R2JoR1V5XzJldTF5RldIWnJWZHB5Q2tuNm0wWW9BSk1DUm1sSmpBMGlPWTBBVEI4eFBhSzk1TXZmWkpJZG5SUnJBQ255aVRpT19sUDZyYUs4clRTR2dVZnNSTQ?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-27 08:00",
-          "headline": "“完全AI”の楽曲にはサブスクリプションの分配金なし。YouTubeとTidal...",
+          "published_at": "2026-12-28 08:30",
+          "headline": "AI解析で崩れる安全の前提、製造業向けソフトの収益化とIP保護をどう両立するか：...",
           "summary": [
-            "【概要】“完全AI”の楽曲にはサブスクリプションの分配金なし。YouTubeとTidalが引いた人間とAIの境界線 - WIRED.jp",
-            "“完全AI”の楽曲にはサブスクリプションの分配金なし。YouTubeとTidalが引いた人間とAIの境界線 WIRED....",
+            "【概要】AI解析で崩れる安全の前提、製造業向けソフトの収益化とIP保護をどう両立するか：製造マネジメントニュース（1/2 ページ） - MONOist",
+            "AI解析で崩れる安全の前提、製造業向けソフトの収益化とIP保護をどう両立するか：製造マネジメントニュース（1/2 ページ...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -286,16 +286,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798333198_4",
-          "title": "ＡＩ社員の活用法学ぶ 安曇野市商工会が研修会 - 市民タイムス",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yMnlTbFN6cU5VTGg4Z2l5RjViQzViLXZkVEFBZTA1MGNTWlZfcVJQZWtJR1AtdUhCMWhha3JtdHlUZ2pyTjgzVlRqaW96SkRGMVRPX2xCMkk5ODBwWnFpMl9pUTI?oc=5",
+          "id": "ai_1798421506_4",
+          "title": "2027年、ホワイトカラーに迫る「次の衝撃」…AIエージェント革命で教育はどう変わる？ - ビジネス+IT",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MSmRFVExaTFBKbXlpLWtmclNqdktDR0wyRXAtYVFWQmstWjZsdjdNZVJNalZCUHF0Yng3eTA2RHRNYkQzQWl4b01pZENYVWs?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-27 04:56",
-          "headline": "ＡＩ社員の活用法学ぶ 安曇野市商工会が研修会 - 市民タイムス",
+          "published_at": "2026-12-28 06:30",
+          "headline": "2027年、ホワイトカラーに迫る「次の衝撃」…AIエージェント革命で教育はどう変...",
           "summary": [
-            "【概要】ＡＩ社員の活用法学ぶ 安曇野市商工会が研修会 - 市民タイムス",
-            "ＡＩ社員の活用法学ぶ 安曇野市商工会が研修会 市民タイムス...",
+            "【概要】2027年、ホワイトカラーに迫る「次の衝撃」…AIエージェント革命で教育はどう変わる？ - ビジネス+IT",
+            "2027年、ホワイトカラーに迫る「次の衝撃」…AIエージェント革命で教育はどう変わる？ ビジネス+IT...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -306,16 +306,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798333198_5",
-          "title": "人知超えるAI、迫る「知能爆発」 思考・判断を明け渡すな - 日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mZEx5Uk41SWlwNnVvQWVqU1V1MEk4em9EQ3p0aG1VV0V2X2F3QVhkZ3phWVhMZVMyVncyZzIzQ0dkSWVkZWJjcndJbVdtTnZubGplM0Z2TndIa1YtMzhBUWlQc1FtUzROX1NYdA?oc=5",
+          "id": "ai_1798421506_5",
+          "title": "AIでパナソニックを変えられるか 責任者「できないと淘汰される」 [AIの時代] - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WdURCUUs3SUlWZUowRThCZHh2VVg0bjMwMDlIaldidVFhWk9ldWNnV3lQSWt3WG0tQVFGUTR4T1MyOVNFb1RHZlJGNVJUY1BNOU5rQktxdXEzMkd4N2I5OXprZURQRms?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-27 02:00",
-          "headline": "人知超えるAI、迫る「知能爆発」 思考・判断を明け渡すな - 日本経済新聞",
+          "published_at": "2026-12-28 06:00",
+          "headline": "AIでパナソニックを変えられるか 責任者「できないと淘汰される」 [AIの時代]...",
           "summary": [
-            "【概要】人知超えるAI、迫る「知能爆発」 思考・判断を明け渡すな - 日本経済新聞",
-            "人知超えるAI、迫る「知能爆発」 思考・判断を明け渡すな 日本経済新聞...",
+            "【概要】AIでパナソニックを変えられるか 責任者「できないと淘汰される」 [AIの時代] - 朝日新聞",
+            "AIでパナソニックを変えられるか 責任者「できないと淘汰される」 [AIの時代] 朝日新聞...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
