@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年12月29日 12:55",
-  "updated_at_iso": "2026-12-29T12:55:45.340279+09:00",
+  "updated_at": "2026年12月30日 11:06",
+  "updated_at_iso": "2026-12-30T11:06:04.901120+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,16 +10,16 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1798516545_1",
-          "title": "実質値上げとボリュームディスカウント廃止の真意――AI時代に向けたMicrosoftの料金・パートナー戦略を読み解く - ｄメニューニュース",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT3RSbWplYjIxdDgtS0p0WXgxUGluSWtmMTJIU29VX0dLdkJ5ZmRYb3FJMnRYOGZSZlFRVzluYWxva1JyWHMxY283aWJVaEZnWHNjN2ZxbkpFczJlZjdRQkhUTkYzQVAwR2pfWXFVSjRtTURDNF82a3Jvc2lHMW9FWmY4S1owdzVZRjEyLWNRZ1gzckpYYlZF0gGXAUFVX3lxTE5PdFJtamViMjF0OC1LSnRZeDFQaW5Ja2YxMkhTb1VfR0t2QnlmZFhvcUkydFg4ZlJmUVFXOW5hbG9rUnJYczFjbzdpYlVoRmdYc2M3ZnFuSkVzMmVmN1FCSFRORjNBUDBHal9ZcVVKNG1NREM0XzZrcm9zaUcxb0VaZjhLWjB3NVlGMTItY1FnWDNySlhiVkU?oc=5",
+          "id": "azure_1798596365_1",
+          "title": "株式会社Emposy、2026年10月以降に脆弱性が発覚した8つのソフトを調査。 - ニコニコニュース",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTUVRiMWVDdUhoaFQ2dmJ0cWJTbF9HRGxveExOU0JGUlZtTVJTNGJUZTBNOHFud0s3YmZ1V05yR1owd3ZqaDhIeE9XZ1lNN25SY1JHYkNXRzdPMGk5WlpneFVfdnMtZThfT3JxY0NEUWplbG9pYnY0TF80MA?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-29 06:05",
-          "headline": "実質値上げとボリュームディスカウント廃止の真意――AI時代に向けたMicroso...",
+          "published_at": "2026-12-30 10:45",
+          "headline": "株式会社Emposy、2026年10月以降に脆弱性が発覚した8つのソフトを調査。...",
           "summary": [
-            "【概要】実質値上げとボリュームディスカウント廃止の真意――AI時代に向けたMicrosoftの料金・パートナー戦略を読み解く - ｄメニューニュース",
-            "実質値上げとボリュームディスカウント廃止の真意――AI時代に向けたMicrosoftの料金・パートナー戦略を読み解く ｄ...",
+            "【概要】株式会社Emposy、2026年10月以降に脆弱性が発覚した8つのソフトを調査。 - ニコニコニュース",
+            "株式会社Emposy、2026年10月以降に脆弱性が発覚した8つのソフトを調査。 ニコニコニュース...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -30,7 +30,47 @@
           "importance": 3
         },
         {
-          "id": "azure_1798516545_2",
+          "id": "azure_1798596365_2",
+          "title": "マイクロソフトの「650ドルの問い」：Azureの勢いと1,700億ドルの設備投資負担 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YTldaa0kxdERCZWRyTjNkckU5ME1nVjFaSTllbEQzYWx5QXAxWTNjZG0zallBc3Z1TThHYVhaRE5OdEZqbmlXVG9adXdTeVRUY2RaMkhXM0tST3k3b0EtamZVczNvQXFHbVRWUXNNaHp6cGc5?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-30 02:35",
+          "headline": "マイクロソフトの「650ドルの問い」：Azureの勢いと1,700億ドルの設備投...",
+          "summary": [
+            "【概要】マイクロソフトの「650ドルの問い」：Azureの勢いと1,700億ドルの設備投資負担 - BigGo ファイナンス",
+            "マイクロソフトの「650ドルの問い」：Azureの勢いと1,700億ドルの設備投資負担 BigGo ファイナンス...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1798596365_3",
+          "title": "AcroMeta子会社、Azure OpenAI利用で顧客と契約 - とれまがニュース",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LdldTZk9ncThodlFhYTQyeWVUSXFQZEh6VEw0ay0wTU54akFsaFh1YjdvZGd4RFIteGlwSXZvNFVneGx6Q2JsdXpwN0ZYejF2dGtFNXdVN19ONVN2S3BJSkp5OXpfQlE?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-30 00:02",
+          "headline": "AcroMeta子会社、Azure OpenAI利用で顧客と契約 - とれまがニ...",
+          "summary": [
+            "【概要】AcroMeta子会社、Azure OpenAI利用で顧客と契約 - とれまがニュース",
+            "AcroMeta子会社、Azure OpenAI利用で顧客と契約 とれまがニュース...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1798596365_4",
           "title": "実質値上げとボリュームディスカウント廃止の真意――AI時代に向けたMicrosoftの料金・パートナー戦略を読み解く：Windowsフロントライン（1/2 ページ） - ITmedia PC USER - ITmedia",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QRjlIdjhwbzVxLWZsNFhFX21qZHd6Q2hiR1lGUnlqX0Y4S0JyZXMyRlVUQVJFVXROWm1zWTBSd1R4MDlFTzdiRTVGak16TnJyazV1TnU0MU80Q3g3T1pWY0tLaU5FZXZFRDZaNTJoTdIBaEFVX3lxTE9pN3JiekVKb1h5QW1YTEdZSnE5RlE5bFg3YXdpeXdkVTJYM0ptX2g1Z2RzMXdrS2RGbFh1TjdVYUVUSGtJSFRBNVpYcU1EejFUV0JwVTFvczlIbXprQjlfdHpZUWg2cTlL?oc=5",
           "source": "Google News (Azure)",
@@ -50,7 +90,7 @@
           "importance": 3
         },
         {
-          "id": "azure_1798516545_3",
+          "id": "azure_1798596365_5",
           "title": "Microsoft Unified とともに AI 時代のサービス企画を切り拓く BIPROGY - Microsoft",
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHpiU1Y5QkVuMG45bVlLdmwyOFV1dEtuclBlOExBelhGRHBGNVhyMkdDSEQ5ZTQ0RGJVYkxxdnRGX09nUDlGZkpGTXVXcUk5aUtrSWotYlhEN2tCMjZKdW1HVkNpOUlVMHB1T1hTWDhQanNlVGFCMmk0UEs4SU5WTm5Od3J3UQ?oc=5",
           "source": "Google News (Azure)",
@@ -60,46 +100,6 @@
           "summary": [
             "【概要】Microsoft Unified とともに AI 時代のサービス企画を切り拓く BIPROGY - Microsoft",
             "Microsoft Unified とともに AI 時代のサービス企画を切り拓く BIPROGY Microsoft...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1798516545_4",
-          "title": "争奪戦、AI駆動モダナイズ - 日経クロステック",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xLXVFZE0wR2k3cXdUYmhKbHN2R3FiS3ZsbkM2SmpMMUc5Zkp0ODhrdXBOckxXVU1xQ2JxS19TdWNPNi16bmVfVmZ0cm96bFZuNjUwRGMySWdjSEJmSHZN?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-26 23:08",
-          "headline": "争奪戦、AI駆動モダナイズ - 日経クロステック",
-          "summary": [
-            "【概要】争奪戦、AI駆動モダナイズ - 日経クロステック",
-            "争奪戦、AI駆動モダナイズ 日経クロステック...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1798516545_5",
-          "title": "Microsoft Azureの障害、約11時間で収束 サーバーの管理ソフトに異常（復旧） - CNET Japan",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nRVBWRUM3bTIyeXhTcmpTSkpad3JTNkJEMjlZY3FiYU9uakppNnJSZVUwMDMtRWJKcEpzckR4eGhXQ1BQZ2xrR0FoQUlGbUZISXppNm9VU1NqcGF6SVZLLXNud1lhSjVQZjI3cGJPaW5DN3RKMjFr?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-26 16:13",
-          "headline": "Microsoft Azureの障害、約11時間で収束 サーバーの管理ソフトに異...",
-          "summary": [
-            "【概要】Microsoft Azureの障害、約11時間で収束 サーバーの管理ソフトに異常（復旧） - CNET Japan",
-            "Microsoft Azureの障害、約11時間で収束 サーバーの管理ソフトに異常（復旧） CNET Japan...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -118,16 +118,16 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1798516546_1",
-          "title": "ペンシルベニア州が初の無人運転許可を発行 Waymoの完全自動運転タクシーがTesla、Zooxに先行して公道へ - BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yc18ycHJwX2FvVDFVNXF2azExcUFNcllQZ2d6TWNjQXhLME1HTkRlSDk5SEVlS2hQTFdnNHZCUFNBRHU1eURaMjJXT1Fra0Q5dkJiRWR1ODJ0dnRTOWx2Nmh4T1pqYVhPYlZ4TnJBX3E1UE5O?oc=5",
+          "id": "tesla_1798596366_1",
+          "title": "テスラ車内に閉じ込めの訴え、米国370万台調査｜手動レバーはどこ？ - トランスカー",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fRWxWQW9acmxPR2VGME9ZanducGJhTENsQk9HaEctVzNkY2xSYjlqMmZOdnhrTHBnZHM2UG9QSWpDb1ZYeFVLaFgtcEFOTjBWQmFEYlZham1UamZlbUFYbHNxOA?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-29 10:55",
-          "headline": "ペンシルベニア州が初の無人運転許可を発行 Waymoの完全自動運転タクシーがTe...",
+          "published_at": "2026-12-30 09:17",
+          "headline": "テスラ車内に閉じ込めの訴え、米国370万台調査｜手動レバーはどこ？ - トランス...",
           "summary": [
-            "【概要】ペンシルベニア州が初の無人運転許可を発行 Waymoの完全自動運転タクシーがTesla、Zooxに先行して公道へ - BigGo ファイナンス",
-            "ペンシルベニア州が初の無人運転許可を発行 Waymoの完全自動運転タクシーがTesla、Zooxに先行して公道へ Big...",
+            "【概要】テスラ車内に閉じ込めの訴え、米国370万台調査｜手動レバーはどこ？ - トランスカー",
+            "テスラ車内に閉じ込めの訴え、米国370万台調査｜手動レバーはどこ？ トランスカー...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -138,16 +138,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798516546_2",
-          "title": "Tesla、自動運転コンピュータの冗長化で特許2件 故障時の安全停止に備え - 디지털투데이",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNE9DU0FnNFFMVjJxMTR6QW5hQkhlMWV6Vk9GRUdFQkxxQ0RnY3BzQjcwcXdFUmdEcGNBR0EtUXhfdG5qOG1xLXJBY3hwSy1KQUhwbk0xb01YNzA5Vm1jSllLeGtGQmRsWC00NW5VTVF1ekVnVjBBQUdnUHMyRDM5VENiWEJjS1M0RU9jc2pvZC1MdTlXYnJScFh4V0hBUFV5NGJfUGZITGJCUFprbTd6ZGFSOUs5akR6MUpuWWZ3TGxyeUloSDUwdTE5Z0trdw?oc=5",
+          "id": "tesla_1798596366_2",
+          "title": "米当局、テスラ車調査拡大 ドアハンドル巡り370万台 - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qNDNMbTZVcVVWcUVZcFllTkI4d0QweWU1dWRHSHlrT1dNdjVGdU4wdEU1MFJnZFF6dFRjTHZtQ3FnSXJlUkpxTXd0cDJoOEZq?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-29 08:28",
-          "headline": "Tesla、自動運転コンピュータの冗長化で特許2件 故障時の安全停止に備え - ...",
+          "published_at": "2026-12-30 08:11",
+          "headline": "米当局、テスラ車調査拡大 ドアハンドル巡り370万台 - Yahoo!ニュース",
           "summary": [
-            "【概要】Tesla、自動運転コンピュータの冗長化で特許2件 故障時の安全停止に備え - 디지털투데이",
-            "Tesla、自動運転コンピュータの冗長化で特許2件 故障時の安全停止に備え 디지털투데이...",
+            "【概要】米当局、テスラ車調査拡大 ドアハンドル巡り370万台 - Yahoo!ニュース",
+            "米当局、テスラ車調査拡大 ドアハンドル巡り370万台 Yahoo!ニュース...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -158,16 +158,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798516546_3",
-          "title": "【自動運転】スウェーデンで「Tesla Assisted Driving(旧FSD)」の配信が始まる〜EUの正式決定を待たずドイツに続く - Touch Lab",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wNTBIWGZzZDBLbTE3cEVmTThUWVJxQXJSN0dTWU9ZclZSNkRpYTQ4b055UjFoWEZtTDBhVzlaXzhWZ0NfWjlTMFZhVldkekVEUzhsUWIzUjExU29jcHFSMHFKeGlwVEtCNWc?oc=5",
+          "id": "tesla_1798596366_3",
+          "title": "マスク氏のテスラ予測、的中率わずか25％ 自動運転の約束が最も多く未達に - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tQ0t6UVZ3dHVJaF9BWDQ4cHVfUF9qd3BZSFkyeWx1Zll2NG5vY2ZkOHBObGRNdjAxYXRBVHo4MGVaT1EwMWhvQVViLXZoRXhXbmNWNXRCY1g2cW5wNVNSNXh3MlZEdWo3V1ZOOW1HenZJTzds?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-29 08:15",
-          "headline": "【自動運転】スウェーデンで「Tesla Assisted Driving(旧FS...",
+          "published_at": "2026-12-30 06:35",
+          "headline": "マスク氏のテスラ予測、的中率わずか25％ 自動運転の約束が最も多く未達に - B...",
           "summary": [
-            "【概要】【自動運転】スウェーデンで「Tesla Assisted Driving(旧FSD)」の配信が始まる〜EUの正式決定を待たずドイツに続く - Touch Lab",
-            "【自動運転】スウェーデンで「Tesla Assisted Driving(旧FSD)」の配信が始まる〜EUの正式決定を待...",
+            "【概要】マスク氏のテスラ予測、的中率わずか25％ 自動運転の約束が最も多く未達に - BigGo ファイナンス",
+            "マスク氏のテスラ予測、的中率わずか25％ 自動運転の約束が最も多く未達に BigGo ファイナンス...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -178,16 +178,36 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798516546_4",
-          "title": "Tesla still doesn’t know how much compute self-driving needs",
-          "link": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/",
+          "id": "tesla_1798596366_4",
+          "title": "米当局、テスラ車のドア調査を370万台に拡大-米国販売分の大半が対象 - ｄメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xZVdWV0gxWWtqdGxoVWZMYW44Nnoyand5aTU1RllaVHJETE9FNlg2M0JJazRTZVpsRTBJQWVuekFoeWcxRGtIQ1dOTjJ6UlRZWXhGZ0JDVjdlRW90VlVCSmpfbWFpbS1mSW5sbXV4UExfVlYyREVVbW1fQ3VzYmvSAX9BVV95cUxOcWVXVldIMVlranRsaFVmTGFuODZ6Mmp3eWk1NUZZWlRyRExPRTZYNjNCSWs0U2VabEUwSUFlbnpBaHlnMURrSENXTk4yelJUWVl4RmdCQ1Y3ZUVvdFZVQkpqX21haW0tZklubG11eFBMX1ZWMkRFVW1tX0N1c2Jr?oc=5",
+          "source": "Google News (Tesla)",
+          "is_official": false,
+          "published_at": "2026-12-30 03:22",
+          "headline": "米当局、テスラ車のドア調査を370万台に拡大-米国販売分の大半が対象 - ｄメニ...",
+          "summary": [
+            "【概要】米当局、テスラ車のドア調査を370万台に拡大-米国販売分の大半が対象 - ｄメニューニュース",
+            "米当局、テスラ車のドア調査を370万台に拡大-米国販売分の大半が対象 ｄメニューニュース...",
+            "情報提供元: Google News (Tesla)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "tesla_1798596366_5",
+          "title": "Tesla bans Cybercab resale without its OK, but can buy it back anytime",
+          "link": "https://electrek.co/2026/12/29/tesla-cybercab-order-agreement-resale-ban-buyback/",
           "source": "Electrek (Tesla)",
           "is_official": true,
-          "published_at": "2026-12-29 01:51",
-          "headline": "Tesla still doesn’t know how much comput...",
+          "published_at": "2026-12-30 00:00",
+          "headline": "Tesla bans Cybercab resale without its O...",
           "summary": [
-            "【概要】Tesla still doesn’t know how much compute self-driving needs",
-            "Tesla has applied for two patents on a self-driving computer...",
+            "【概要】Tesla bans Cybercab resale without its OK, but can buy it back anytime",
+            "You can buy a Tesla Cybercab for $29,990, but you can’t sell...",
             "情報提供元: Electrek (Tesla)"
           ],
           "key_points": [
@@ -196,26 +216,6 @@
           ],
           "badge": "注目",
           "importance": 4
-        },
-        {
-          "id": "tesla_1798516546_5",
-          "title": "投稿 #24: テスラ (TSLA) – エネルギー事業の利益率は改善したが、関税還付金に注目 - Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNW9vZXdNRmVsak4ya290ZGs3d3FLelNDZTFubjUwTTFIcWVoZWkxTUhJY0ZoTDhNVzh4eW1fdHV2ZHBvUXQtNmg1VTVFNmxxc01oVjBPSGZrcTVBRl9hdU42TERubU5SZWxZRDBaMVpUUTJzcHJFOC1rQS1MZld6MEpiUmRGYThheFhuZ2NHUDVpVHp6NGRWLTNBdC1EeFV1RjZXcFp6U1EwcmUwaWc?oc=5",
-          "source": "Google News (Tesla)",
-          "is_official": false,
-          "published_at": "2026-12-29 01:31",
-          "headline": "投稿 #24: テスラ (TSLA) – エネルギー事業の利益率は改善したが、関...",
-          "summary": [
-            "【概要】投稿 #24: テスラ (TSLA) – エネルギー事業の利益率は改善したが、関税還付金に注目 - Moomoo",
-            "投稿 #24: テスラ (TSLA) – エネルギー事業の利益率は改善したが、関税還付金に注目 Moomoo...",
-            "情報提供元: Google News (Tesla)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
         }
       ]
     },
@@ -226,16 +226,16 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1798516547_1",
-          "title": "銀行取引「ＡＩ任せはだめ」、 権限付与吟味を 英当局警告 - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWVlYVXdQT2xmbUhSS0haZ3YzQkg1VTg3cVpCTmdmZDctVTFRdjNDRE9QRUc2WTlWZFppaDdXLXFXamN2Z05wcmRnOWRXdVRYX1FOeUdKaXVsamtNV3h2ekExVTBNV1ZwelZOSjd5ZzVtX2U3Ri1qUWNodGlsOVBoNl9EdWptUF9BVjJJZTJRR2s1QQ?oc=5",
+          "id": "ai_1798596367_1",
+          "title": "グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjk3WWhQaVNIZlRyTVNOVktjT1c5WEthREQzVGlTd3hzQUl5c1hvRG5fdlU4ODNkN1dzNVJKSzU4VU0xU2ZycW9qbXFQY2RFaHlDQVB5TjNMbXJTMkFYa3ZYMVBFaUJaRzh2SlRQRWdIQUo3WFNYaVNRZl8zblcyYjE2NFh3OHFBWU56M3h3?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-29 12:15",
-          "headline": "銀行取引「ＡＩ任せはだめ」、 権限付与吟味を 英当局警告 - Reuters",
+          "published_at": "2026-12-30 10:51",
+          "headline": "グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で - Reuters",
           "summary": [
-            "【概要】銀行取引「ＡＩ任せはだめ」、 権限付与吟味を 英当局警告 - Reuters",
-            "銀行取引「ＡＩ任せはだめ」、 権限付与吟味を 英当局警告 Reuters...",
+            "【概要】グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で - Reuters",
+            "グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で Reuters...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -246,16 +246,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798516547_2",
-          "title": "６ AIが得意なこと、そうでないこと。 | 清水の舞台で、AIの話を。 | 森清顕✕松原仁 - ほぼ日",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpY1NUQk1rMHVySHNlblpSaEt2NGVDLTRId3RwVGF1OU04WFQzdV9XeWhfNWxhc0ZfcmRvbFdJZkZnNC1oajh1blo5UVZMVFZZYkZNd05ZbjFIQVEzRUJpWG9XT3FoTDA?oc=5",
+          "id": "ai_1798596367_2",
+          "title": "画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらった結果 - PHILE WEB",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfQ3N5bnV1a21pNHprWG01eVNVVTYwNjNGVWd1TUJFMDViV3BCa3NOSXpTYWdIRkZGS0xENlZlaHNfcFQ2RlFKeS1naEtYVmI4N0pidVNGMFNBdE1fblBkTE83Q1dKUzVDZ2c?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-29 11:00",
-          "headline": "６ AIが得意なこと、そうでないこと。 | 清水の舞台で、AIの話を。 | 森清...",
+          "published_at": "2026-12-30 10:00",
+          "headline": "画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をc...",
           "summary": [
-            "【概要】６ AIが得意なこと、そうでないこと。 | 清水の舞台で、AIの話を。 | 森清顕✕松原仁 - ほぼ日",
-            "６ AIが得意なこと、そうでないこと。 | 清水の舞台で、AIの話を。 | 森清顕✕松原仁 ほぼ日...",
+            "【概要】画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらった結果 - PHILE WEB",
+            "画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらっ...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -266,16 +266,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798516547_3",
-          "title": "「AIバブル崩壊で日経平均5万円割れ」 慶応大・小幡氏 - 日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XSm9BU1JfSEpUWEltT1VRc1hfbEp4NjBFdDk4Sm1CNzBnVXdRX21CcTRWODBZUGNzZ3F1a2ZrbzJmNFlFcTZFSWJOd0FzYlBXUWRKZk8yeXNJQnp1TVVjYldVNWhxekt3clVKUA?oc=5",
+          "id": "ai_1798596367_3",
+          "title": "コーディングの次は専門特化AI、OpenAIが狙う3つの巨大市場 - 株式会社エクサウィザーズ",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MclowNDlhdy1uVTBpbEdDT20xMlpCVXVTUWZRU3I3VzBSY1lBamt1akNPQnViMjMzMFBIajNJRGlhaDZwLXg3MUg5c3RFTWNpTmhZbnVvbURYWVZWZ1V5VTZ1bmJqUQ?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-29 08:15",
-          "headline": "「AIバブル崩壊で日経平均5万円割れ」 慶応大・小幡氏 - 日本経済新聞",
+          "published_at": "2026-12-30 09:03",
+          "headline": "コーディングの次は専門特化AI、OpenAIが狙う3つの巨大市場 - 株式会社エ...",
           "summary": [
-            "【概要】「AIバブル崩壊で日経平均5万円割れ」 慶応大・小幡氏 - 日本経済新聞",
-            "「AIバブル崩壊で日経平均5万円割れ」 慶応大・小幡氏 日本経済新聞...",
+            "【概要】コーディングの次は専門特化AI、OpenAIが狙う3つの巨大市場 - 株式会社エクサウィザーズ",
+            "コーディングの次は専門特化AI、OpenAIが狙う3つの巨大市場 株式会社エクサウィザーズ...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -286,16 +286,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798516547_4",
-          "title": "2026年のOSS事案から読む「支える力」 AIで誰もが“つくれる”時代、差はどこでつくのか？ - EnterpriseZine",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFYlpLdmlIYm43U1QwcnJCNWYtSXZEd3VGTmpZbU5sRkhqSGZsaC1odTJtRHNVLW1qaUthaVY0UHVZVE50QU5RSzdyNXVKVzJac3hQci1YM20wLWhvVXBXcm9oOEkyMlFRaGhN?oc=5",
+          "id": "ai_1798596367_4",
+          "title": "マイナポータル関連システムで約30万人分の情報漏えいか…AI時代のサイバー攻撃にどう備える - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wRzQxVlQteEIwejhLRDc5Vll1VzNTNVB4YkVsMmcyb2V6RXNZN0ctY1V1SjJrZ3owNXNnVmZTUmw0WjAtTUhiWlVrZ2p1UnN3?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-29 08:00",
-          "headline": "2026年のOSS事案から読む「支える力」 AIで誰もが“つくれる”時代、差はど...",
+          "published_at": "2026-12-30 08:51",
+          "headline": "マイナポータル関連システムで約30万人分の情報漏えいか…AI時代のサイバー攻撃に...",
           "summary": [
-            "【概要】2026年のOSS事案から読む「支える力」 AIで誰もが“つくれる”時代、差はどこでつくのか？ - EnterpriseZine",
-            "2026年のOSS事案から読む「支える力」 AIで誰もが“つくれる”時代、差はどこでつくのか？ EnterpriseZi...",
+            "【概要】マイナポータル関連システムで約30万人分の情報漏えいか…AI時代のサイバー攻撃にどう備える - Yahoo!ニュース",
+            "マイナポータル関連システムで約30万人分の情報漏えいか…AI時代のサイバー攻撃にどう備える Yahoo!ニュース...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -306,16 +306,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798516547_5",
-          "title": "中国製AIの世界制覇を阻止せよ、米国がオープンモデルを国家戦略に - 株式会社エクサウィザーズ",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTLS1fM3cxOVl1NnY3dlNvLWpMMnU3M25lejNKaHhQcFZZdmlIdkdFdkc0amlQMXJwNWMwYVdUS2RwczNfNHBHQ2NuUktrTVdOUHJ1SUdDdTNzQnBVWHk2ZzBtSWxSUQ?oc=5",
+          "id": "ai_1798596367_5",
+          "title": "2026年「生成AI」の進化、押さえたいポイントは？【注目の話題をまとめて紹介】 - ITmedia",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xU2JEcldBTVkzTXJmRjB3U2VDQVlrUXh5dlRuMjQ1MWJFaEoteXEzZ2EyM3FXMkRjU045QXpXSDlFVThEX01yeEs4aEY5azU4c3dLS3YzREwzOVd1TnF5RjM5YWh1dURfN0hYU3NYa1Yydw?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-29 07:18",
-          "headline": "中国製AIの世界制覇を阻止せよ、米国がオープンモデルを国家戦略に - 株式会社エ...",
+          "published_at": "2026-12-30 07:00",
+          "headline": "2026年「生成AI」の進化、押さえたいポイントは？【注目の話題をまとめて紹介】...",
           "summary": [
-            "【概要】中国製AIの世界制覇を阻止せよ、米国がオープンモデルを国家戦略に - 株式会社エクサウィザーズ",
-            "中国製AIの世界制覇を阻止せよ、米国がオープンモデルを国家戦略に 株式会社エクサウィザーズ...",
+            "【概要】2026年「生成AI」の進化、押さえたいポイントは？【注目の話題をまとめて紹介】 - ITmedia",
+            "2026年「生成AI」の進化、押さえたいポイントは？【注目の話題をまとめて紹介】 ITmedia...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
