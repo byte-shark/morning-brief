@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年12月30日 11:06",
-  "updated_at_iso": "2026-12-30T11:06:04.901120+09:00",
+  "updated_at": "2026年12月31日 10:52",
+  "updated_at_iso": "2026-12-31T10:52:19.662699+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,16 +10,16 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1798596365_1",
-          "title": "株式会社Emposy、2026年10月以降に脆弱性が発覚した8つのソフトを調査。 - ニコニコニュース",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTUVRiMWVDdUhoaFQ2dmJ0cWJTbF9HRGxveExOU0JGUlZtTVJTNGJUZTBNOHFud0s3YmZ1V05yR1owd3ZqaDhIeE9XZ1lNN25SY1JHYkNXRzdPMGk5WlpneFVfdnMtZThfT3JxY0NEUWplbG9pYnY0TF80MA?oc=5",
+          "id": "azure_1798681940_1",
+          "title": "Google Cloud Is “Set to Overtake Azure” Next Quarter. Microsoft Holders Should Worry - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDEwWUR3QW9QQlpsNjZDcGJGQ2QtM1dScXdiS3c1NVl4Nk8tQzktRk9PdmpZa1NmVFdCVDJoYVpWNEtlWklwaTlZdDVSMGdMZW4zMWdXX2hycng4QlVydDN1b21PR3ZPZHNVajlETW5WSzdLN2t5TGJ0bURMTUd6MmQ2Sm9TSnZPSVZYYTYtQjFXZFdnU01BR2xWanBoTXhvZm5NeDJXSzI4dkxBZjItNw?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-30 10:45",
-          "headline": "株式会社Emposy、2026年10月以降に脆弱性が発覚した8つのソフトを調査。...",
+          "published_at": "2026-12-30 18:05",
+          "headline": "Google Cloud Is “Set to Overtake Azure” ...",
           "summary": [
-            "【概要】株式会社Emposy、2026年10月以降に脆弱性が発覚した8つのソフトを調査。 - ニコニコニュース",
-            "株式会社Emposy、2026年10月以降に脆弱性が発覚した8つのソフトを調査。 ニコニコニュース...",
+            "【概要】Google Cloud Is “Set to Overtake Azure” Next Quarter. Microsoft Holders Should Worry - TIKR.com",
+            "Google Cloud Is “Set to Overtake Azure” Next Quarter. Micros...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -30,7 +30,27 @@
           "importance": 3
         },
         {
-          "id": "azure_1798596365_2",
+          "id": "azure_1798681940_2",
+          "title": "SC26で、MicrosoftのAzure HDv2ノードに500超のコアを搭載したAMD EPYC 9006ハードウェアが登場 - news.lavx.hu",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQelAzSk1USmZaN2lVRkd0d0tDTkZmTWNraDM4UHc0NXEtZHZMbERId09YMWhOV3B1aFJqWFdZNzdpenp2TWdrN3lOQUlxOWozV1kyREJMWFUyRm5qRkVEOXdPamtrbllqOGJqdnZkMjJjLUprUVNnMkFweURtSGFBVnJsSkhXSXNsOEVydEQwOGhTVGF1Q044RVQ4Sy1kUnlYbkJmRzhKYnU3UVg4MjZ0aVktcGZ6Z1JQb0FKU05WQVdXcFk2WFFmM01DTllkUQ?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2026-12-30 16:17",
+          "headline": "SC26で、MicrosoftのAzure HDv2ノードに500超のコアを搭載...",
+          "summary": [
+            "【概要】SC26で、MicrosoftのAzure HDv2ノードに500超のコアを搭載したAMD EPYC 9006ハードウェアが登場 - news.lavx.hu",
+            "SC26で、MicrosoftのAzure HDv2ノードに500超のコアを搭載したAMD EPYC 9006ハードウェ...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1798681940_3",
           "title": "マイクロソフトの「650ドルの問い」：Azureの勢いと1,700億ドルの設備投資負担 - BigGo ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YTldaa0kxdERCZWRyTjNkckU5ME1nVjFaSTllbEQzYWx5QXAxWTNjZG0zallBc3Z1TThHYVhaRE5OdEZqbmlXVG9adXdTeVRUY2RaMkhXM0tST3k3b0EtamZVczNvQXFHbVRWUXNNaHp6cGc5?oc=5",
           "source": "Google News (Azure)",
@@ -50,27 +70,7 @@
           "importance": 3
         },
         {
-          "id": "azure_1798596365_3",
-          "title": "AcroMeta子会社、Azure OpenAI利用で顧客と契約 - とれまがニュース",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LdldTZk9ncThodlFhYTQyeWVUSXFQZEh6VEw0ay0wTU54akFsaFh1YjdvZGd4RFIteGlwSXZvNFVneGx6Q2JsdXpwN0ZYejF2dGtFNXdVN19ONVN2S3BJSkp5OXpfQlE?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-30 00:02",
-          "headline": "AcroMeta子会社、Azure OpenAI利用で顧客と契約 - とれまがニ...",
-          "summary": [
-            "【概要】AcroMeta子会社、Azure OpenAI利用で顧客と契約 - とれまがニュース",
-            "AcroMeta子会社、Azure OpenAI利用で顧客と契約 とれまがニュース...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1798596365_4",
+          "id": "azure_1798681940_4",
           "title": "実質値上げとボリュームディスカウント廃止の真意――AI時代に向けたMicrosoftの料金・パートナー戦略を読み解く：Windowsフロントライン（1/2 ページ） - ITmedia PC USER - ITmedia",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QRjlIdjhwbzVxLWZsNFhFX21qZHd6Q2hiR1lGUnlqX0Y4S0JyZXMyRlVUQVJFVXROWm1zWTBSd1R4MDlFTzdiRTVGak16TnJyazV1TnU0MU80Q3g3T1pWY0tLaU5FZXZFRDZaNTJoTdIBaEFVX3lxTE9pN3JiekVKb1h5QW1YTEdZSnE5RlE5bFg3YXdpeXdkVTJYM0ptX2g1Z2RzMXdrS2RGbFh1TjdVYUVUSGtJSFRBNVpYcU1EejFUV0JwVTFvczlIbXprQjlfdHpZUWg2cTlL?oc=5",
           "source": "Google News (Azure)",
@@ -90,7 +90,7 @@
           "importance": 3
         },
         {
-          "id": "azure_1798596365_5",
+          "id": "azure_1798681940_5",
           "title": "Microsoft Unified とともに AI 時代のサービス企画を切り拓く BIPROGY - Microsoft",
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHpiU1Y5QkVuMG45bVlLdmwyOFV1dEtuclBlOExBelhGRHBGNVhyMkdDSEQ5ZTQ0RGJVYkxxdnRGX09nUDlGZkpGTXVXcUk5aUtrSWotYlhEN2tCMjZKdW1HVkNpOUlVMHB1T1hTWDhQanNlVGFCMmk0UEs4SU5WTm5Od3J3UQ?oc=5",
           "source": "Google News (Azure)",
@@ -118,16 +118,16 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1798596366_1",
-          "title": "テスラ車内に閉じ込めの訴え、米国370万台調査｜手動レバーはどこ？ - トランスカー",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fRWxWQW9acmxPR2VGME9ZanducGJhTENsQk9HaEctVzNkY2xSYjlqMmZOdnhrTHBnZHM2UG9QSWpDb1ZYeFVLaFgtcEFOTjBWQmFEYlZham1UamZlbUFYbHNxOA?oc=5",
+          "id": "tesla_1798681940_1",
+          "title": "Tesla、3年ぶりに年間納車台数が反発へ…欧州が米国・中国の不振を補う - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13ZlplWGRDbE5JOTdYUExPZk1ERjFQUkJMSlk0ZTN6M213QmRaYnJpbmZ5REFPMlFtX21DM3NmeTR3M0x2YzU5ZGlJczNhOVN6Y3dIMDJmUnNBR003MkRNTVNRRE5Wb1dZZENQLUstRk12NzI1?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-30 09:17",
-          "headline": "テスラ車内に閉じ込めの訴え、米国370万台調査｜手動レバーはどこ？ - トランス...",
+          "published_at": "2026-12-31 09:55",
+          "headline": "Tesla、3年ぶりに年間納車台数が反発へ…欧州が米国・中国の不振を補う - B...",
           "summary": [
-            "【概要】テスラ車内に閉じ込めの訴え、米国370万台調査｜手動レバーはどこ？ - トランスカー",
-            "テスラ車内に閉じ込めの訴え、米国370万台調査｜手動レバーはどこ？ トランスカー...",
+            "【概要】Tesla、3年ぶりに年間納車台数が反発へ…欧州が米国・中国の不振を補う - BigGo ファイナンス",
+            "Tesla、3年ぶりに年間納車台数が反発へ…欧州が米国・中国の不振を補う BigGo ファイナンス...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -138,16 +138,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798596366_2",
-          "title": "米当局、テスラ車調査拡大 ドアハンドル巡り370万台 - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qNDNMbTZVcVVWcUVZcFllTkI4d0QweWU1dWRHSHlrT1dNdjVGdU4wdEU1MFJnZFF6dFRjTHZtQ3FnSXJlUkpxTXd0cDJoOEZq?oc=5",
+          "id": "tesla_1798681940_2",
+          "title": "Tesla株価14%急落…4年ぶりの年間下落で終える危機 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kQzkwZUxlbXhZbG4xSDQ5dXhHbDhUQ1AyeTJxdVF4SlF1VFpHWjhXbzYyVWk5Tmc2SWI4UHVLdEtCUTlNQkxxZ0Yxa3pBeWdQazhLZTB2cF9jNHJnd2w0TkplMVhTdkZKWnNocl96ZWlQcDZR?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-30 08:11",
-          "headline": "米当局、テスラ車調査拡大 ドアハンドル巡り370万台 - Yahoo!ニュース",
+          "published_at": "2026-12-31 08:55",
+          "headline": "Tesla株価14%急落…4年ぶりの年間下落で終える危機 - BigGo ファイ...",
           "summary": [
-            "【概要】米当局、テスラ車調査拡大 ドアハンドル巡り370万台 - Yahoo!ニュース",
-            "米当局、テスラ車調査拡大 ドアハンドル巡り370万台 Yahoo!ニュース...",
+            "【概要】Tesla株価14%急落…4年ぶりの年間下落で終える危機 - BigGo ファイナンス",
+            "Tesla株価14%急落…4年ぶりの年間下落で終える危機 BigGo ファイナンス...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -158,16 +158,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798596366_3",
-          "title": "マスク氏のテスラ予測、的中率わずか25％ 自動運転の約束が最も多く未達に - BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tQ0t6UVZ3dHVJaF9BWDQ4cHVfUF9qd3BZSFkyeWx1Zll2NG5vY2ZkOHBObGRNdjAxYXRBVHo4MGVaT1EwMWhvQVViLXZoRXhXbmNWNXRCY1g2cW5wNVNSNXh3MlZEdWo3V1ZOOW1HenZJTzds?oc=5",
+          "id": "tesla_1798681940_3",
+          "title": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-30 06:35",
-          "headline": "マスク氏のテスラ予測、的中率わずか25％ 自動運転の約束が最も多く未達に - B...",
+          "published_at": "2026-12-31 08:51",
+          "headline": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "summary": [
-            "【概要】マスク氏のテスラ予測、的中率わずか25％ 自動運転の約束が最も多く未達に - BigGo ファイナンス",
-            "マスク氏のテスラ予測、的中率わずか25％ 自動運転の約束が最も多く未達に BigGo ファイナンス...",
+            "【概要】テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
+            "テスラ【TSLA】：株価・株式情報 Yahoo!ファイナンス...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -178,16 +178,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798596366_4",
-          "title": "米当局、テスラ車のドア調査を370万台に拡大-米国販売分の大半が対象 - ｄメニューニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xZVdWV0gxWWtqdGxoVWZMYW44Nnoyand5aTU1RllaVHJETE9FNlg2M0JJazRTZVpsRTBJQWVuekFoeWcxRGtIQ1dOTjJ6UlRZWXhGZ0JDVjdlRW90VlVCSmpfbWFpbS1mSW5sbXV4UExfVlYyREVVbW1fQ3VzYmvSAX9BVV95cUxOcWVXVldIMVlranRsaFVmTGFuODZ6Mmp3eWk1NUZZWlRyRExPRTZYNjNCSWs0U2VabEUwSUFlbnpBaHlnMURrSENXTk4yelJUWVl4RmdCQ1Y3ZUVvdFZVQkpqX21haW0tZklubG11eFBMX1ZWMkRFVW1tX0N1c2Jr?oc=5",
+          "id": "tesla_1798681940_4",
+          "title": "データ権利をめぐる対立の後、MuskがTeslaとAnthropicの長期契約を明らかに - Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORW1remwxdWhzRDlFamEtVnpPNUI0YTRldTBRMkR3TnM2YS1DLVlnck9hbEpZNTZZU0hzbkVTb2I2VmJBQ0tXUG56RmhvSG13cUppNmlGWDc2dTV4NldHWGxubl80UEhEQ0p3UGNSTkpGcFdYRmhjcWc2QjNNQ21LSFQxanQ3RVJVTUVORmNEWE9EQQ?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-30 03:22",
-          "headline": "米当局、テスラ車のドア調査を370万台に拡大-米国販売分の大半が対象 - ｄメニ...",
+          "published_at": "2026-12-31 04:21",
+          "headline": "データ権利をめぐる対立の後、MuskがTeslaとAnthropicの長期契約を...",
           "summary": [
-            "【概要】米当局、テスラ車のドア調査を370万台に拡大-米国販売分の大半が対象 - ｄメニューニュース",
-            "米当局、テスラ車のドア調査を370万台に拡大-米国販売分の大半が対象 ｄメニューニュース...",
+            "【概要】データ権利をめぐる対立の後、MuskがTeslaとAnthropicの長期契約を明らかに - Unite.AI",
+            "データ権利をめぐる対立の後、MuskがTeslaとAnthropicの長期契約を明らかに Unite.AI...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -198,24 +198,24 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798596366_5",
-          "title": "Tesla bans Cybercab resale without its OK, but can buy it back anytime",
-          "link": "https://electrek.co/2026/12/29/tesla-cybercab-order-agreement-resale-ban-buyback/",
-          "source": "Electrek (Tesla)",
-          "is_official": true,
-          "published_at": "2026-12-30 00:00",
-          "headline": "Tesla bans Cybercab resale without its O...",
+          "id": "tesla_1798681940_5",
+          "title": "冷めるテスラ株への熱気、年間で4年ぶり下落へ－スペースX上場も重し - Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wam9SZEhQUmszYVJ4UXA0X2k2UmNKbGJ3Z0xLNDBpdE92eDlXVXdJbURMeTA4RUNRUjY1d2hqaWEyM2QzekpEOVlpaHUtRGhzb3ZvNXk5YlQ3blRfdUNBODRHNE13dUV6SFpxd1V3Y0ZYVEF5WVhN?oc=5",
+          "source": "Google News (Tesla)",
+          "is_official": false,
+          "published_at": "2026-12-31 02:05",
+          "headline": "冷めるテスラ株への熱気、年間で4年ぶり下落へ－スペースX上場も重し - Bloo...",
           "summary": [
-            "【概要】Tesla bans Cybercab resale without its OK, but can buy it back anytime",
-            "You can buy a Tesla Cybercab for $29,990, but you can’t sell...",
-            "情報提供元: Electrek (Tesla)"
+            "【概要】冷めるテスラ株への熱気、年間で4年ぶり下落へ－スペースX上場も重し - Bloomberg.com",
+            "冷めるテスラ株への熱気、年間で4年ぶり下落へ－スペースX上場も重し Bloomberg.com...",
+            "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
             "最新の公式・主要発表",
             "詳細は元記事リンクから確認可能"
           ],
           "badge": "注目",
-          "importance": 4
+          "importance": 3
         }
       ]
     },
@@ -226,16 +226,16 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1798596367_1",
-          "title": "グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjk3WWhQaVNIZlRyTVNOVktjT1c5WEthREQzVGlTd3hzQUl5c1hvRG5fdlU4ODNkN1dzNVJKSzU4VU0xU2ZycW9qbXFQY2RFaHlDQVB5TjNMbXJTMkFYa3ZYMVBFaUJaRzh2SlRQRWdIQUo3WFNYaVNRZl8zblcyYjE2NFh3OHFBWU56M3h3?oc=5",
+          "id": "ai_1798681941_1",
+          "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す（1/3 ページ） - ITmedia",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DcXA2OXlVT0x1SWlVd2ZydFRkR3F0emdrXzU3aWl3R1NRRHk3TkNQY3ZmUno2eXZCckhCb2Q1d3V2clgzOElnZ1lnWmFOelYtUnh1NThEMjFVNHFtUTdTbDJTVExrRHphOGc?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-30 10:51",
-          "headline": "グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で - Reuters",
+          "published_at": "2026-12-31 10:00",
+          "headline": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新...",
           "summary": [
-            "【概要】グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で - Reuters",
-            "グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で Reuters...",
+            "【概要】PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す（1/3 ページ） - ITmedia",
+            "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す（1/3 ページ） ITm...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -246,16 +246,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798596367_2",
-          "title": "画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらった結果 - PHILE WEB",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfQ3N5bnV1a21pNHprWG01eVNVVTYwNjNGVWd1TUJFMDViV3BCa3NOSXpTYWdIRkZGS0xENlZlaHNfcFQ2RlFKeS1naEtYVmI4N0pidVNGMFNBdE1fblBkTE83Q1dKUzVDZ2c?oc=5",
+          "id": "ai_1798681941_2",
+          "title": "生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線 - 美術手帖",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41aE4tVVMzU3ozT1p0WExOa0c0QlppcmgwQUk2dXdoVlU3bzY5Nm5aeTU1aDg5Z3pGYnVuQm9vbHpuQ2paUUFDai1Kd0NFUmJUUlpGazFZWkFwczg?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-30 10:00",
-          "headline": "画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をc...",
+          "published_at": "2026-12-31 09:27",
+          "headline": "生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、...",
           "summary": [
-            "【概要】画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらった結果 - PHILE WEB",
-            "画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらっ...",
+            "【概要】生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線 - 美術手帖",
+            "生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線 美術手帖...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -266,16 +266,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798596367_3",
-          "title": "コーディングの次は専門特化AI、OpenAIが狙う3つの巨大市場 - 株式会社エクサウィザーズ",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MclowNDlhdy1uVTBpbEdDT20xMlpCVXVTUWZRU3I3VzBSY1lBamt1akNPQnViMjMzMFBIajNJRGlhaDZwLXg3MUg5c3RFTWNpTmhZbnVvbURYWVZWZ1V5VTZ1bmJqUQ?oc=5",
+          "id": "ai_1798681941_3",
+          "title": "AIエージェントは「褒めて伸ばす」のが正解なのか？ - WIRED.jp",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV3l5VTItWWtxR2N4anNldnRRemMtekd3WWNHdWtQV2NaWHJCNFNaZmVJT1RpVUJwZ01qWUZ3SFE5WDlPc3ZnNkM3dl9KWEhtTTgyT2Z1TFhIc2xGQmQ2UGZ2ZjB1M252ZWExa1NzNk1oX2JYR3lud1ZlaXgtc2RPU0NZb00?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-30 09:03",
-          "headline": "コーディングの次は専門特化AI、OpenAIが狙う3つの巨大市場 - 株式会社エ...",
+          "published_at": "2026-12-31 08:00",
+          "headline": "AIエージェントは「褒めて伸ばす」のが正解なのか？ - WIRED.jp",
           "summary": [
-            "【概要】コーディングの次は専門特化AI、OpenAIが狙う3つの巨大市場 - 株式会社エクサウィザーズ",
-            "コーディングの次は専門特化AI、OpenAIが狙う3つの巨大市場 株式会社エクサウィザーズ...",
+            "【概要】AIエージェントは「褒めて伸ばす」のが正解なのか？ - WIRED.jp",
+            "AIエージェントは「褒めて伸ばす」のが正解なのか？ WIRED.jp...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -286,16 +286,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798596367_4",
-          "title": "マイナポータル関連システムで約30万人分の情報漏えいか…AI時代のサイバー攻撃にどう備える - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wRzQxVlQteEIwejhLRDc5Vll1VzNTNVB4YkVsMmcyb2V6RXNZN0ctY1V1SjJrZ3owNXNnVmZTUmw0WjAtTUhiWlVrZ2p1UnN3?oc=5",
+          "id": "ai_1798681941_4",
+          "title": "このまま超知能AIが生まれれば人類滅亡“ほぼ100％”とみる20歳の研究者 それでも「笑顔で話せる」理由（AERA DIGITAL） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3WFVFSUQ5UVoyemwwb2ZvWDdQMTlrS0J1T3ZJbzZZTEVyYUhnOVk1UG5vZm9nSE5ObzRnRUFnOFp0eWx4NFlHRVdvZnVtUlUzY18xS19DZGhibU9MV0F4WjlneGRmbjcyYlczZkN3bWMwTzNDdl81N1BISFlHMzg?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-30 08:51",
-          "headline": "マイナポータル関連システムで約30万人分の情報漏えいか…AI時代のサイバー攻撃に...",
+          "published_at": "2026-12-31 07:34",
+          "headline": "このまま超知能AIが生まれれば人類滅亡“ほぼ100％”とみる20歳の研究者 それ...",
           "summary": [
-            "【概要】マイナポータル関連システムで約30万人分の情報漏えいか…AI時代のサイバー攻撃にどう備える - Yahoo!ニュース",
-            "マイナポータル関連システムで約30万人分の情報漏えいか…AI時代のサイバー攻撃にどう備える Yahoo!ニュース...",
+            "【概要】このまま超知能AIが生まれれば人類滅亡“ほぼ100％”とみる20歳の研究者 それでも「笑顔で話せる」理由（AERA DIGITAL） - Yahoo!ニュース",
+            "このまま超知能AIが生まれれば人類滅亡“ほぼ100％”とみる20歳の研究者 それでも「笑顔で話せる」理由（AERA DI...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -306,16 +306,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798596367_5",
-          "title": "2026年「生成AI」の進化、押さえたいポイントは？【注目の話題をまとめて紹介】 - ITmedia",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xU2JEcldBTVkzTXJmRjB3U2VDQVlrUXh5dlRuMjQ1MWJFaEoteXEzZ2EyM3FXMkRjU045QXpXSDlFVThEX01yeEs4aEY5azU4c3dLS3YzREwzOVd1TnF5RjM5YWh1dURfN0hYU3NYa1Yydw?oc=5",
+          "id": "ai_1798681941_5",
+          "title": "米国株式市場＝続落、ＡＩ相場の持続性に疑念 ＦＯＭＣ議事要旨も消化 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3VzMlN6V2VWakM5NkpWUl9XQ00tQlcwQ19GYXBkOUlENjdJVGNqTnEwa3Q2V1RjSnotdU04NmU2WHhQaVBOYkRwcWRLc05WZzRacmlUMHJMZ1RDenNyV0VESllkbW9HUkZKMzFoVVgtUnNLWU1ibl9qNFhWVF9OVWkwYWVucDlzYlkyZVp4dE8?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-30 07:00",
-          "headline": "2026年「生成AI」の進化、押さえたいポイントは？【注目の話題をまとめて紹介】...",
+          "published_at": "2026-12-31 06:53",
+          "headline": "米国株式市場＝続落、ＡＩ相場の持続性に疑念 ＦＯＭＣ議事要旨も消化 - Reut...",
           "summary": [
-            "【概要】2026年「生成AI」の進化、押さえたいポイントは？【注目の話題をまとめて紹介】 - ITmedia",
-            "2026年「生成AI」の進化、押さえたいポイントは？【注目の話題をまとめて紹介】 ITmedia...",
+            "【概要】米国株式市場＝続落、ＡＩ相場の持続性に疑念 ＦＯＭＣ議事要旨も消化 - Reuters",
+            "米国株式市場＝続落、ＡＩ相場の持続性に疑念 ＦＯＭＣ議事要旨も消化 Reuters...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
