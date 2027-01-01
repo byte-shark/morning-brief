@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026年12月31日 10:52",
-  "updated_at_iso": "2026-12-31T10:52:19.662699+09:00",
+  "updated_at": "2027年01月01日 11:01",
+  "updated_at_iso": "2027-01-01T11:01:33.775245+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,7 +10,7 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1798681940_1",
+          "id": "azure_1798768894_1",
           "title": "Google Cloud Is “Set to Overtake Azure” Next Quarter. Microsoft Holders Should Worry - TIKR.com",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDEwWUR3QW9QQlpsNjZDcGJGQ2QtM1dScXdiS3c1NVl4Nk8tQzktRk9PdmpZa1NmVFdCVDJoYVpWNEtlWklwaTlZdDVSMGdMZW4zMWdXX2hycng4QlVydDN1b21PR3ZPZHNVajlETW5WSzdLN2t5TGJ0bURMTUd6MmQ2Sm9TSnZPSVZYYTYtQjFXZFdnU01BR2xWanBoTXhvZm5NeDJXSzI4dkxBZjItNw?oc=5",
           "source": "Google News (Azure)",
@@ -30,7 +30,7 @@
           "importance": 3
         },
         {
-          "id": "azure_1798681940_2",
+          "id": "azure_1798768894_2",
           "title": "SC26で、MicrosoftのAzure HDv2ノードに500超のコアを搭載したAMD EPYC 9006ハードウェアが登場 - news.lavx.hu",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQelAzSk1USmZaN2lVRkd0d0tDTkZmTWNraDM4UHc0NXEtZHZMbERId09YMWhOV3B1aFJqWFdZNzdpenp2TWdrN3lOQUlxOWozV1kyREJMWFUyRm5qRkVEOXdPamtrbllqOGJqdnZkMjJjLUprUVNnMkFweURtSGFBVnJsSkhXSXNsOEVydEQwOGhTVGF1Q044RVQ4Sy1kUnlYbkJmRzhKYnU3UVg4MjZ0aVktcGZ6Z1JQb0FKU05WQVdXcFk2WFFmM01DTllkUQ?oc=5",
           "source": "Google News (Azure)",
@@ -50,7 +50,7 @@
           "importance": 3
         },
         {
-          "id": "azure_1798681940_3",
+          "id": "azure_1798768894_3",
           "title": "マイクロソフトの「650ドルの問い」：Azureの勢いと1,700億ドルの設備投資負担 - BigGo ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YTldaa0kxdERCZWRyTjNkckU5ME1nVjFaSTllbEQzYWx5QXAxWTNjZG0zallBc3Z1TThHYVhaRE5OdEZqbmlXVG9adXdTeVRUY2RaMkhXM0tST3k3b0EtamZVczNvQXFHbVRWUXNNaHp6cGc5?oc=5",
           "source": "Google News (Azure)",
@@ -70,16 +70,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1798681940_4",
-          "title": "実質値上げとボリュームディスカウント廃止の真意――AI時代に向けたMicrosoftの料金・パートナー戦略を読み解く：Windowsフロントライン（1/2 ページ） - ITmedia PC USER - ITmedia",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QRjlIdjhwbzVxLWZsNFhFX21qZHd6Q2hiR1lGUnlqX0Y4S0JyZXMyRlVUQVJFVXROWm1zWTBSd1R4MDlFTzdiRTVGak16TnJyazV1TnU0MU80Q3g3T1pWY0tLaU5FZXZFRDZaNTJoTdIBaEFVX3lxTE9pN3JiekVKb1h5QW1YTEdZSnE5RlE5bFg3YXdpeXdkVTJYM0ptX2g1Z2RzMXdrS2RGbFh1TjdVYUVUSGtJSFRBNVpYcU1EejFUV0JwVTFvczlIbXprQjlfdHpZUWg2cTlL?oc=5",
+          "id": "azure_1798768894_4",
+          "title": "マイクロソフト、Azure年商1000億ドル突破 ナデラCEO「コード行数より事業成果」とAI本格普及へ - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRXVpelp4Yi1ZSFlYYTU1Q3hmWVIyWmU4b0c1VVpMaVJMZ0tIQ2NreDlFLV84emZWOGJwNXRZQTZINlZOOTFRWk9aWXA2QnBFWUxYT0MxTGR2SklCWWJSUHYtNm5PMER2NDZoc2NHLTZsZktx?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-29 06:00",
-          "headline": "実質値上げとボリュームディスカウント廃止の真意――AI時代に向けたMicroso...",
+          "published_at": "2026-12-30 02:20",
+          "headline": "マイクロソフト、Azure年商1000億ドル突破 ナデラCEO「コード行数より事...",
           "summary": [
-            "【概要】実質値上げとボリュームディスカウント廃止の真意――AI時代に向けたMicrosoftの料金・パートナー戦略を読み解く：Windowsフロントライン（1/2 ページ） - ITmedia PC USER - ITmedia",
-            "実質値上げとボリュームディスカウント廃止の真意――AI時代に向けたMicrosoftの料金・パートナー戦略を読み解く：W...",
+            "【概要】マイクロソフト、Azure年商1000億ドル突破 ナデラCEO「コード行数より事業成果」とAI本格普及へ - BigGo ファイナンス",
+            "マイクロソフト、Azure年商1000億ドル突破 ナデラCEO「コード行数より事業成果」とAI本格普及へ BigGo フ...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -90,16 +90,16 @@
           "importance": 3
         },
         {
-          "id": "azure_1798681940_5",
-          "title": "Microsoft Unified とともに AI 時代のサービス企画を切り拓く BIPROGY - Microsoft",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHpiU1Y5QkVuMG45bVlLdmwyOFV1dEtuclBlOExBelhGRHBGNVhyMkdDSEQ5ZTQ0RGJVYkxxdnRGX09nUDlGZkpGTXVXcUk5aUtrSWotYlhEN2tCMjZKdW1HVkNpOUlVMHB1T1hTWDhQanNlVGFCMmk0UEs4SU5WTm5Od3J3UQ?oc=5",
+          "id": "azure_1798768894_5",
+          "title": "株式会社Emposy、2026年10月以降に脆弱性が発覚した8つのソフトを調査。 - イザ！",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vOElPeTMtMkpRR3Z6bUxjSHR4Yi1XTl9fM0tZeWo5YXBSU2NiNFdWa1ZNVXktRGhnMEllajh1NzRuSVU1MW84UmtDNmp5NXduQ2tuZ25nOXVkbDRqVEF2eG5PZ0NXbG1PWENNQU1FZUt2d3dfVUNWTmRB?oc=5",
           "source": "Google News (Azure)",
           "is_official": false,
-          "published_at": "2026-12-28 18:03",
-          "headline": "Microsoft Unified とともに AI 時代のサービス企画を切り拓く...",
+          "published_at": "2026-12-29 23:09",
+          "headline": "株式会社Emposy、2026年10月以降に脆弱性が発覚した8つのソフトを調査。...",
           "summary": [
-            "【概要】Microsoft Unified とともに AI 時代のサービス企画を切り拓く BIPROGY - Microsoft",
-            "Microsoft Unified とともに AI 時代のサービス企画を切り拓く BIPROGY Microsoft...",
+            "【概要】株式会社Emposy、2026年10月以降に脆弱性が発覚した8つのソフトを調査。 - イザ！",
+            "株式会社Emposy、2026年10月以降に脆弱性が発覚した8つのソフトを調査。 イザ！...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -118,16 +118,16 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1798681940_1",
-          "title": "Tesla、3年ぶりに年間納車台数が反発へ…欧州が米国・中国の不振を補う - BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13ZlplWGRDbE5JOTdYUExPZk1ERjFQUkJMSlk0ZTN6M213QmRaYnJpbmZ5REFPMlFtX21DM3NmeTR3M0x2YzU5ZGlJczNhOVN6Y3dIMDJmUnNBR003MkRNTVNRRE5Wb1dZZENQLUstRk12NzI1?oc=5",
+          "id": "tesla_1798768894_1",
+          "title": "Tesla、自律型サッカーと物体操作を披露するOptimus Gen 3を公開 - Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLWdlN0RGY3NRWU5wZEk5TmozOTBUT0I1YVlDWm41eWFKbXBtZDlVR2JtTzFUbTNpQWlXbE1CT1BaaDgzVmZBNWQ2ZE92T013XzFCekw5V0ZHN1dvSnZhTG95UDZsaVVOeVFLTlBFclZjOUJMc2J5UUVLaUdQNlVPTHdRbFlyX0cyODRHZXlsek5PalVsR1dRTW51Yw?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-31 09:55",
-          "headline": "Tesla、3年ぶりに年間納車台数が反発へ…欧州が米国・中国の不振を補う - B...",
+          "published_at": "2027-01-01 08:03",
+          "headline": "Tesla、自律型サッカーと物体操作を披露するOptimus Gen 3を公開 ...",
           "summary": [
-            "【概要】Tesla、3年ぶりに年間納車台数が反発へ…欧州が米国・中国の不振を補う - BigGo ファイナンス",
-            "Tesla、3年ぶりに年間納車台数が反発へ…欧州が米国・中国の不振を補う BigGo ファイナンス...",
+            "【概要】Tesla、自律型サッカーと物体操作を披露するOptimus Gen 3を公開 - Unite.AI",
+            "Tesla、自律型サッカーと物体操作を披露するOptimus Gen 3を公開 Unite.AI...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -138,16 +138,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798681940_2",
-          "title": "Tesla株価14%急落…4年ぶりの年間下落で終える危機 - BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kQzkwZUxlbXhZbG4xSDQ5dXhHbDhUQ1AyeTJxdVF4SlF1VFpHWjhXbzYyVWk5Tmc2SWI4UHVLdEtCUTlNQkxxZ0Yxa3pBeWdQazhLZTB2cF9jNHJnd2w0TkplMVhTdkZKWnNocl96ZWlQcDZR?oc=5",
+          "id": "tesla_1798768894_2",
+          "title": "Tesla、遠隔操作なしのOptimus第3世代を公開…サッカーやソファ運搬まで自律遂行 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oMHJnS3VTRVBhQ2VYNC14UEZ4SklpMjJPRUpBYzJoTFA1SUlvMFR0NndYaElUQklzb1VROE5ZVGR6SDNJXzZwTVZqcGkwWFZLTXhlWmZHR2V3WnNkTDFzSTB3T1RpTjZKck51cnlXYWVadW9G?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-31 08:55",
-          "headline": "Tesla株価14%急落…4年ぶりの年間下落で終える危機 - BigGo ファイ...",
+          "published_at": "2027-01-01 07:35",
+          "headline": "Tesla、遠隔操作なしのOptimus第3世代を公開…サッカーやソファ運搬まで...",
           "summary": [
-            "【概要】Tesla株価14%急落…4年ぶりの年間下落で終える危機 - BigGo ファイナンス",
-            "Tesla株価14%急落…4年ぶりの年間下落で終える危機 BigGo ファイナンス...",
+            "【概要】Tesla、遠隔操作なしのOptimus第3世代を公開…サッカーやソファ運搬まで自律遂行 - BigGo ファイナンス",
+            "Tesla、遠隔操作なしのOptimus第3世代を公開…サッカーやソファ運搬まで自律遂行 BigGo ファイナンス...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -158,16 +158,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798681940_3",
-          "title": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
+          "id": "tesla_1798768894_3",
+          "title": "打倒テスラの最有力EVメーカー、中国人創業者が撤退を表明…「AIによって95%の自動車メーカーが消滅する」（海外） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Uc1Z3TXA4eUpuX2taZm02QVdNTHloNWVoeVNBUzljczJGVXFSbkpIQVNlTjJBVmZTRndzVWt0enRaa1o4Rm1XNTF6M05NZHkzLXFXcjg5LWpwVW1GbGI2bFlTTWNoVUN5Z2hGNnhieTRXX180dGFweE16MnpxTE0?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-31 08:51",
-          "headline": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
+          "published_at": "2027-01-01 07:10",
+          "headline": "打倒テスラの最有力EVメーカー、中国人創業者が撤退を表明…「AIによって95%の...",
           "summary": [
-            "【概要】テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
-            "テスラ【TSLA】：株価・株式情報 Yahoo!ファイナンス...",
+            "【概要】打倒テスラの最有力EVメーカー、中国人創業者が撤退を表明…「AIによって95%の自動車メーカーが消滅する」（海外） - Yahoo!ニュース",
+            "打倒テスラの最有力EVメーカー、中国人創業者が撤退を表明…「AIによって95%の自動車メーカーが消滅する」（海外） Ya...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -178,16 +178,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798681940_4",
-          "title": "データ権利をめぐる対立の後、MuskがTeslaとAnthropicの長期契約を明らかに - Unite.AI",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORW1remwxdWhzRDlFamEtVnpPNUI0YTRldTBRMkR3TnM2YS1DLVlnck9hbEpZNTZZU0hzbkVTb2I2VmJBQ0tXUG56RmhvSG13cUppNmlGWDc2dTV4NldHWGxubl80UEhEQ0p3UGNSTkpGcFdYRmhjcWc2QjNNQ21LSFQxanQ3RVJVTUVORmNEWE9EQQ?oc=5",
+          "id": "tesla_1798768894_4",
+          "title": "「遠隔操作ではありません」--テスラ、同社初の人型ロボット量産モデル「Optimus Gen 3」公開 - CNET Japan",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QSk44Wk5HR0VvVXJ1VUo1LTBoVXRRZ3lkOUszOXB1a1ZZcXRRSFN0UVN6d284WmN6UFRzY1ZOSk9Jbl9qN1JGVUs4eGJHSUQxZUE?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-31 04:21",
-          "headline": "データ権利をめぐる対立の後、MuskがTeslaとAnthropicの長期契約を...",
+          "published_at": "2027-01-01 05:04",
+          "headline": "「遠隔操作ではありません」--テスラ、同社初の人型ロボット量産モデル「Optim...",
           "summary": [
-            "【概要】データ権利をめぐる対立の後、MuskがTeslaとAnthropicの長期契約を明らかに - Unite.AI",
-            "データ権利をめぐる対立の後、MuskがTeslaとAnthropicの長期契約を明らかに Unite.AI...",
+            "【概要】「遠隔操作ではありません」--テスラ、同社初の人型ロボット量産モデル「Optimus Gen 3」公開 - CNET Japan",
+            "「遠隔操作ではありません」--テスラ、同社初の人型ロボット量産モデル「Optimus Gen 3」公開 CNET Jap...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -198,16 +198,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798681940_5",
-          "title": "冷めるテスラ株への熱気、年間で4年ぶり下落へ－スペースX上場も重し - Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wam9SZEhQUmszYVJ4UXA0X2k2UmNKbGJ3Z0xLNDBpdE92eDlXVXdJbURMeTA4RUNRUjY1d2hqaWEyM2QzekpEOVlpaHUtRGhzb3ZvNXk5YlQ3blRfdUNBODRHNE13dUV6SFpxd1V3Y0ZYVEF5WVhN?oc=5",
+          "id": "tesla_1798768894_5",
+          "title": "Gemini 4 CarbonはTeslaをゴールまで運転、GPT-6 Astraは届かず - Pasquale Pillitteri",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc1lkMWVFZTRuNVZvaDlOdlN6RUZRV2doNTJpdGNSNUE3dWRWNEx3djZpdW9yZzlvSWphQ3pLeG5Hbk9hME5DaEpHWDluMXNZWlJ4bDFFVWlaVTV3d05BVDd3VFlTNkxveGVxYy1LNUMzbTlHek43ektOZWpaT1ZyT2FKX0Y?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2026-12-31 02:05",
-          "headline": "冷めるテスラ株への熱気、年間で4年ぶり下落へ－スペースX上場も重し - Bloo...",
+          "published_at": "2026-12-31 23:06",
+          "headline": "Gemini 4 CarbonはTeslaをゴールまで運転、GPT-6 Astr...",
           "summary": [
-            "【概要】冷めるテスラ株への熱気、年間で4年ぶり下落へ－スペースX上場も重し - Bloomberg.com",
-            "冷めるテスラ株への熱気、年間で4年ぶり下落へ－スペースX上場も重し Bloomberg.com...",
+            "【概要】Gemini 4 CarbonはTeslaをゴールまで運転、GPT-6 Astraは届かず - Pasquale Pillitteri",
+            "Gemini 4 CarbonはTeslaをゴールまで運転、GPT-6 Astraは届かず Pasquale Pilli...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -226,16 +226,16 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1798681941_1",
-          "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す（1/3 ページ） - ITmedia",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DcXA2OXlVT0x1SWlVd2ZydFRkR3F0emdrXzU3aWl3R1NRRHk3TkNQY3ZmUno2eXZCckhCb2Q1d3V2clgzOElnZ1lnWmFOelYtUnh1NThEMjFVNHFtUTdTbDJTVExrRHphOGc?oc=5",
+          "id": "ai_1798768896_1",
+          "title": "GoogleのAI検索で2026年に変わったこと 表示回数のレポートと掲載を選ぶ設定が全サイトに - 共同通信PRワイヤー",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93TlNubnZIUU1PX3VEN0NQeDZBVXNYR083Qko3OVRCTGl4aEpPWjR2TnZ0aGp3a2YtbWJoaXhIZHV0RllMTTcyaUUzNWxyeGxkODhSdVRB?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-31 10:00",
-          "headline": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新...",
+          "published_at": "2027-01-01 10:02",
+          "headline": "GoogleのAI検索で2026年に変わったこと 表示回数のレポートと掲載を選ぶ...",
           "summary": [
-            "【概要】PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す（1/3 ページ） - ITmedia",
-            "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す（1/3 ページ） ITm...",
+            "【概要】GoogleのAI検索で2026年に変わったこと 表示回数のレポートと掲載を選ぶ設定が全サイトに - 共同通信PRワイヤー",
+            "GoogleのAI検索で2026年に変わったこと 表示回数のレポートと掲載を選ぶ設定が全サイトに 共同通信PRワイヤー...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -246,16 +246,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798681941_2",
-          "title": "生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線 - 美術手帖",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41aE4tVVMzU3ozT1p0WExOa0c0QlppcmgwQUk2dXdoVlU3bzY5Nm5aeTU1aDg5Z3pGYnVuQm9vbHpuQ2paUUFDai1Kd0NFUmJUUlpGazFZWkFwczg?oc=5",
+          "id": "ai_1798768896_2",
+          "title": "2027年 年頭所感 – AI・データ活用を確かな成果へ。「和魂洋才」でお客様の企業変革を加速 - SAP News Center",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FUXR6LVEzRno3T25YWlNOZkxrd29Ib3E5eDZZNElGcV9oakZMYTJsNTBVVzRDMUdxTmJvenY1azA2R1FhQjBSdHY3STRzd3Z0V3VaMnd1MThmZkxFSFdJVTVYcWlRaWNnNjRjWHdEcw?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-31 09:27",
-          "headline": "生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、...",
+          "published_at": "2027-01-01 09:17",
+          "headline": "2027年 年頭所感 – AI・データ活用を確かな成果へ。「和魂洋才」でお客様の...",
           "summary": [
-            "【概要】生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線 - 美術手帖",
-            "生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線 美術手帖...",
+            "【概要】2027年 年頭所感 – AI・データ活用を確かな成果へ。「和魂洋才」でお客様の企業変革を加速 - SAP News Center",
+            "2027年 年頭所感 – AI・データ活用を確かな成果へ。「和魂洋才」でお客様の企業変革を加速 SAP News Cen...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -266,16 +266,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798681941_3",
-          "title": "AIエージェントは「褒めて伸ばす」のが正解なのか？ - WIRED.jp",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV3l5VTItWWtxR2N4anNldnRRemMtekd3WWNHdWtQV2NaWHJCNFNaZmVJT1RpVUJwZ01qWUZ3SFE5WDlPc3ZnNkM3dl9KWEhtTTgyT2Z1TFhIc2xGQmQ2UGZ2ZjB1M252ZWExa1NzNk1oX2JYR3lud1ZlaXgtc2RPU0NZb00?oc=5",
+          "id": "ai_1798768896_3",
+          "title": "AIが広げた未来と暴走と 担当デスクが選ぶ2026年の記事10本 [AIの時代] - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95M0lBZm9JMW5naUJyb2tpLTBVZVZQSVlvbS1GTXY1S1R5UGZqSDczY3dxM3ZBRnBnbUFWeGlibzRnc1VGT19ZN0h2U1hrdzE5bzBiSWptM1ExZElXaG9rQTZYa3hPVHc?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-31 08:00",
-          "headline": "AIエージェントは「褒めて伸ばす」のが正解なのか？ - WIRED.jp",
+          "published_at": "2027-01-01 09:00",
+          "headline": "AIが広げた未来と暴走と 担当デスクが選ぶ2026年の記事10本 [AIの時代]...",
           "summary": [
-            "【概要】AIエージェントは「褒めて伸ばす」のが正解なのか？ - WIRED.jp",
-            "AIエージェントは「褒めて伸ばす」のが正解なのか？ WIRED.jp...",
+            "【概要】AIが広げた未来と暴走と 担当デスクが選ぶ2026年の記事10本 [AIの時代] - 朝日新聞",
+            "AIが広げた未来と暴走と 担当デスクが選ぶ2026年の記事10本 [AIの時代] 朝日新聞...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -286,16 +286,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798681941_4",
-          "title": "このまま超知能AIが生まれれば人類滅亡“ほぼ100％”とみる20歳の研究者 それでも「笑顔で話せる」理由（AERA DIGITAL） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3WFVFSUQ5UVoyemwwb2ZvWDdQMTlrS0J1T3ZJbzZZTEVyYUhnOVk1UG5vZm9nSE5ObzRnRUFnOFp0eWx4NFlHRVdvZnVtUlUzY18xS19DZGhibU9MV0F4WjlneGRmbjcyYlczZkN3bWMwTzNDdl81N1BISFlHMzg?oc=5",
+          "id": "ai_1798768896_4",
+          "title": "アングル：インフレ・ＡＩ・債務、27年に試される中銀の手腕 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nN2ttWUY5c1JkUTZua19ObUlKNExqa01adUxFQ0FJMHdRRXRKdmlXNFZXa0lmb1JORHBDcDZKTTI4REUtaVBCa0YxU1MxUEZ2TklDbDYyQ0dZZVBRTVNlTFVDV21fZWRYTS1uTExiNjFZd3J6Qzd2b2JFNWVsUQ?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-31 07:34",
-          "headline": "このまま超知能AIが生まれれば人類滅亡“ほぼ100％”とみる20歳の研究者 それ...",
+          "published_at": "2027-01-01 08:19",
+          "headline": "アングル：インフレ・ＡＩ・債務、27年に試される中銀の手腕 - Reuters",
           "summary": [
-            "【概要】このまま超知能AIが生まれれば人類滅亡“ほぼ100％”とみる20歳の研究者 それでも「笑顔で話せる」理由（AERA DIGITAL） - Yahoo!ニュース",
-            "このまま超知能AIが生まれれば人類滅亡“ほぼ100％”とみる20歳の研究者 それでも「笑顔で話せる」理由（AERA DI...",
+            "【概要】アングル：インフレ・ＡＩ・債務、27年に試される中銀の手腕 - Reuters",
+            "アングル：インフレ・ＡＩ・債務、27年に試される中銀の手腕 Reuters...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -306,16 +306,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798681941_5",
-          "title": "米国株式市場＝続落、ＡＩ相場の持続性に疑念 ＦＯＭＣ議事要旨も消化 - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3VzMlN6V2VWakM5NkpWUl9XQ00tQlcwQ19GYXBkOUlENjdJVGNqTnEwa3Q2V1RjSnotdU04NmU2WHhQaVBOYkRwcWRLc05WZzRacmlUMHJMZ1RDenNyV0VESllkbW9HUkZKMzFoVVgtUnNLWU1ibl9qNFhWVF9OVWkwYWVucDlzYlkyZVp4dE8?oc=5",
+          "id": "ai_1798768896_5",
+          "title": "日本から自動車産業が消える⁈ AIが描く20年後の日本 - トヨタイムズ",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnNTItRWFfRXhkM1RPRUtFZEFVVVMtOVhpbmxyV0w3UnRJbl8zUmRUWmhxbVRXVkgyUl80YnpqbWVEc1dxWTlyaDQyNFF4Vk5Mcm03WXpocw?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2026-12-31 06:53",
-          "headline": "米国株式市場＝続落、ＡＩ相場の持続性に疑念 ＦＯＭＣ議事要旨も消化 - Reut...",
+          "published_at": "2027-01-01 07:01",
+          "headline": "日本から自動車産業が消える⁈ AIが描く20年後の日本 - トヨタイムズ",
           "summary": [
-            "【概要】米国株式市場＝続落、ＡＩ相場の持続性に疑念 ＦＯＭＣ議事要旨も消化 - Reuters",
-            "米国株式市場＝続落、ＡＩ相場の持続性に疑念 ＦＯＭＣ議事要旨も消化 Reuters...",
+            "【概要】日本から自動車産業が消える⁈ AIが描く20年後の日本 - トヨタイムズ",
+            "日本から自動車産業が消える⁈ AIが描く20年後の日本 トヨタイムズ...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
