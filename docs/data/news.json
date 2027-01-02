@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027年01月01日 11:01",
-  "updated_at_iso": "2027-01-01T11:01:33.775245+09:00",
+  "updated_at": "2027年01月02日 11:09",
+  "updated_at_iso": "2027-01-02T11:09:03.372898+09:00",
   "model_used": "mock-mode",
   "categories": [
     {
@@ -10,7 +10,87 @@
       "description": "Microsoft Azureの公式発表・最新クラウド動向",
       "articles": [
         {
-          "id": "azure_1798768894_1",
+          "id": "azure_1798855743_1",
+          "title": "8件の脆弱性記事を調査、4記事で悪用や不正アクセスを確認 - Dellows News",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBhd1U2emREVUwxa01xZk9iOWJKZUR3d1kyZDFOVl82OTdBSm8wYnNRb1hQSG9Ob2V2MVVsMmRCMDl1dWtTcXY0?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2027-01-02 09:12",
+          "headline": "8件の脆弱性記事を調査、4記事で悪用や不正アクセスを確認 - Dellows N...",
+          "summary": [
+            "【概要】8件の脆弱性記事を調査、4記事で悪用や不正アクセスを確認 - Dellows News",
+            "8件の脆弱性記事を調査、4記事で悪用や不正アクセスを確認 Dellows News...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1798855743_2",
+          "title": "「Cloud AI Today」― NexusTek、セキュアなAI生産性分野で評価を獲得 - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSzZha2NwVk8xNk9zWGVkMlFVWHZHVm1COTNhWjdWYTJLUGhyUVdrcjl4M0NPVmRkZlhKb19BQTJtb1dtZWZtc01zbFg3MXJpaEVObS1wMm43eDVRVVVhZ29CbEt0akl2ejdlS2ZRM0FGa2VtWmNPR05USHltS1pSdTJXOVd5UzlGcFVvWUh5d3DSAZYBQVVfeXFMTXowRzUzb0ZHTXpsOXRGOG5IM04ySUUwaldyOFdOeW1kOHlLOTRoWXVaMXh5bTlkSWduN1pOVGhCMy0waWM3MUUtSTJuU09DVDd1enZMbUx2MHpGcThEeDJHYkdYb28waEFpRXkwRFJvd2ltUnBvY3lOcUs4eVgyaThLTlkxV09ZX3R3V1lCWEl4cDJBZ3dB?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2027-01-01 21:07",
+          "headline": "「Cloud AI Today」― NexusTek、セキュアなAI生産性分野で...",
+          "summary": [
+            "【概要】「Cloud AI Today」― NexusTek、セキュアなAI生産性分野で評価を獲得 - Simply Wall St",
+            "「Cloud AI Today」― NexusTek、セキュアなAI生産性分野で評価を獲得 Simply Wall St...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1798855743_3",
+          "title": "【サ終】2027年に終了するMicrosoft製品は？ 「Visual Studio 2017」などが対象に（窓の杜） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Z0I4eTRIb0p0amNJaGU2THJ2Ykd3SjhSU2pLYU5xcF8zLUF0OG40NHpvZG1ZeUhxVHBSSGNLWFF5Ry0xTVlkeEk5TFhIdVF5MFA4aU9vS3dfMmdPblNQMnh2NWNxRjI4VjIzMXFLRF9yd2ZHM3ptT1BrTzEtN0k?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2027-01-01 16:55",
+          "headline": "【サ終】2027年に終了するMicrosoft製品は？ 「Visual Stud...",
+          "summary": [
+            "【概要】【サ終】2027年に終了するMicrosoft製品は？ 「Visual Studio 2017」などが対象に（窓の杜） - Yahoo!ニュース",
+            "【サ終】2027年に終了するMicrosoft製品は？ 「Visual Studio 2017」などが対象に（窓の杜） ...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1798855743_4",
+          "title": "【サ終】2027年に終了するMicrosoft製品は？ 「Visual Studio 2017」などが対象に - 窓の杜",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hME1ncUw2bVF6UjRRbHNpaXNVWmRxYjhoZTlkOWNQWFpoa1Vlb2RZTW9VOGJBLVRwWGpILTNRWk1mZC1RQ3l4dG85VUVDOHg3a1RMVElpal9nUnAwcUJlc2o0a2VOZDdwcVpVcTV5SUZkM0V1Q0E?oc=5",
+          "source": "Google News (Azure)",
+          "is_official": false,
+          "published_at": "2027-01-01 06:55",
+          "headline": "【サ終】2027年に終了するMicrosoft製品は？ 「Visual Stud...",
+          "summary": [
+            "【概要】【サ終】2027年に終了するMicrosoft製品は？ 「Visual Studio 2017」などが対象に - 窓の杜",
+            "【サ終】2027年に終了するMicrosoft製品は？ 「Visual Studio 2017」などが対象に 窓の杜...",
+            "情報提供元: Google News (Azure)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "azure_1798855743_5",
           "title": "Google Cloud Is “Set to Overtake Azure” Next Quarter. Microsoft Holders Should Worry - TIKR.com",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDEwWUR3QW9QQlpsNjZDcGJGQ2QtM1dScXdiS3c1NVl4Nk8tQzktRk9PdmpZa1NmVFdCVDJoYVpWNEtlWklwaTlZdDVSMGdMZW4zMWdXX2hycng4QlVydDN1b21PR3ZPZHNVajlETW5WSzdLN2t5TGJ0bURMTUd6MmQ2Sm9TSnZPSVZYYTYtQjFXZFdnU01BR2xWanBoTXhvZm5NeDJXSzI4dkxBZjItNw?oc=5",
           "source": "Google News (Azure)",
@@ -20,86 +100,6 @@
           "summary": [
             "【概要】Google Cloud Is “Set to Overtake Azure” Next Quarter. Microsoft Holders Should Worry - TIKR.com",
             "Google Cloud Is “Set to Overtake Azure” Next Quarter. Micros...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1798768894_2",
-          "title": "SC26で、MicrosoftのAzure HDv2ノードに500超のコアを搭載したAMD EPYC 9006ハードウェアが登場 - news.lavx.hu",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQelAzSk1USmZaN2lVRkd0d0tDTkZmTWNraDM4UHc0NXEtZHZMbERId09YMWhOV3B1aFJqWFdZNzdpenp2TWdrN3lOQUlxOWozV1kyREJMWFUyRm5qRkVEOXdPamtrbllqOGJqdnZkMjJjLUprUVNnMkFweURtSGFBVnJsSkhXSXNsOEVydEQwOGhTVGF1Q044RVQ4Sy1kUnlYbkJmRzhKYnU3UVg4MjZ0aVktcGZ6Z1JQb0FKU05WQVdXcFk2WFFmM01DTllkUQ?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-30 16:17",
-          "headline": "SC26で、MicrosoftのAzure HDv2ノードに500超のコアを搭載...",
-          "summary": [
-            "【概要】SC26で、MicrosoftのAzure HDv2ノードに500超のコアを搭載したAMD EPYC 9006ハードウェアが登場 - news.lavx.hu",
-            "SC26で、MicrosoftのAzure HDv2ノードに500超のコアを搭載したAMD EPYC 9006ハードウェ...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1798768894_3",
-          "title": "マイクロソフトの「650ドルの問い」：Azureの勢いと1,700億ドルの設備投資負担 - BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YTldaa0kxdERCZWRyTjNkckU5ME1nVjFaSTllbEQzYWx5QXAxWTNjZG0zallBc3Z1TThHYVhaRE5OdEZqbmlXVG9adXdTeVRUY2RaMkhXM0tST3k3b0EtamZVczNvQXFHbVRWUXNNaHp6cGc5?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-30 02:35",
-          "headline": "マイクロソフトの「650ドルの問い」：Azureの勢いと1,700億ドルの設備投...",
-          "summary": [
-            "【概要】マイクロソフトの「650ドルの問い」：Azureの勢いと1,700億ドルの設備投資負担 - BigGo ファイナンス",
-            "マイクロソフトの「650ドルの問い」：Azureの勢いと1,700億ドルの設備投資負担 BigGo ファイナンス...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1798768894_4",
-          "title": "マイクロソフト、Azure年商1000億ドル突破 ナデラCEO「コード行数より事業成果」とAI本格普及へ - BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRXVpelp4Yi1ZSFlYYTU1Q3hmWVIyWmU4b0c1VVpMaVJMZ0tIQ2NreDlFLV84emZWOGJwNXRZQTZINlZOOTFRWk9aWXA2QnBFWUxYT0MxTGR2SklCWWJSUHYtNm5PMER2NDZoc2NHLTZsZktx?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-30 02:20",
-          "headline": "マイクロソフト、Azure年商1000億ドル突破 ナデラCEO「コード行数より事...",
-          "summary": [
-            "【概要】マイクロソフト、Azure年商1000億ドル突破 ナデラCEO「コード行数より事業成果」とAI本格普及へ - BigGo ファイナンス",
-            "マイクロソフト、Azure年商1000億ドル突破 ナデラCEO「コード行数より事業成果」とAI本格普及へ BigGo フ...",
-            "情報提供元: Google News (Azure)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "azure_1798768894_5",
-          "title": "株式会社Emposy、2026年10月以降に脆弱性が発覚した8つのソフトを調査。 - イザ！",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vOElPeTMtMkpRR3Z6bUxjSHR4Yi1XTl9fM0tZeWo5YXBSU2NiNFdWa1ZNVXktRGhnMEllajh1NzRuSVU1MW84UmtDNmp5NXduQ2tuZ25nOXVkbDRqVEF2eG5PZ0NXbG1PWENNQU1FZUt2d3dfVUNWTmRB?oc=5",
-          "source": "Google News (Azure)",
-          "is_official": false,
-          "published_at": "2026-12-29 23:09",
-          "headline": "株式会社Emposy、2026年10月以降に脆弱性が発覚した8つのソフトを調査。...",
-          "summary": [
-            "【概要】株式会社Emposy、2026年10月以降に脆弱性が発覚した8つのソフトを調査。 - イザ！",
-            "株式会社Emposy、2026年10月以降に脆弱性が発覚した8つのソフトを調査。 イザ！...",
             "情報提供元: Google News (Azure)"
           ],
           "key_points": [
@@ -118,16 +118,16 @@
       "description": "テスラの最新アップデート・EV・FSD・決算動向",
       "articles": [
         {
-          "id": "tesla_1798768894_1",
-          "title": "Tesla、自律型サッカーと物体操作を披露するOptimus Gen 3を公開 - Unite.AI",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLWdlN0RGY3NRWU5wZEk5TmozOTBUT0I1YVlDWm41eWFKbXBtZDlVR2JtTzFUbTNpQWlXbE1CT1BaaDgzVmZBNWQ2ZE92T013XzFCekw5V0ZHN1dvSnZhTG95UDZsaVVOeVFLTlBFclZjOUJMc2J5UUVLaUdQNlVPTHdRbFlyX0cyODRHZXlsek5PalVsR1dRTW51Yw?oc=5",
+          "id": "tesla_1798855744_1",
+          "title": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2027-01-01 08:03",
-          "headline": "Tesla、自律型サッカーと物体操作を披露するOptimus Gen 3を公開 ...",
+          "published_at": "2027-01-02 09:27",
+          "headline": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
           "summary": [
-            "【概要】Tesla、自律型サッカーと物体操作を披露するOptimus Gen 3を公開 - Unite.AI",
-            "Tesla、自律型サッカーと物体操作を披露するOptimus Gen 3を公開 Unite.AI...",
+            "【概要】テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
+            "テスラ【TSLA】：株価・株式情報 Yahoo!ファイナンス...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -138,16 +138,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798768894_2",
-          "title": "Tesla、遠隔操作なしのOptimus第3世代を公開…サッカーやソファ運搬まで自律遂行 - BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oMHJnS3VTRVBhQ2VYNC14UEZ4SklpMjJPRUpBYzJoTFA1SUlvMFR0NndYaElUQklzb1VROE5ZVGR6SDNJXzZwTVZqcGkwWFZLTXhlWmZHR2V3WnNkTDFzSTB3T1RpTjZKck51cnlXYWVadW9G?oc=5",
+          "id": "tesla_1798855744_2",
+          "title": "「遠隔操作ではありません」--テスラ、同社初の人型ロボット量産モデル「Optimus Gen 3」公開 - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3aENobGJQYlZpWUdTR1FfaXdHSk1HU3REWUg1NDdXZnVyYXRKSlBzWkt5MjhESnZqVXoyc1Eyb1FlQi1yYmxxajRIejF4dC1y?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2027-01-01 07:35",
-          "headline": "Tesla、遠隔操作なしのOptimus第3世代を公開…サッカーやソファ運搬まで...",
+          "published_at": "2027-01-01 21:41",
+          "headline": "「遠隔操作ではありません」--テスラ、同社初の人型ロボット量産モデル「Optim...",
           "summary": [
-            "【概要】Tesla、遠隔操作なしのOptimus第3世代を公開…サッカーやソファ運搬まで自律遂行 - BigGo ファイナンス",
-            "Tesla、遠隔操作なしのOptimus第3世代を公開…サッカーやソファ運搬まで自律遂行 BigGo ファイナンス...",
+            "【概要】「遠隔操作ではありません」--テスラ、同社初の人型ロボット量産モデル「Optimus Gen 3」公開 - Yahoo!ニュース",
+            "「遠隔操作ではありません」--テスラ、同社初の人型ロボット量産モデル「Optimus Gen 3」公開 Yahoo!ニュ...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -158,16 +158,16 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798768894_3",
-          "title": "打倒テスラの最有力EVメーカー、中国人創業者が撤退を表明…「AIによって95%の自動車メーカーが消滅する」（海外） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Uc1Z3TXA4eUpuX2taZm02QVdNTHloNWVoeVNBUzljczJGVXFSbkpIQVNlTjJBVmZTRndzVWt0enRaa1o4Rm1XNTF6M05NZHkzLXFXcjg5LWpwVW1GbGI2bFlTTWNoVUN5Z2hGNnhieTRXX180dGFweE16MnpxTE0?oc=5",
+          "id": "tesla_1798855744_3",
+          "title": "「Grok 5」発表 SpaceXやテスラの開発でGPT-6.3 Astra超え - Impress Watch",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SRUs5Y1FTbWFyYjZ5Sld4a1c2WHBDTzRzOTBJbzJCRklVMVRrRno2dmQ1RXk2UUJsbTEyQmlBYmc4c1RGZnlhYnlLVExEYnZZc2puUTJrMXNHa3JJUzhya3pYeUk?oc=5",
           "source": "Google News (Tesla)",
           "is_official": false,
-          "published_at": "2027-01-01 07:10",
-          "headline": "打倒テスラの最有力EVメーカー、中国人創業者が撤退を表明…「AIによって95%の...",
+          "published_at": "2027-01-01 18:59",
+          "headline": "「Grok 5」発表 SpaceXやテスラの開発でGPT-6.3 Astra超え...",
           "summary": [
-            "【概要】打倒テスラの最有力EVメーカー、中国人創業者が撤退を表明…「AIによって95%の自動車メーカーが消滅する」（海外） - Yahoo!ニュース",
-            "打倒テスラの最有力EVメーカー、中国人創業者が撤退を表明…「AIによって95%の自動車メーカーが消滅する」（海外） Ya...",
+            "【概要】「Grok 5」発表 SpaceXやテスラの開発でGPT-6.3 Astra超え - Impress Watch",
+            "「Grok 5」発表 SpaceXやテスラの開発でGPT-6.3 Astra超え Impress Watch...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -178,7 +178,27 @@
           "importance": 3
         },
         {
-          "id": "tesla_1798768894_4",
+          "id": "tesla_1798855744_4",
+          "title": "Tesla Korea、新年初日にModel 3・Yの4グレードを最大170万ウォン値上げ - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3UkxDdVdESFphZllTLV9kR1lZU0ItWEZrcHZ2Um1vaWtrUHAxbEpXUTN1RXJULVIyUXN0YWM1bmlSRlp6a1dQZzNELU9BMkFwZWxvLTJvdks2ZGRlYmQ2QmF4WDJQR2hUZWZhMGdCMXMtWEth?oc=5",
+          "source": "Google News (Tesla)",
+          "is_official": false,
+          "published_at": "2027-01-01 15:55",
+          "headline": "Tesla Korea、新年初日にModel 3・Yの4グレードを最大170万ウ...",
+          "summary": [
+            "【概要】Tesla Korea、新年初日にModel 3・Yの4グレードを最大170万ウォン値上げ - BigGo ファイナンス",
+            "Tesla Korea、新年初日にModel 3・Yの4グレードを最大170万ウォン値上げ BigGo ファイナンス...",
+            "情報提供元: Google News (Tesla)"
+          ],
+          "key_points": [
+            "最新の公式・主要発表",
+            "詳細は元記事リンクから確認可能"
+          ],
+          "badge": "注目",
+          "importance": 3
+        },
+        {
+          "id": "tesla_1798855744_5",
           "title": "「遠隔操作ではありません」--テスラ、同社初の人型ロボット量産モデル「Optimus Gen 3」公開 - CNET Japan",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QSk44Wk5HR0VvVXJ1VUo1LTBoVXRRZ3lkOUszOXB1a1ZZcXRRSFN0UVN6d284WmN6UFRzY1ZOSk9Jbl9qN1JGVUs4eGJHSUQxZUE?oc=5",
           "source": "Google News (Tesla)",
@@ -188,26 +208,6 @@
           "summary": [
             "【概要】「遠隔操作ではありません」--テスラ、同社初の人型ロボット量産モデル「Optimus Gen 3」公開 - CNET Japan",
             "「遠隔操作ではありません」--テスラ、同社初の人型ロボット量産モデル「Optimus Gen 3」公開 CNET Jap...",
-            "情報提供元: Google News (Tesla)"
-          ],
-          "key_points": [
-            "最新の公式・主要発表",
-            "詳細は元記事リンクから確認可能"
-          ],
-          "badge": "注目",
-          "importance": 3
-        },
-        {
-          "id": "tesla_1798768894_5",
-          "title": "Gemini 4 CarbonはTeslaをゴールまで運転、GPT-6 Astraは届かず - Pasquale Pillitteri",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc1lkMWVFZTRuNVZvaDlOdlN6RUZRV2doNTJpdGNSNUE3dWRWNEx3djZpdW9yZzlvSWphQ3pLeG5Hbk9hME5DaEpHWDluMXNZWlJ4bDFFVWlaVTV3d05BVDd3VFlTNkxveGVxYy1LNUMzbTlHek43ektOZWpaT1ZyT2FKX0Y?oc=5",
-          "source": "Google News (Tesla)",
-          "is_official": false,
-          "published_at": "2026-12-31 23:06",
-          "headline": "Gemini 4 CarbonはTeslaをゴールまで運転、GPT-6 Astr...",
-          "summary": [
-            "【概要】Gemini 4 CarbonはTeslaをゴールまで運転、GPT-6 Astraは届かず - Pasquale Pillitteri",
-            "Gemini 4 CarbonはTeslaをゴールまで運転、GPT-6 Astraは届かず Pasquale Pilli...",
             "情報提供元: Google News (Tesla)"
           ],
           "key_points": [
@@ -226,16 +226,16 @@
       "description": "OpenAI・Google・生成AIの公式発表・技術速報",
       "articles": [
         {
-          "id": "ai_1798768896_1",
-          "title": "GoogleのAI検索で2026年に変わったこと 表示回数のレポートと掲載を選ぶ設定が全サイトに - 共同通信PRワイヤー",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93TlNubnZIUU1PX3VEN0NQeDZBVXNYR083Qko3OVRCTGl4aEpPWjR2TnZ0aGp3a2YtbWJoaXhIZHV0RllMTTcyaUUzNWxyeGxkODhSdVRB?oc=5",
+          "id": "ai_1798855745_1",
+          "title": "AIに職を奪われる？ 歌手AIさん語る、完璧なAIに足りないもの [AIの時代] - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y1E3Q0IxYVhiT3Fjd0ltU18xTFBMVkEzVFpwMThqeGF0WWhvTnJxOTB3YUZzNjZkXy1YYVNldTVPRnQyQy10U29DR3NYLUIwSTBtM0pBMGFNVGtVZHl2bmJkOWRIU1E?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2027-01-01 10:02",
-          "headline": "GoogleのAI検索で2026年に変わったこと 表示回数のレポートと掲載を選ぶ...",
+          "published_at": "2027-01-02 10:00",
+          "headline": "AIに職を奪われる？ 歌手AIさん語る、完璧なAIに足りないもの [AIの時代]...",
           "summary": [
-            "【概要】GoogleのAI検索で2026年に変わったこと 表示回数のレポートと掲載を選ぶ設定が全サイトに - 共同通信PRワイヤー",
-            "GoogleのAI検索で2026年に変わったこと 表示回数のレポートと掲載を選ぶ設定が全サイトに 共同通信PRワイヤー...",
+            "【概要】AIに職を奪われる？ 歌手AIさん語る、完璧なAIに足りないもの [AIの時代] - 朝日新聞",
+            "AIに職を奪われる？ 歌手AIさん語る、完璧なAIに足りないもの [AIの時代] 朝日新聞...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -246,16 +246,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798768896_2",
-          "title": "2027年 年頭所感 – AI・データ活用を確かな成果へ。「和魂洋才」でお客様の企業変革を加速 - SAP News Center",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FUXR6LVEzRno3T25YWlNOZkxrd29Ib3E5eDZZNElGcV9oakZMYTJsNTBVVzRDMUdxTmJvenY1azA2R1FhQjBSdHY3STRzd3Z0V3VaMnd1MThmZkxFSFdJVTVYcWlRaWNnNjRjWHdEcw?oc=5",
+          "id": "ai_1798855745_2",
+          "title": "「AI研修を受けた。でも、明日の仕事で何に使うの？」に終止符を。佐賀発、12業界の実務を教材にしたAI活用研修『AI匠』を展開 - PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tUmllNEtqcmJzV21OOFhLTXBMSWpZc2g2aE5JVUxRZTFXUzRkdWZqbi1EdGp4SDRDZk1RWDV0UGY1WWcxM1Z6X0ctUFk1a09BN1lwVjhGNnE3cEpsTWoxZ1U5ZXg1QzFYbWpV?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2027-01-01 09:17",
-          "headline": "2027年 年頭所感 – AI・データ活用を確かな成果へ。「和魂洋才」でお客様の...",
+          "published_at": "2027-01-02 09:00",
+          "headline": "「AI研修を受けた。でも、明日の仕事で何に使うの？」に終止符を。佐賀発、12業界...",
           "summary": [
-            "【概要】2027年 年頭所感 – AI・データ活用を確かな成果へ。「和魂洋才」でお客様の企業変革を加速 - SAP News Center",
-            "2027年 年頭所感 – AI・データ活用を確かな成果へ。「和魂洋才」でお客様の企業変革を加速 SAP News Cen...",
+            "【概要】「AI研修を受けた。でも、明日の仕事で何に使うの？」に終止符を。佐賀発、12業界の実務を教材にしたAI活用研修『AI匠』を展開 - PR TIMES",
+            "「AI研修を受けた。でも、明日の仕事で何に使うの？」に終止符を。佐賀発、12業界の実務を教材にしたAI活用研修『AI匠』...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -266,16 +266,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798768896_3",
-          "title": "AIが広げた未来と暴走と 担当デスクが選ぶ2026年の記事10本 [AIの時代] - 朝日新聞",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95M0lBZm9JMW5naUJyb2tpLTBVZVZQSVlvbS1GTXY1S1R5UGZqSDczY3dxM3ZBRnBnbUFWeGlibzRnc1VGT19ZN0h2U1hrdzE5bzBiSWptM1ExZElXaG9rQTZYa3hPVHc?oc=5",
+          "id": "ai_1798855745_3",
+          "title": "米ニューヨーク州でAI安全法が施行--悪質な違反には300万ドルの罰金 - ZDNET Japan",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nZkZfYWhGRmUtNHBmTWh1Y0RQcDVFRmhMZTFzMGs5S05naUxoaE1vazF3OEFXTTZLMWNSZWlvSHFiT3lQdVQ3eXJ5VjZ0Tk1TSFdJ?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2027-01-01 09:00",
-          "headline": "AIが広げた未来と暴走と 担当デスクが選ぶ2026年の記事10本 [AIの時代]...",
+          "published_at": "2027-01-02 07:00",
+          "headline": "米ニューヨーク州でAI安全法が施行--悪質な違反には300万ドルの罰金 - ZD...",
           "summary": [
-            "【概要】AIが広げた未来と暴走と 担当デスクが選ぶ2026年の記事10本 [AIの時代] - 朝日新聞",
-            "AIが広げた未来と暴走と 担当デスクが選ぶ2026年の記事10本 [AIの時代] 朝日新聞...",
+            "【概要】米ニューヨーク州でAI安全法が施行--悪質な違反には300万ドルの罰金 - ZDNET Japan",
+            "米ニューヨーク州でAI安全法が施行--悪質な違反には300万ドルの罰金 ZDNET Japan...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -286,16 +286,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798768896_4",
-          "title": "アングル：インフレ・ＡＩ・債務、27年に試される中銀の手腕 - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nN2ttWUY5c1JkUTZua19ObUlKNExqa01adUxFQ0FJMHdRRXRKdmlXNFZXa0lmb1JORHBDcDZKTTI4REUtaVBCa0YxU1MxUEZ2TklDbDYyQ0dZZVBRTVNlTFVDV21fZWRYTS1uTExiNjFZd3J6Qzd2b2JFNWVsUQ?oc=5",
+          "id": "ai_1798855745_4",
+          "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは - ITmedia",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KNHdjM0hydHZzQ3BpeW1hYnZUdkJBMktqbE5BTmFtMEJqYkdXd0wzMjRzbmxCQkFhRlNuYlBuclhxclBMUEFqRTgydDlIS0xDM3JoNjJKcVNJbXFiMGEzT2hRRXZta292enBhM043emc0Zw?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2027-01-01 08:19",
-          "headline": "アングル：インフレ・ＡＩ・債務、27年に試される中銀の手腕 - Reuters",
+          "published_at": "2027-01-02 05:00",
+          "headline": "2027年を“AI実装元年”にできるか否かの分かれ道とは - ITmedia",
           "summary": [
-            "【概要】アングル：インフレ・ＡＩ・債務、27年に試される中銀の手腕 - Reuters",
-            "アングル：インフレ・ＡＩ・債務、27年に試される中銀の手腕 Reuters...",
+            "【概要】2027年を“AI実装元年”にできるか否かの分かれ道とは - ITmedia",
+            "2027年を“AI実装元年”にできるか否かの分かれ道とは ITmedia...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
@@ -306,16 +306,16 @@
           "importance": 3
         },
         {
-          "id": "ai_1798768896_5",
-          "title": "日本から自動車産業が消える⁈ AIが描く20年後の日本 - トヨタイムズ",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnNTItRWFfRXhkM1RPRUtFZEFVVVMtOVhpbmxyV0w3UnRJbl8zUmRUWmhxbVRXVkgyUl80YnpqbWVEc1dxWTlyaDQyNFF4Vk5Mcm03WXpocw?oc=5",
+          "id": "ai_1798855745_5",
+          "title": "MIT FutureTechニール・トンプソン氏「AIの革新と安全のバランス探る」 - 日経ビジネス電子版",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwZXRMa0JPVWl5c0lRcVV6SmQtU01odzFsU2xuTjNLdC1ScFRQOXZCVnhzbThYdU13YUF1LTU0cmVWY0YtT1RSbTRsYmV0UUNqVmRBQlBscE5TVzZtSWVqM0hCeVo0bTA?oc=5",
           "source": "Google News (AI)",
           "is_official": false,
-          "published_at": "2027-01-01 07:01",
-          "headline": "日本から自動車産業が消える⁈ AIが描く20年後の日本 - トヨタイムズ",
+          "published_at": "2027-01-02 00:00",
+          "headline": "MIT FutureTechニール・トンプソン氏「AIの革新と安全のバランス探る...",
           "summary": [
-            "【概要】日本から自動車産業が消える⁈ AIが描く20年後の日本 - トヨタイムズ",
-            "日本から自動車産業が消える⁈ AIが描く20年後の日本 トヨタイムズ...",
+            "【概要】MIT FutureTechニール・トンプソン氏「AIの革新と安全のバランス探る」 - 日経ビジネス電子版",
+            "MIT FutureTechニール・トンプソン氏「AIの革新と安全のバランス探る」 日経ビジネス電子版...",
             "情報提供元: Google News (AI)"
           ],
           "key_points": [
